@@ -1,0 +1,416 @@
+{
+ "JPM": {
+  "cik": 19617,
+  "name": "JPMORGAN CHASE & CO",
+  "filings": [
+   {
+    "form": "10-Q",
+    "filed": "2026-11-03",
+    "period": "2026-09-30",
+    "accn": "0001628280-26-069523",
+    "doc": "jpm-20260930.htm",
+    "ixbrl": 1,
+    "instance": "jpm-20260930_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2026-02-13",
+    "period": "2025-12-31",
+    "accn": "0001628280-26-008131",
+    "doc": "jpm-20251231.htm",
+    "ixbrl": 1,
+    "instance": "jpm-20251231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2022-02-22",
+    "period": "2021-12-31",
+    "accn": "0000019617-22-000272",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "jpm-20211231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2023-02-21",
+    "period": "2022-12-31",
+    "accn": "0000019617-23-000231",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "jpm-20221231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2024-02-16",
+    "period": "2023-12-31",
+    "accn": "0000019617-24-000225",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "jpm-20231231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2025-02-14",
+    "period": "2024-12-31",
+    "accn": "0000019617-25-000270",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "jpm-20241231_htm.xml"
+   },
+   {
+    "form": "10-Q",
+    "filed": "2025-11-04",
+    "period": "2025-09-30",
+    "accn": "0001628280-25-048859",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "jpm-20250930_htm.xml"
+   }
+  ]
+ },
+ "BAC": {
+  "cik": 70858,
+  "name": "BANK OF AMERICA CORP /DE/",
+  "filings": [
+   {
+    "form": "10-Q",
+    "filed": "2026-10-30",
+    "period": "2026-09-30",
+    "accn": "0000070858-26-000548",
+    "doc": "bac-20260930.htm",
+    "ixbrl": 1,
+    "instance": "bac-20260930_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "period": "2025-12-31",
+    "accn": "0000070858-26-000157",
+    "doc": "bac-20251231.htm",
+    "ixbrl": 1,
+    "instance": "bac-20251231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2022-02-22",
+    "period": "2021-12-31",
+    "accn": "0000070858-22-000062",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "bac-20211231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2023-02-22",
+    "period": "2022-12-31",
+    "accn": "0000070858-23-000092",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "bac-20221231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2024-02-20",
+    "period": "2023-12-31",
+    "accn": "0000070858-24-000122",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "bac-20231231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2025-02-25",
+    "period": "2024-12-31",
+    "accn": "0000070858-25-000139",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "bac-20241231_htm.xml"
+   },
+   {
+    "form": "10-Q",
+    "filed": "2025-10-31",
+    "period": "2025-09-30",
+    "accn": "0000070858-25-000405",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "bac-20250930_htm.xml"
+   }
+  ]
+ },
+ "C": {
+  "cik": 831001,
+  "name": "CITIGROUP INC",
+  "filings": [
+   {
+    "form": "10-Q",
+    "filed": "2026-11-05",
+    "period": "2026-09-30",
+    "accn": "0000831001-26-000056",
+    "doc": "c-20260930.htm",
+    "ixbrl": 1,
+    "instance": "c-20260930_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2026-02-20",
+    "period": "2025-12-31",
+    "accn": "0000831001-26-000011",
+    "doc": "c-20251231.htm",
+    "ixbrl": 1,
+    "instance": "c-20251231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2022-02-28",
+    "period": "2021-12-31",
+    "accn": "0000831001-22-000036",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "c-20211231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2023-02-27",
+    "period": "2022-12-31",
+    "accn": "0000831001-23-000037",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "c-20221231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2024-02-23",
+    "period": "2023-12-31",
+    "accn": "0000831001-24-000033",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "c-20231231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2025-02-21",
+    "period": "2024-12-31",
+    "accn": "0000831001-25-000067",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "c-20241231_htm.xml"
+   },
+   {
+    "form": "10-Q",
+    "filed": "2025-11-06",
+    "period": "2025-09-30",
+    "accn": "0000831001-25-000154",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "c-20250930_htm.xml"
+   }
+  ]
+ },
+ "WFC": {
+  "cik": 72971,
+  "name": "WELLS FARGO & COMPANY/MN",
+  "filings": [
+   {
+    "form": "10-Q",
+    "filed": "2026-10-28",
+    "period": "2026-09-30",
+    "accn": "0000072971-26-000327",
+    "doc": "wfc-20260930.htm",
+    "ixbrl": 1,
+    "instance": "wfc-20260930_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2026-02-24",
+    "period": "2025-12-31",
+    "accn": "0000072971-26-000133",
+    "doc": "wfc-20251231_d2.htm",
+    "ixbrl": 1,
+    "instance": "wfc-20251231_d2_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2022-02-22",
+    "period": "2021-12-31",
+    "accn": "0000072971-22-000096",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "wfc-20211231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2023-02-21",
+    "period": "2022-12-31",
+    "accn": "0000072971-23-000071",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "wfc-20221231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2024-02-20",
+    "period": "2023-12-31",
+    "accn": "0000072971-24-000064",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "wfc-20231231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2025-02-25",
+    "period": "2024-12-31",
+    "accn": "0000072971-25-000066",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "wfc-20241231_htm.xml"
+   },
+   {
+    "form": "10-Q",
+    "filed": "2025-10-31",
+    "period": "2025-09-30",
+    "accn": "0000072971-25-000253",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "wfc-20250930_htm.xml"
+   }
+  ]
+ },
+ "GS": {
+  "cik": 886982,
+  "name": "GOLDMAN SACHS GROUP INC",
+  "filings": [
+   {
+    "form": "10-Q",
+    "filed": "2026-11-02",
+    "period": "2026-09-30",
+    "accn": "0000886982-26-000532",
+    "doc": "gs-20260930.htm",
+    "ixbrl": 1,
+    "instance": "gs-20260930_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "period": "2025-12-31",
+    "accn": "0000886982-26-000091",
+    "doc": "gs-20251231.htm",
+    "ixbrl": 1,
+    "instance": "gs-20251231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2022-02-25",
+    "period": "2021-12-31",
+    "accn": "0001193125-22-052682",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "d192225d10k_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2023-02-24",
+    "period": "2022-12-31",
+    "accn": "0000886982-23-000003",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "gs-20221231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2024-02-23",
+    "period": "2023-12-31",
+    "accn": "0000886982-24-000006",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "gs-20231231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2025-02-27",
+    "period": "2024-12-31",
+    "accn": "0000886982-25-000005",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "gs-20241231_htm.xml"
+   },
+   {
+    "form": "10-Q",
+    "filed": "2025-10-31",
+    "period": "2025-09-30",
+    "accn": "0000886982-25-001411",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "gs-20250930_htm.xml"
+   }
+  ]
+ },
+ "MS": {
+  "cik": 895421,
+  "name": "MORGAN STANLEY",
+  "filings": [
+   {
+    "form": "10-Q",
+    "filed": "2026-11-05",
+    "period": "2026-09-30",
+    "accn": "0000895421-26-000293",
+    "doc": "ms-20260930.htm",
+    "ixbrl": 1,
+    "instance": "ms-20260930_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2026-02-19",
+    "period": "2025-12-31",
+    "accn": "0000895421-26-000086",
+    "doc": "ms-20251231.htm",
+    "ixbrl": 1,
+    "instance": "ms-20251231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2022-02-24",
+    "period": "2021-12-31",
+    "accn": "0000895421-22-000400",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "ms-20211231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2023-02-24",
+    "period": "2022-12-31",
+    "accn": "0000895421-23-000284",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "ms-20221231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2024-02-22",
+    "period": "2023-12-31",
+    "accn": "0000895421-24-000300",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "ms-20231231_htm.xml"
+   },
+   {
+    "form": "10-K",
+    "filed": "2025-02-21",
+    "period": "2024-12-31",
+    "accn": "0000895421-25-000304",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "ms-20241231_htm.xml"
+   },
+   {
+    "form": "10-Q",
+    "filed": "2025-11-03",
+    "period": "2025-09-30",
+    "accn": "0000895421-25-000539",
+    "doc": null,
+    "ixbrl": 1,
+    "instance": "ms-20250930_htm.xml"
+   }
+  ]
+ }
+}

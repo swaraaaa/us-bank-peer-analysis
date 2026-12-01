@@ -1,0 +1,8 @@
+dropped,first,second,last,order
+(none),MS,JPM,C,MS > JPM > GS > WFC > BAC > C
+rank_profitability,MS,JPM,C,MS > JPM > GS > BAC > WFC > C
+rank_efficiency,MS,JPM,C,MS > JPM > GS > WFC > BAC > C
+rank_credit,JPM,MS,C,JPM > MS > GS > BAC > WFC > C
+rank_capital,MS,JPM,C,MS > JPM > GS > WFC > BAC > C
+rank_consistency,MS,JPM,BAC,MS > JPM > GS > WFC > C > BAC
+rank_funding,JPM,MS,C,JPM > MS > GS > BAC > WFC > C

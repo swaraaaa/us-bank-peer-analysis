@@ -1,0 +1,37 @@
+bank,metric,period,bank_reported_value,bank_definition_note,source_filing,accession
+JPM,ROTCE,FY2025,20%,rounded to whole % in 10-K,JPM 10-K 2025 (Selected financial data),0001628280-26-008131
+JPM,Overhead (efficiency) ratio,FY2025,52%,noninterest expense / total net revenue,JPM 10-K 2025,0001628280-26-008131
+JPM,ROA,FY2025,1.29%,uses daily average assets,JPM 10-K 2025,0001628280-26-008131
+JPM,Net charge-off rate,FY2025,0.74%,divides by average retained loans (excludes loans held for sale and at fair value),JPM 10-K 2025,0001628280-26-008131
+JPM,Net yield on average interest-earning assets (NIM),FY2025,2.50%,managed (FTE) basis,JPM 10-K 2025,0001628280-26-008131
+JPM,CET1 ratio (Standardized),2026-09-30,14.0%,,JPM 10-Q Q3 2026,0001628280-26-069523
+JPM,Tangible book value per share,2026-09-30,$112.64,TCE nets deferred tax liabilities on goodwill/intangibles,JPM 10-Q Q3 2026,0001628280-26-069523
+BAC,ROTCE,FY2025,14.22%,,BAC 10-K 2025 (Financial highlights),0000070858-26-000157
+BAC,Efficiency ratio,FY2025,61.65%,,BAC 10-K 2025,0000070858-26-000157
+BAC,ROA,FY2025,0.89%,uses average assets,BAC 10-K 2025,0000070858-26-000157
+BAC,Net charge-offs / average loans,FY2025,0.50%,,BAC 10-K 2025,0000070858-26-000157
+BAC,Net interest yield (NIM),FY2025,2.01%,fully taxable-equivalent basis,BAC 10-K 2025,0000070858-26-000157
+BAC,CET1 ratio (Standardized),2026-09-30,10.9%,,BAC 10-Q Q3 2026,0000070858-26-000548
+C,RoTCE,FY2025,7.7%,,Citi 10-K 2025 (five-year summary),0000831001-26-000011
+C,Efficiency ratio,FY2025,64.7%,total operating expenses / total revenues net,Citi 10-K 2025,0000831001-26-000011
+C,Return on average assets,FY2025,0.54%,,Citi 10-K 2025,0000831001-26-000011
+C,Net interest margin,FY2025,2.47%,taxable-equivalent basis,Citi 10-K 2025,0000831001-26-000011
+C,CET1 ratio (Standardized),2026-09-30,12.77%,Standardized is Citi's binding approach,Citi 10-Q Q3 2026,0000831001-26-000056
+C,Tangible book value per share,2026-09-30,$101.59,,Citi 10-Q Q3 2026,0000831001-26-000056
+WFC,ROTCE,FY2025,14.6%,,WFC 10-K 2025,0000072971-26-000133
+WFC,Efficiency ratio,FY2025,66%,noninterest expense / total revenue (rounded),WFC 10-K 2025,0000072971-26-000133
+WFC,ROA,FY2025,1.07%,,WFC 10-K 2025,0000072971-26-000133
+WFC,Net loan charge-offs / average total loans,FY2025,0.43%,,WFC 10-K 2025,0000072971-26-000133
+WFC,Net interest margin,FY2025,2.64%,taxable-equivalent basis,WFC 10-K 2025,0000072971-26-000133
+WFC,CET1 ratio (Standardized),2026-09-30,10.03%,Standardized is WFC's binding framework,WFC 10-Q Q3 2026,0000072971-26-000327
+WFC,Tangible book value per common share,2026-09-30,$44.46,,WFC 10-Q Q3 2026,0000072971-26-000327
+GS,ROTE,FY2025,16.0%,,GS 10-K 2025,0000886982-26-000091
+GS,Efficiency ratio,FY2025,64.4%,,GS 10-K 2025,0000886982-26-000091
+GS,Net earnings to average assets,FY2025,1.0%,,GS 10-K 2025,0000886982-26-000091
+GS,Net charge-off ratio,FY2025,0.6%,divides by average gross loans at amortized cost,GS 10-K 2025,0000886982-26-000091
+GS,CET1 ratio (Standardized),2026-09-30,12.4%,,GS 10-Q Q3 2026,0000886982-26-000532
+GS,Tangible book value per common share,2026-09-30,$341.43,denominator adds restricted stock units to shares outstanding,GS 10-Q Q3 2026,0000886982-26-000532
+MS,ROTCE,FY2025,21.6%,,MS 10-K 2025,0000895421-26-000086
+MS,Expense efficiency ratio,FY2025,68%,,MS 10-K 2025,0000895421-26-000086
+MS,CET1 ratio (Standardized),2026-09-30,14.9%,,MS 10-Q Q3 2026,0000895421-26-000293
+MS,Tangible book value per common share,2026-09-30,$53.96,,MS 10-Q Q3 2026,0000895421-26-000293

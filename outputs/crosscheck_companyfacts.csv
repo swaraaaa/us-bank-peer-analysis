@@ -1,0 +1,745 @@
+bank,item,period,ours,companyfacts,status
+JPM,nii,2021,52311.0,52311.0,match
+JPM,nii,2022,66710.0,66710.0,match
+JPM,nii,2023,89267.0,89267.0,match
+JPM,nii,2024,92583.0,92583.0,match
+JPM,nii,2025,95443.0,95443.0,match
+JPM,nii,9M25,70448.0,70448.0,match
+JPM,nii,9M26,77913.0,77913.0,match
+JPM,nonint_income,2021,69338.0,69338.0,match
+JPM,nonint_income,2022,61985.0,61985.0,match
+JPM,nonint_income,2023,68837.0,68837.0,match
+JPM,nonint_income,2024,84973.0,84973.0,match
+JPM,nonint_income,2025,87004.0,87004.0,match
+JPM,nonint_income,9M25,66201.0,66201.0,match
+JPM,nonint_income,9M26,79442.0,79442.0,match
+JPM,revenue_reported,2021,121649.0,121649.0,match
+JPM,revenue_reported,2022,128695.0,128695.0,match
+JPM,revenue_reported,2023,158104.0,158104.0,match
+JPM,revenue_reported,2024,177556.0,177556.0,match
+JPM,revenue_reported,2025,182447.0,182447.0,match
+JPM,nonint_expense,2021,71343.0,71343.0,match
+JPM,nonint_expense,2022,76140.0,76140.0,match
+JPM,nonint_expense,2023,87172.0,87172.0,match
+JPM,nonint_expense,2024,91797.0,91797.0,match
+JPM,nonint_expense,2025,95640.0,95640.0,match
+JPM,nonint_expense,9M25,71657.0,71657.0,match
+JPM,nonint_expense,9M26,81461.0,81461.0,match
+JPM,pretax_income,2021,59562.0,59562.0,match
+JPM,pretax_income,2022,46166.0,46166.0,match
+JPM,pretax_income,2023,61612.0,61612.0,match
+JPM,pretax_income,2024,75081.0,75081.0,match
+JPM,pretax_income,2025,72595.0,72595.0,match
+JPM,pretax_income,9M25,55435.0,55435.0,match
+JPM,pretax_income,9M26,68129.0,68129.0,match
+JPM,income_tax,2021,11228.0,11228.0,match
+JPM,income_tax,2022,8490.0,8490.0,match
+JPM,income_tax,2023,12060.0,12060.0,match
+JPM,income_tax,2024,16610.0,16610.0,match
+JPM,income_tax,2025,15547.0,15547.0,match
+JPM,income_tax,9M25,11412.0,11412.0,match
+JPM,income_tax,9M26,15175.0,15175.0,match
+JPM,net_income,2021,48334.0,48300.0,match
+JPM,net_income,2022,37676.0,37700.0,match
+JPM,net_income,2023,49552.0,49600.0,match
+JPM,net_income,2024,58471.0,58500.0,match
+JPM,net_income,2025,57048.0,57000.0,match
+JPM,net_income,9M25,44023.0,44023.0,match
+JPM,net_income,9M26,52954.0,52954.0,match
+JPM,ni_common,2021,46503.0,46503.0,match
+JPM,ni_common,2022,35892.0,35892.0,match
+JPM,ni_common,2023,47760.0,47760.0,match
+JPM,ni_common,2024,56868.0,56868.0,match
+JPM,ni_common,2025,55681.0,55681.0,match
+JPM,ni_common,9M25,42991.0,42991.0,match
+JPM,ni_common,9M26,51837.0,51837.0,match
+JPM,writeoffs,2021,4564.0,4564.0,match
+JPM,writeoffs,2022,4326.0,4326.0,match
+JPM,writeoffs,2023,7653.0,7653.0,match
+JPM,writeoffs,2024,10519.0,10519.0,match
+JPM,writeoffs,2025,12040.0,12040.0,match
+JPM,writeoffs,9M25,8941.0,8941.0,match
+JPM,writeoffs,9M26,8749.0,8749.0,match
+JPM,recoveries,2021,1699.0,1699.0,match
+JPM,recoveries,2022,1473.0,1473.0,match
+JPM,recoveries,2023,1444.0,1444.0,match
+JPM,recoveries,2024,1881.0,1881.0,match
+JPM,recoveries,2025,2191.0,2191.0,match
+JPM,recoveries,9M25,1606.0,1606.0,match
+JPM,recoveries,9M26,1863.0,1863.0,match
+JPM,assets,2020,3384757.0,3384757.0,match
+JPM,assets,2021,3743567.0,,not in API
+JPM,assets,2022,3665743.0,,not in API
+JPM,assets,2023,3875393.0,,not in API
+JPM,assets,2024,4002814.0,,not in API
+JPM,assets,2025,4424900.0,,not in API
+JPM,assets,Sep25,4560205.0,4560205.0,match
+JPM,assets,Sep26,5091545.0,5091545.0,match
+JPM,deposits,2020,2144257.0,2144257.0,match
+JPM,deposits,2021,2462303.0,,not in API
+JPM,deposits,2022,2340179.0,,not in API
+JPM,deposits,2023,2400688.0,,not in API
+JPM,deposits,2024,2406032.0,,not in API
+JPM,deposits,2025,2559320.0,,not in API
+JPM,deposits,Sep25,2548476.0,2548476.0,match
+JPM,deposits,Sep26,2780793.0,2780793.0,match
+JPM,allowance,2020,28328.0,28328.0,match
+JPM,allowance,2021,16386.0,,not in API
+JPM,allowance,2022,19726.0,,not in API
+JPM,allowance,2023,22420.0,,not in API
+JPM,allowance,2024,24345.0,,not in API
+JPM,allowance,2025,25765.0,,not in API
+JPM,allowance,Sep25,25735.0,25735.0,match
+JPM,allowance,Sep26,26272.0,26272.0,match
+JPM,equity,2020,279354.0,279354.0,match
+JPM,equity,2021,294127.0,,not in API
+JPM,equity,2022,292332.0,,not in API
+JPM,equity,2023,327878.0,,not in API
+JPM,equity,2024,344758.0,,not in API
+JPM,equity,2025,362438.0,,not in API
+JPM,equity,Sep25,360212.0,360212.0,match
+JPM,equity,Sep26,372368.0,372368.0,match
+JPM,preferred,2020,30063.0,30063.0,match
+JPM,preferred,2021,34838.0,,not in API
+JPM,preferred,2022,27404.0,,not in API
+JPM,preferred,2023,27404.0,,not in API
+JPM,preferred,2024,20050.0,,not in API
+JPM,preferred,2025,20045.0,,not in API
+JPM,preferred,Sep25,20045.0,20045.0,match
+JPM,preferred,Sep26,21040.0,21040.0,match
+JPM,goodwill,2020,49248.0,49248.0,match
+JPM,goodwill,2021,50315.0,,not in API
+JPM,goodwill,2022,51662.0,,not in API
+JPM,goodwill,2023,52634.0,,not in API
+JPM,goodwill,2024,52565.0,,not in API
+JPM,goodwill,2025,52731.0,,not in API
+JPM,goodwill,Sep25,52717.0,52717.0,match
+JPM,goodwill,Sep26,52717.0,52717.0,match
+JPM,msr,2020,3276.0,3276.0,match
+JPM,msr,2021,5494.0,,not in API
+JPM,msr,2022,7973.0,,not in API
+JPM,msr,2023,8522.0,,not in API
+JPM,msr,2024,9121.0,,not in API
+JPM,msr,2025,9167.0,,not in API
+JPM,msr,Sep25,9110.0,9110.0,match
+JPM,msr,Sep26,9775.0,9775.0,match
+BAC,nii,2021,42934.0,42934.0,match
+BAC,nii,2022,52462.0,52462.0,match
+BAC,nii,2023,56931.0,56931.0,match
+BAC,nii,2024,56060.0,56060.0,match
+BAC,nii,2025,60096.0,60096.0,match
+BAC,nii,9M25,44346.0,44346.0,match
+BAC,nii,9M26,48191.0,48191.0,match
+BAC,nonint_income,2021,46179.0,46179.0,match
+BAC,nonint_income,2022,42488.0,42488.0,match
+BAC,nonint_income,2023,45838.0,45838.0,match
+BAC,nonint_income,2024,49796.0,49796.0,match
+BAC,nonint_income,2025,53001.0,53001.0,match
+BAC,nonint_income,9M25,40384.0,40384.0,match
+BAC,nonint_income,9M26,43597.0,43597.0,match
+BAC,revenue_reported,2021,89113.0,89113.0,match
+BAC,revenue_reported,2022,94950.0,94950.0,match
+BAC,revenue_reported,2023,102769.0,102769.0,match
+BAC,revenue_reported,2024,105856.0,105856.0,match
+BAC,revenue_reported,2025,113097.0,113097.0,match
+BAC,revenue_reported,9M25,84730.0,84730.0,match
+BAC,revenue_reported,9M26,91788.0,91788.0,match
+BAC,nonint_expense,2021,59731.0,59731.0,match
+BAC,nonint_expense,2022,61438.0,61438.0,match
+BAC,nonint_expense,2023,65845.0,65845.0,match
+BAC,nonint_expense,2024,66812.0,66812.0,match
+BAC,nonint_expense,2025,69727.0,69727.0,match
+BAC,nonint_expense,9M25,52290.0,52290.0,match
+BAC,nonint_expense,9M26,56880.0,56880.0,match
+BAC,pretax_income,2021,33976.0,33976.0,match
+BAC,pretax_income,2022,30969.0,30969.0,match
+BAC,pretax_income,2023,32530.0,32530.0,match
+BAC,pretax_income,2024,33223.0,33223.0,match
+BAC,pretax_income,2025,37695.0,37695.0,match
+BAC,pretax_income,9M25,28073.0,28073.0,match
+BAC,pretax_income,9M26,30936.0,30936.0,match
+BAC,income_tax,2021,1998.0,1998.0,match
+BAC,income_tax,2022,3441.0,3441.0,match
+BAC,income_tax,2023,6225.0,6225.0,match
+BAC,income_tax,2024,6250.0,6250.0,match
+BAC,income_tax,2025,7186.0,7186.0,match
+BAC,income_tax,9M25,5211.0,5211.0,match
+BAC,income_tax,9M26,6345.0,6345.0,match
+BAC,net_income,2021,31978.0,31978.0,match
+BAC,net_income,2022,27528.0,27528.0,match
+BAC,net_income,2023,26305.0,26305.0,match
+BAC,net_income,2024,26973.0,26973.0,match
+BAC,net_income,2025,30509.0,30509.0,match
+BAC,net_income,9M25,22862.0,22862.0,match
+BAC,net_income,9M26,24591.0,24591.0,match
+BAC,ni_common,2021,30557.0,30557.0,match
+BAC,ni_common,2022,26015.0,26015.0,match
+BAC,ni_common,2023,24656.0,24656.0,match
+BAC,ni_common,2024,25344.0,25344.0,match
+BAC,ni_common,2025,29055.0,29055.0,match
+BAC,ni_common,9M25,21736.0,21736.0,match
+BAC,ni_common,9M26,23444.0,23444.0,match
+BAC,writeoffs,2021,3797.0,3797.0,match
+BAC,writeoffs,2022,3439.0,3439.0,match
+BAC,writeoffs,2023,4817.0,4817.0,match
+BAC,writeoffs,2024,7054.0,7054.0,match
+BAC,writeoffs,2025,6851.0,6851.0,match
+BAC,writeoffs,9M25,5258.0,5258.0,match
+BAC,writeoffs,9M26,5144.0,5144.0,match
+BAC,recoveries,2021,1554.0,1554.0,match
+BAC,recoveries,2022,1267.0,1267.0,match
+BAC,recoveries,2023,1018.0,1018.0,match
+BAC,recoveries,2024,1023.0,1023.0,match
+BAC,recoveries,2025,1220.0,1220.0,match
+BAC,recoveries,9M25,914.0,914.0,match
+BAC,recoveries,9M26,974.0,974.0,match
+BAC,assets,2020,2819627.0,2819627.0,match
+BAC,assets,2021,3169495.0,,not in API
+BAC,assets,2022,3051375.0,,not in API
+BAC,assets,2023,3180151.0,,not in API
+BAC,assets,2024,3261299.0,,not in API
+BAC,assets,2025,3411738.0,,not in API
+BAC,assets,Sep25,3403149.0,3403149.0,match
+BAC,assets,Sep26,3427704.0,3427704.0,match
+BAC,deposits,2020,1795480.0,1795480.0,match
+BAC,deposits,2021,2064446.0,,not in API
+BAC,deposits,2022,1930341.0,,not in API
+BAC,deposits,2023,1923827.0,,not in API
+BAC,deposits,2024,1965467.0,,not in API
+BAC,deposits,2025,2018729.0,,not in API
+BAC,deposits,Sep25,2002208.0,2002208.0,match
+BAC,deposits,Sep26,2038758.0,2038758.0,match
+BAC,loans,2020,927861.0,927861.0,match
+BAC,loans,2021,979124.0,,not in API
+BAC,loans,2022,1045747.0,,not in API
+BAC,loans,2023,1053732.0,,not in API
+BAC,loans,2024,1095835.0,,not in API
+BAC,loans,2025,1185700.0,,not in API
+BAC,loans,Sep25,1165900.0,1165900.0,match
+BAC,loans,Sep26,1251260.0,1251260.0,match
+BAC,allowance,2020,18802.0,18802.0,match
+BAC,allowance,2021,12387.0,,not in API
+BAC,allowance,2022,12682.0,,not in API
+BAC,allowance,2023,13342.0,,not in API
+BAC,allowance,2024,13240.0,,not in API
+BAC,allowance,2025,13203.0,,not in API
+BAC,allowance,Sep25,13252.0,13252.0,match
+BAC,allowance,Sep26,13005.0,13005.0,match
+BAC,equity,2020,272924.0,272924.0,match
+BAC,equity,2021,270066.0,,not in API
+BAC,equity,2022,273197.0,,not in API
+BAC,equity,2023,290209.0,,not in API
+BAC,equity,2024,293963.0,,not in API
+BAC,equity,2025,303243.0,,not in API
+BAC,equity,Sep25,302437.0,302437.0,match
+BAC,equity,Sep26,296749.0,296749.0,match
+BAC,preferred,2021,24708.0,,not in API
+BAC,preferred,2022,28397.0,,not in API
+BAC,goodwill,2020,68951.0,68951.0,match
+BAC,goodwill,2021,69022.0,,not in API
+BAC,goodwill,2022,69022.0,,not in API
+BAC,goodwill,2023,69021.0,,not in API
+BAC,goodwill,2024,69021.0,,not in API
+BAC,goodwill,2025,69021.0,,not in API
+BAC,goodwill,Sep25,69021.0,69021.0,match
+BAC,goodwill,Sep26,69021.0,69021.0,match
+BAC,intangibles,2020,2200.0,2200.0,match
+BAC,intangibles,2021,2200.0,,not in API
+BAC,intangibles,2022,2100.0,,not in API
+BAC,intangibles,2023,2000.0,,not in API
+BAC,intangibles,2024,2000.0,,not in API
+BAC,intangibles,2025,1800.0,,not in API
+BAC,intangibles,Sep25,1900.0,1900.0,match
+BAC,intangibles,Sep26,1800.0,1800.0,match
+C,nii,2021,42494.0,42494.0,match
+C,nii,2022,48668.0,48668.0,match
+C,nii,2023,54900.0,54900.0,match
+C,nii,2024,54095.0,54095.0,match
+C,nii,2025,59792.0,59792.0,match
+C,nii,9M25,44127.0,44127.0,match
+C,nii,9M26,49848.0,,not in API
+C,nonint_income,2021,29390.0,29390.0,match
+C,nonint_income,2022,26670.0,26670.0,match
+C,nonint_income,2023,23166.0,23166.0,match
+C,nonint_income,2024,26627.0,26627.0,match
+C,nonint_income,2025,25433.0,25433.0,match
+C,nonint_income,9M25,21227.0,21227.0,match
+C,nonint_income,9M26,23396.0,,not in API
+C,revenue_reported,2021,71884.0,71884.0,match
+C,revenue_reported,2022,75338.0,75338.0,match
+C,revenue_reported,2023,78066.0,78066.0,match
+C,revenue_reported,2024,80722.0,80722.0,match
+C,revenue_reported,2025,85225.0,85225.0,match
+C,revenue_reported,9M25,65354.0,65354.0,match
+C,revenue_reported,9M26,73244.0,,not in API
+C,nonint_expense,2021,48193.0,48193.0,match
+C,nonint_expense,2022,51292.0,51292.0,match
+C,nonint_expense,2023,55970.0,55970.0,match
+C,nonint_expense,2024,53567.0,53567.0,match
+C,nonint_expense,2025,55132.0,55132.0,match
+C,nonint_expense,9M25,41292.0,41292.0,match
+C,nonint_expense,9M26,42478.0,,not in API
+C,pretax_income,2021,27469.0,27469.0,match
+C,pretax_income,2022,18807.0,18807.0,match
+C,pretax_income,2023,12910.0,12910.0,match
+C,pretax_income,2024,17046.0,17046.0,match
+C,pretax_income,2025,19828.0,19828.0,match
+C,pretax_income,9M25,16017.0,16017.0,match
+C,pretax_income,9M26,22853.0,,not in API
+C,income_tax,2021,5451.0,5451.0,match
+C,income_tax,2022,3642.0,3642.0,match
+C,income_tax,2023,3528.0,3528.0,match
+C,income_tax,2024,4211.0,4211.0,match
+C,income_tax,2025,5373.0,5373.0,match
+C,income_tax,9M25,4085.0,4085.0,match
+C,income_tax,9M26,5470.0,,not in API
+C,net_income,2021,21952.0,21952.0,match
+C,net_income,2022,14845.0,14845.0,match
+C,net_income,2023,9228.0,9228.0,match
+C,net_income,2024,12682.0,12682.0,match
+C,net_income,2025,14306.0,14306.0,match
+C,net_income,9M25,11835.0,11835.0,match
+C,net_income,9M26,16861.0,,not in API
+C,ni_common,2021,20758.0,20758.0,match
+C,ni_common,2022,13700.0,13700.0,match
+C,ni_common,2023,7850.0,7850.0,match
+C,ni_common,2024,11458.0,11458.0,match
+C,ni_common,2025,13021.0,13021.0,match
+C,ni_common,9M25,10872.0,10872.0,match
+C,ni_common,9M26,15710.0,,not in API
+C,minority_interest,2021,73.0,73.0,match
+C,minority_interest,2022,89.0,89.0,match
+C,minority_interest,2023,153.0,153.0,match
+C,minority_interest,2024,151.0,151.0,match
+C,minority_interest,2025,146.0,146.0,match
+C,minority_interest,9M25,95.0,95.0,match
+C,minority_interest,9M26,521.0,,not in API
+C,discontinued_ops,2021,7.0,7.0,match
+C,discontinued_ops,2022,-231.0,-231.0,match
+C,discontinued_ops,2023,-1.0,-1.0,match
+C,discontinued_ops,2024,-2.0,-2.0,match
+C,discontinued_ops,2025,-3.0,-3.0,match
+C,discontinued_ops,9M25,-2.0,-2.0,match
+C,discontinued_ops,9M26,-1.0,,not in API
+C,writeoffs,2021,6720.0,6720.0,match
+C,writeoffs,2022,5156.0,5156.0,match
+C,writeoffs,2023,7881.0,7881.0,match
+C,writeoffs,2024,10694.0,10694.0,match
+C,writeoffs,2025,11099.0,11099.0,match
+C,writeoffs,9M25,8375.0,8375.0,match
+C,writeoffs,9M26,8575.0,,not in API
+C,recoveries,2021,1825.0,1825.0,match
+C,recoveries,2022,1367.0,1367.0,match
+C,recoveries,2023,1444.0,1444.0,match
+C,recoveries,2024,1694.0,1694.0,match
+C,recoveries,2025,2002.0,2002.0,match
+C,recoveries,9M25,1468.0,1468.0,match
+C,recoveries,9M26,1746.0,,not in API
+C,assets,2020,2260090.0,2260000.0,match
+C,assets,2021,2291413.0,,not in API
+C,assets,2022,2416676.0,,not in API
+C,assets,2023,2411834.0,,not in API
+C,assets,2024,2352945.0,,not in API
+C,assets,2025,2657202.0,,not in API
+C,assets,Sep25,2642475.0,2642475.0,match
+C,assets,Sep26,2941271.0,,not in API
+C,deposits,2020,1280671.0,1280671.0,match
+C,deposits,2021,1317230.0,,not in API
+C,deposits,2022,1365954.0,,not in API
+C,deposits,2023,1308681.0,,not in API
+C,deposits,2024,1284458.0,,not in API
+C,deposits,2025,1403573.0,,not in API
+C,deposits,Sep25,1383929.0,1383929.0,match
+C,deposits,Sep26,1505322.0,,not in API
+C,loans,2020,675883.0,675883.0,match
+C,loans,2021,667767.0,,not in API
+C,loans,2022,657221.0,,not in API
+C,loans,2023,689362.0,,not in API
+C,loans,2024,694488.0,,not in API
+C,loans,2025,752230.0,,not in API
+C,loans,Sep25,733905.0,733905.0,match
+C,loans,Sep26,819705.0,,not in API
+C,allowance,2020,24956.0,24956.0,match
+C,allowance,2021,16455.0,,not in API
+C,allowance,2022,16974.0,,not in API
+C,allowance,2023,18145.0,,not in API
+C,allowance,2024,18574.0,,not in API
+C,allowance,2025,19247.0,,not in API
+C,allowance,Sep25,19206.0,19206.0,match
+C,allowance,Sep26,20091.0,,not in API
+C,equity,2020,199442.0,199442.0,match
+C,equity,2021,201972.0,,not in API
+C,equity,2022,201189.0,,not in API
+C,equity,2023,205453.0,,not in API
+C,equity,2024,208598.0,,not in API
+C,equity,2025,212291.0,,not in API
+C,equity,Sep25,213023.0,213023.0,match
+C,equity,Sep26,209409.0,,not in API
+C,preferred,2020,19480.0,19480.0,match
+C,preferred,2021,18995.0,,not in API
+C,preferred,2022,18995.0,,not in API
+C,preferred,2023,17600.0,,not in API
+C,preferred,2024,17850.0,,not in API
+C,preferred,2025,20050.0,,not in API
+C,preferred,Sep25,19050.0,19050.0,match
+C,preferred,Sep26,18050.0,,not in API
+C,goodwill,2020,22162.0,22162.0,match
+C,goodwill,2021,21299.0,,not in API
+C,goodwill,2022,19691.0,,not in API
+C,goodwill,2023,20098.0,,not in API
+C,goodwill,2024,19300.0,,not in API
+C,goodwill,2025,19098.0,,not in API
+C,goodwill,Sep25,19126.0,19126.0,match
+C,goodwill,Sep26,19072.0,,not in API
+C,intangibles,2020,4747.0,4747.0,match
+C,intangibles,2021,4495.0,,not in API
+C,intangibles,2022,4428.0,,not in API
+C,intangibles,2023,4421.0,,not in API
+C,intangibles,2024,4494.0,,not in API
+C,intangibles,2025,4284.0,,not in API
+C,intangibles,Sep25,4330.0,4330.0,match
+C,intangibles,Sep26,5033.0,,not in API
+C,msr,2025,759.0,,not in API
+C,msr,Sep26,895.0,,not in API
+WFC,nii,2021,35779.0,35779.0,match
+WFC,nii,2022,44950.0,44950.0,match
+WFC,nii,2023,52375.0,52375.0,match
+WFC,nii,2024,47676.0,47676.0,match
+WFC,nii,2025,47484.0,47484.0,match
+WFC,nii,9M25,35153.0,35153.0,match
+WFC,nii,9M26,36930.0,36930.0,match
+WFC,nonint_income,2021,43387.0,43387.0,match
+WFC,nonint_income,2022,29418.0,29418.0,match
+WFC,nonint_income,2023,30222.0,30222.0,match
+WFC,nonint_income,2024,34620.0,34620.0,match
+WFC,nonint_income,2025,36215.0,36215.0,match
+WFC,nonint_income,9M25,27254.0,27254.0,match
+WFC,nonint_income,9M26,29008.0,29008.0,match
+WFC,nonint_expense,2021,53758.0,53758.0,match
+WFC,nonint_expense,2022,57205.0,57205.0,match
+WFC,nonint_expense,2023,55562.0,55562.0,match
+WFC,nonint_expense,2024,54598.0,54598.0,match
+WFC,nonint_expense,2025,54842.0,54842.0,match
+WFC,nonint_expense,9M25,41116.0,41116.0,match
+WFC,nonint_expense,9M26,41734.0,41734.0,match
+WFC,pretax_income,2021,29563.0,29563.0,match
+WFC,pretax_income,2022,15629.0,15629.0,match
+WFC,pretax_income,2023,21636.0,21636.0,match
+WFC,pretax_income,2024,23364.0,23364.0,match
+WFC,pretax_income,2025,25199.0,25199.0,match
+WFC,pretax_income,9M25,18673.0,18673.0,match
+WFC,pretax_income,9M26,21126.0,21126.0,match
+WFC,income_tax,2021,5764.0,5764.0,match
+WFC,income_tax,2022,2251.0,2251.0,match
+WFC,income_tax,2023,2607.0,2607.0,match
+WFC,income_tax,2024,3399.0,3399.0,match
+WFC,income_tax,2025,3841.0,3841.0,match
+WFC,income_tax,9M25,2738.0,2738.0,match
+WFC,income_tax,9M26,3254.0,3254.0,match
+WFC,net_income,2021,22109.0,22109.0,match
+WFC,net_income,2022,13677.0,13677.0,match
+WFC,net_income,2023,19142.0,19142.0,match
+WFC,net_income,2024,19722.0,19722.0,match
+WFC,net_income,2025,21338.0,21338.0,match
+WFC,net_income,9M25,15977.0,15977.0,match
+WFC,net_income,9M26,17611.0,17611.0,match
+WFC,ni_common,2021,20818.0,20818.0,match
+WFC,ni_common,2022,12562.0,12562.0,match
+WFC,ni_common,2023,17982.0,17982.0,match
+WFC,ni_common,2024,18606.0,18606.0,match
+WFC,ni_common,2025,20285.0,20285.0,match
+WFC,ni_common,9M25,15171.0,15171.0,match
+WFC,ni_common,9M26,16863.0,16863.0,match
+WFC,minority_interest,2021,1690.0,1690.0,match
+WFC,minority_interest,2022,-299.0,-299.0,match
+WFC,minority_interest,2023,-113.0,-113.0,match
+WFC,minority_interest,2024,243.0,243.0,match
+WFC,minority_interest,2025,20.0,20.0,match
+WFC,minority_interest,9M25,-42.0,-42.0,match
+WFC,minority_interest,9M26,261.0,261.0,match
+WFC,assets,2020,1952911.0,1952911.0,match
+WFC,assets,2021,1948068.0,,not in API
+WFC,assets,2022,1881020.0,,not in API
+WFC,assets,2023,1932468.0,,not in API
+WFC,assets,2024,1929845.0,,not in API
+WFC,assets,2025,2148631.0,,not in API
+WFC,assets,Sep25,2062926.0,2062926.0,match
+WFC,assets,Sep26,2253291.0,2253291.0,match
+WFC,deposits,2020,1404381.0,1404381.0,match
+WFC,deposits,2021,1482479.0,,not in API
+WFC,deposits,2022,1383985.0,,not in API
+WFC,deposits,2023,1358173.0,,not in API
+WFC,deposits,2024,1371804.0,,not in API
+WFC,deposits,2025,1426207.0,,not in API
+WFC,deposits,Sep25,1367361.0,1367361.0,match
+WFC,deposits,Sep26,1502652.0,1502652.0,match
+WFC,loans,2020,887637.0,887637.0,match
+WFC,equity,2020,184680.0,184680.0,match
+WFC,equity,2021,187606.0,,not in API
+WFC,equity,2022,180227.0,,not in API
+WFC,equity,2023,185735.0,,not in API
+WFC,equity,2024,179120.0,,not in API
+WFC,equity,2025,181117.0,,not in API
+WFC,equity,Sep25,181154.0,181154.0,match
+WFC,equity,Sep26,175760.0,175760.0,match
+WFC,preferred,2020,21136.0,21136.0,match
+WFC,preferred,2021,20057.0,,not in API
+WFC,preferred,2022,19448.0,,not in API
+WFC,preferred,2023,19448.0,,not in API
+WFC,preferred,2024,18608.0,,not in API
+WFC,preferred,2025,16608.0,,not in API
+WFC,preferred,Sep25,16608.0,16608.0,match
+WFC,preferred,Sep26,17098.0,17098.0,match
+WFC,goodwill,2020,26392.0,26392.0,match
+WFC,goodwill,2021,25180.0,,not in API
+WFC,goodwill,2022,25173.0,,not in API
+WFC,goodwill,2023,25175.0,,not in API
+WFC,goodwill,2024,25167.0,,not in API
+WFC,goodwill,2025,24967.0,,not in API
+WFC,goodwill,Sep25,25069.0,25069.0,match
+WFC,goodwill,Sep26,24963.0,24963.0,match
+WFC,msr,2020,6125.0,6125.0,match
+WFC,msr,2021,6920.0,,not in API
+GS,nii,2021,6470.0,6470.0,match
+GS,nii,2022,7678.0,7678.0,match
+GS,nii,2023,6351.0,6351.0,match
+GS,nii,2024,8056.0,8056.0,match
+GS,nii,2025,13559.0,13559.0,match
+GS,nii,9M25,9851.0,9851.0,match
+GS,nii,9M26,11279.0,11279.0,match
+GS,nonint_income,2021,52869.0,52869.0,match
+GS,nonint_income,2022,39687.0,39687.0,match
+GS,nonint_income,2023,39903.0,39903.0,match
+GS,nonint_income,2024,45456.0,45456.0,match
+GS,nonint_income,2025,44724.0,44724.0,match
+GS,nonint_income,9M25,34978.0,34978.0,match
+GS,nonint_income,9M26,44965.0,44965.0,match
+GS,nonint_expense,2021,31938.0,31938.0,match
+GS,nonint_expense,2022,31164.0,31164.0,match
+GS,nonint_expense,2023,34487.0,34487.0,match
+GS,nonint_expense,2024,33767.0,33767.0,match
+GS,nonint_expense,2025,37544.0,37544.0,match
+GS,nonint_expense,9M25,27822.0,27822.0,match
+GS,nonint_expense,9M26,33407.0,33407.0,match
+GS,pretax_income,2021,27044.0,27044.0,match
+GS,pretax_income,2022,13486.0,13486.0,match
+GS,pretax_income,2023,10739.0,10739.0,match
+GS,pretax_income,2024,18397.0,18397.0,match
+GS,pretax_income,2025,21852.0,21852.0,match
+GS,pretax_income,9M25,15997.0,15997.0,match
+GS,pretax_income,9M26,22052.0,22052.0,match
+GS,income_tax,2021,5409.0,5409.0,match
+GS,income_tax,2022,2225.0,2225.0,match
+GS,income_tax,2023,2223.0,2223.0,match
+GS,income_tax,2024,4121.0,4121.0,match
+GS,income_tax,2025,4676.0,4676.0,match
+GS,income_tax,9M25,3438.0,3438.0,match
+GS,income_tax,9M26,4500.0,4500.0,match
+GS,net_income,2021,21635.0,21635.0,match
+GS,net_income,2022,11261.0,11261.0,match
+GS,net_income,2023,8516.0,8516.0,match
+GS,net_income,2024,14276.0,14276.0,match
+GS,net_income,2025,17176.0,17176.0,match
+GS,net_income,9M25,12559.0,12559.0,match
+GS,net_income,9M26,17552.0,17552.0,match
+GS,ni_common,2021,21151.0,21151.0,match
+GS,ni_common,2022,10764.0,10764.0,match
+GS,ni_common,2023,7907.0,7907.0,match
+GS,ni_common,2024,13525.0,13525.0,match
+GS,ni_common,2025,16300.0,16300.0,match
+GS,ni_common,9M25,11916.0,11916.0,match
+GS,ni_common,9M26,16924.0,16924.0,match
+GS,writeoffs,2021,333.0,333.0,match
+GS,writeoffs,2022,873.0,873.0,match
+GS,writeoffs,2023,1701.0,1701.0,match
+GS,writeoffs,2024,1640.0,1640.0,match
+GS,writeoffs,2025,1457.0,1457.0,match
+GS,writeoffs,9M25,1122.0,1122.0,match
+GS,writeoffs,9M26,362.0,362.0,match
+GS,recoveries,2022,147.0,147.0,match
+GS,recoveries,2023,153.0,153.0,match
+GS,recoveries,2024,225.0,225.0,match
+GS,recoveries,2025,207.0,207.0,match
+GS,recoveries,9M25,152.0,152.0,match
+GS,recoveries,9M26,14.0,14.0,match
+GS,assets,2020,1163028.0,1163028.0,match
+GS,assets,2021,1463988.0,,not in API
+GS,assets,2022,1441799.0,,not in API
+GS,assets,2023,1641594.0,,not in API
+GS,assets,2024,1675972.0,,not in API
+GS,assets,2025,1809320.0,,not in API
+GS,assets,Sep25,1807982.0,1807982.0,match
+GS,assets,Sep26,2180426.0,2180426.0,match
+GS,deposits,2020,259962.0,259962.0,match
+GS,deposits,2021,364227.0,,not in API
+GS,deposits,2022,386665.0,,not in API
+GS,deposits,2023,428417.0,,not in API
+GS,deposits,2024,433013.0,,not in API
+GS,deposits,2025,501422.0,,not in API
+GS,deposits,Sep25,490249.0,490249.0,match
+GS,deposits,Sep26,567875.0,567875.0,match
+GS,loans,2020,119989.0,119989.0,match
+GS,loans,2021,162135.0,,not in API
+GS,loans,2022,184829.0,,not in API
+GS,loans,2023,188408.0,,not in API
+GS,loans,2024,200866.0,,not in API
+GS,loans,2025,239882.0,,not in API
+GS,loans,Sep25,226887.0,226887.0,match
+GS,loans,Sep26,277955.0,277955.0,match
+GS,allowance,2020,3874.0,3874.0,match
+GS,allowance,2021,3573.0,,not in API
+GS,allowance,2022,5543.0,,not in API
+GS,allowance,2023,5050.0,,not in API
+GS,allowance,2024,4666.0,,not in API
+GS,allowance,2025,2148.0,,not in API
+GS,allowance,Sep25,4508.0,4508.0,match
+GS,allowance,Sep26,2310.0,2310.0,match
+GS,equity,2020,95932.0,95932.0,match
+GS,equity,2021,109926.0,,not in API
+GS,equity,2022,117189.0,,not in API
+GS,equity,2023,116905.0,,not in API
+GS,equity,2024,121996.0,,not in API
+GS,equity,2025,124972.0,,not in API
+GS,equity,Sep25,124402.0,124402.0,match
+GS,equity,Sep26,124929.0,124929.0,match
+GS,preferred,2020,11203.0,11203.0,match
+GS,preferred,2021,10703.0,,not in API
+GS,preferred,2022,10703.0,,not in API
+GS,preferred,2023,11203.0,,not in API
+GS,preferred,2024,13253.0,,not in API
+GS,preferred,2025,15153.0,,not in API
+GS,preferred,Sep25,15153.0,15153.0,match
+GS,preferred,Sep26,14778.0,14778.0,match
+GS,goodwill,2020,4332.0,4332.0,match
+GS,goodwill,2021,4285.0,,not in API
+GS,goodwill,2022,6374.0,,not in API
+GS,goodwill,2023,5916.0,,not in API
+GS,goodwill,2024,5853.0,,not in API
+GS,goodwill,2025,5949.0,,not in API
+GS,goodwill,Sep25,5950.0,5950.0,match
+GS,goodwill,Sep26,7338.0,7338.0,match
+GS,intangibles,2020,630.0,630.0,match
+GS,intangibles,2021,418.0,,not in API
+GS,intangibles,2022,2009.0,,not in API
+GS,intangibles,2023,1177.0,,not in API
+GS,intangibles,2024,847.0,,not in API
+GS,intangibles,2025,842.0,,not in API
+GS,intangibles,Sep25,864.0,864.0,match
+GS,intangibles,Sep26,1886.0,1886.0,match
+MS,nii,2021,8045.0,8045.0,match
+MS,nii,2022,9327.0,9327.0,match
+MS,nii,2023,8230.0,8230.0,match
+MS,nii,2024,8611.0,8611.0,match
+MS,nii,2025,10046.0,10046.0,match
+MS,nii,9M25,7191.0,7191.0,match
+MS,nii,9M26,8733.0,8733.0,match
+MS,nonint_income,2021,51710.0,51710.0,match
+MS,nonint_income,2022,44341.0,44341.0,match
+MS,nonint_income,2023,45913.0,45913.0,match
+MS,nonint_income,2024,53150.0,53150.0,match
+MS,nonint_income,2025,60599.0,60599.0,match
+MS,nonint_income,9M25,45564.0,45564.0,match
+MS,nonint_income,9M26,53533.0,53533.0,match
+MS,nonint_expense,2021,40083.0,40083.0,match
+MS,nonint_expense,2022,39299.0,39299.0,match
+MS,nonint_expense,2023,41798.0,41798.0,match
+MS,nonint_expense,2024,43901.0,43901.0,match
+MS,nonint_expense,2025,48342.0,48342.0,match
+MS,nonint_expense,9M25,36230.0,36230.0,match
+MS,nonint_expense,9M26,41085.0,41085.0,match
+MS,pretax_income,2021,19668.0,19668.0,match
+MS,pretax_income,2022,14089.0,14089.0,match
+MS,pretax_income,2023,11813.0,11813.0,match
+MS,pretax_income,2024,17596.0,17596.0,match
+MS,pretax_income,2025,21954.0,21954.0,match
+MS,pretax_income,9M25,16194.0,16194.0,match
+MS,pretax_income,9M26,20837.0,20837.0,match
+MS,income_tax,2021,4548.0,4548.0,match
+MS,income_tax,2022,2910.0,2910.0,match
+MS,income_tax,2023,2583.0,2583.0,match
+MS,income_tax,2024,4067.0,4067.0,match
+MS,income_tax,2025,4929.0,4929.0,match
+MS,income_tax,9M25,3593.0,3593.0,match
+MS,income_tax,9M26,4577.0,4577.0,match
+MS,net_income,2021,15034.0,15034.0,match
+MS,net_income,2022,11029.0,11029.0,match
+MS,net_income,2023,9087.0,9087.0,match
+MS,net_income,2024,13390.0,13390.0,match
+MS,net_income,2025,16861.0,16861.0,match
+MS,net_income,9M25,12464.0,12464.0,match
+MS,net_income,9M26,16057.0,16057.0,match
+MS,ni_common,2021,14566.0,14566.0,match
+MS,ni_common,2022,10540.0,10540.0,match
+MS,ni_common,2023,8530.0,8530.0,match
+MS,ni_common,2024,12800.0,12800.0,match
+MS,ni_common,2025,16249.0,16249.0,match
+MS,ni_common,9M25,11999.0,11999.0,match
+MS,ni_common,9M26,15598.0,15598.0,match
+MS,minority_interest,2021,86.0,86.0,match
+MS,minority_interest,2022,150.0,150.0,match
+MS,minority_interest,2023,143.0,143.0,match
+MS,minority_interest,2024,139.0,139.0,match
+MS,minority_interest,2025,164.0,164.0,match
+MS,minority_interest,9M25,137.0,137.0,match
+MS,minority_interest,9M26,203.0,203.0,match
+MS,writeoffs,2021,126.0,126.0,match
+MS,writeoffs,2022,31.0,31.0,match
+MS,writeoffs,2023,167.0,167.0,match
+MS,writeoffs,2024,242.0,242.0,match
+MS,writeoffs,2025,214.0,214.0,match
+MS,writeoffs,9M25,126.0,126.0,match
+MS,writeoffs,9M26,178.0,178.0,match
+MS,recoveries,2022,7.0,7.0,match
+MS,recoveries,2023,2.0,2.0,match
+MS,recoveries,2024,7.0,7.0,match
+MS,recoveries,2025,22.0,22.0,match
+MS,recoveries,9M25,21.0,21.0,match
+MS,recoveries,9M26,2.0,2.0,match
+MS,assets,2020,1115862.0,1115862.0,match
+MS,assets,2021,1188140.0,,not in API
+MS,assets,2022,1180231.0,,not in API
+MS,assets,2023,1193693.0,,not in API
+MS,assets,2024,1215071.0,,not in API
+MS,assets,2025,1420270.0,,not in API
+MS,assets,Sep25,1364806.0,1364806.0,match
+MS,assets,Sep26,1692027.0,1692027.0,match
+MS,deposits,2020,310782.0,310782.0,match
+MS,deposits,2021,347574.0,,not in API
+MS,deposits,2022,356646.0,,not in API
+MS,deposits,2023,351804.0,,not in API
+MS,deposits,2024,376007.0,,not in API
+MS,deposits,2025,415523.0,,not in API
+MS,deposits,Sep25,405480.0,405480.0,match
+MS,deposits,Sep26,478377.0,478377.0,match
+MS,allowance,2020,835.0,835.0,match
+MS,allowance,2021,654.0,,not in API
+MS,allowance,2022,839.0,,not in API
+MS,allowance,2023,1169.0,,not in API
+MS,allowance,2024,1066.0,,not in API
+MS,allowance,2025,1132.0,,not in API
+MS,allowance,Sep25,1213.0,1213.0,match
+MS,allowance,Sep26,1244.0,1244.0,match
+MS,equity,2020,101781.0,101781.0,match
+MS,equity,2021,105441.0,,not in API
+MS,equity,2022,100141.0,,not in API
+MS,equity,2023,99038.0,,not in API
+MS,equity,2024,104511.0,,not in API
+MS,equity,2025,111632.0,,not in API
+MS,equity,Sep25,109962.0,109962.0,match
+MS,equity,Sep26,117109.0,117109.0,match
+MS,goodwill,2020,11635.0,11635.0,match
+MS,goodwill,2021,16833.0,,not in API
+MS,goodwill,2022,16652.0,,not in API
+MS,goodwill,2023,16707.0,,not in API
+MS,goodwill,2024,16706.0,,not in API
+MS,goodwill,2025,16726.0,,not in API
+MS,goodwill,Sep25,16725.0,16725.0,match
+MS,goodwill,Sep26,17108.0,17108.0,match
+MS,intangibles,2020,4980.0,4980.0,match
+MS,intangibles,2021,8360.0,,not in API
+MS,intangibles,2022,7618.0,,not in API
+MS,intangibles,2023,7055.0,,not in API
+MS,intangibles,2024,6453.0,,not in API
+MS,intangibles,2025,6010.0,,not in API
+MS,intangibles,Sep25,6097.0,6097.0,match
+MS,intangibles,Sep26,5787.0,5787.0,match

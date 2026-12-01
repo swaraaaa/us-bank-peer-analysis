@@ -1,0 +1,971 @@
+bank,item,value,tag,accn,form,filed,n_filings,restated_by,period,name
+JPM,nii,52311.0,InterestIncomeExpenseNet,0000019617-24-000225,10-K,2024-02-16,3,0.0,2021,JPMorgan Chase
+JPM,nii,66710.0,InterestIncomeExpenseNet,0000019617-25-000270,10-K,2025-02-14,3,0.0,2022,JPMorgan Chase
+JPM,nii,89267.0,InterestIncomeExpenseNet,0001628280-26-008131,10-K,2026-02-13,3,0.0,2023,JPMorgan Chase
+JPM,nii,92583.0,InterestIncomeExpenseNet,0001628280-26-008131,10-K,2026-02-13,2,0.0,2024,JPMorgan Chase
+JPM,nii,95443.0,InterestIncomeExpenseNet,0001628280-26-008131,10-K,2026-02-13,1,0.0,2025,JPMorgan Chase
+JPM,nii,70448.0,InterestIncomeExpenseNet,0001628280-26-069523,10-Q,2026-11-03,2,0.0,9M25,JPMorgan Chase
+JPM,nii,77913.0,InterestIncomeExpenseNet,0001628280-26-069523,10-Q,2026-11-03,1,0.0,9M26,JPMorgan Chase
+JPM,nonint_income,69338.0,NoninterestIncome,0000019617-24-000225,10-K,2024-02-16,3,0.0,2021,JPMorgan Chase
+JPM,nonint_income,61985.0,NoninterestIncome,0000019617-25-000270,10-K,2025-02-14,3,0.0,2022,JPMorgan Chase
+JPM,nonint_income,68837.0,NoninterestIncome,0001628280-26-008131,10-K,2026-02-13,3,0.0,2023,JPMorgan Chase
+JPM,nonint_income,84973.0,NoninterestIncome,0001628280-26-008131,10-K,2026-02-13,2,0.0,2024,JPMorgan Chase
+JPM,nonint_income,87004.0,NoninterestIncome,0001628280-26-008131,10-K,2026-02-13,1,0.0,2025,JPMorgan Chase
+JPM,nonint_income,66201.0,NoninterestIncome,0001628280-26-069523,10-Q,2026-11-03,2,0.0,9M25,JPMorgan Chase
+JPM,nonint_income,79442.0,NoninterestIncome,0001628280-26-069523,10-Q,2026-11-03,1,0.0,9M26,JPMorgan Chase
+JPM,revenue_reported,121649.0,Revenues,0000019617-24-000225,10-K,2024-02-16,3,0.0,2021,JPMorgan Chase
+JPM,revenue_reported,128695.0,Revenues,0000019617-25-000270,10-K,2025-02-14,3,0.0,2022,JPMorgan Chase
+JPM,revenue_reported,158104.0,Revenues,0001628280-26-008131,10-K,2026-02-13,3,0.0,2023,JPMorgan Chase
+JPM,revenue_reported,177556.0,Revenues,0001628280-26-008131,10-K,2026-02-13,2,0.0,2024,JPMorgan Chase
+JPM,revenue_reported,182447.0,Revenues,0001628280-26-008131,10-K,2026-02-13,1,0.0,2025,JPMorgan Chase
+JPM,nonint_expense,71343.0,NoninterestExpense,0000019617-24-000225,10-K,2024-02-16,3,0.0,2021,JPMorgan Chase
+JPM,nonint_expense,76140.0,NoninterestExpense,0000019617-25-000270,10-K,2025-02-14,3,0.0,2022,JPMorgan Chase
+JPM,nonint_expense,87172.0,NoninterestExpense,0001628280-26-008131,10-K,2026-02-13,3,0.0,2023,JPMorgan Chase
+JPM,nonint_expense,91797.0,NoninterestExpense,0001628280-26-008131,10-K,2026-02-13,2,0.0,2024,JPMorgan Chase
+JPM,nonint_expense,95640.0,NoninterestExpense,0001628280-26-008131,10-K,2026-02-13,1,0.0,2025,JPMorgan Chase
+JPM,nonint_expense,71657.0,NoninterestExpense,0001628280-26-069523,10-Q,2026-11-03,2,0.0,9M25,JPMorgan Chase
+JPM,nonint_expense,81461.0,NoninterestExpense,0001628280-26-069523,10-Q,2026-11-03,1,0.0,9M26,JPMorgan Chase
+JPM,pretax_income,59562.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000019617-24-000225,10-K,2024-02-16,3,0.0,2021,JPMorgan Chase
+JPM,pretax_income,46166.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000019617-25-000270,10-K,2025-02-14,3,0.0,2022,JPMorgan Chase
+JPM,pretax_income,61612.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0001628280-26-008131,10-K,2026-02-13,3,0.0,2023,JPMorgan Chase
+JPM,pretax_income,75081.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0001628280-26-008131,10-K,2026-02-13,2,0.0,2024,JPMorgan Chase
+JPM,pretax_income,72595.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0001628280-26-008131,10-K,2026-02-13,1,0.0,2025,JPMorgan Chase
+JPM,pretax_income,55435.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0001628280-26-069523,10-Q,2026-11-03,2,0.0,9M25,JPMorgan Chase
+JPM,pretax_income,68129.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0001628280-26-069523,10-Q,2026-11-03,1,0.0,9M26,JPMorgan Chase
+JPM,income_tax,11228.0,IncomeTaxExpenseBenefit,0000019617-24-000225,10-K,2024-02-16,3,0.0,2021,JPMorgan Chase
+JPM,income_tax,8490.0,IncomeTaxExpenseBenefit,0000019617-25-000270,10-K,2025-02-14,3,0.0,2022,JPMorgan Chase
+JPM,income_tax,12060.0,IncomeTaxExpenseBenefit,0001628280-26-008131,10-K,2026-02-13,3,0.0,2023,JPMorgan Chase
+JPM,income_tax,16610.0,IncomeTaxExpenseBenefit,0001628280-26-008131,10-K,2026-02-13,2,0.0,2024,JPMorgan Chase
+JPM,income_tax,15547.0,IncomeTaxExpenseBenefit,0001628280-26-008131,10-K,2026-02-13,1,0.0,2025,JPMorgan Chase
+JPM,income_tax,11412.0,IncomeTaxExpenseBenefit,0001628280-26-069523,10-Q,2026-11-03,2,0.0,9M25,JPMorgan Chase
+JPM,income_tax,15175.0,IncomeTaxExpenseBenefit,0001628280-26-069523,10-Q,2026-11-03,1,0.0,9M26,JPMorgan Chase
+JPM,net_income,48334.0,NetIncomeLoss,0000019617-24-000225,10-K,2024-02-16,3,0.0,2021,JPMorgan Chase
+JPM,net_income,37676.0,NetIncomeLoss,0000019617-25-000270,10-K,2025-02-14,3,0.0,2022,JPMorgan Chase
+JPM,net_income,49552.0,NetIncomeLoss,0001628280-26-008131,10-K,2026-02-13,3,0.0,2023,JPMorgan Chase
+JPM,net_income,58471.0,NetIncomeLoss,0001628280-26-008131,10-K,2026-02-13,2,0.0,2024,JPMorgan Chase
+JPM,net_income,57048.0,NetIncomeLoss,0001628280-26-008131,10-K,2026-02-13,1,0.0,2025,JPMorgan Chase
+JPM,net_income,44023.0,NetIncomeLoss,0001628280-26-069523,10-Q,2026-11-03,2,0.0,9M25,JPMorgan Chase
+JPM,net_income,52954.0,NetIncomeLoss,0001628280-26-069523,10-Q,2026-11-03,1,0.0,9M26,JPMorgan Chase
+JPM,ni_common,46503.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000019617-24-000225,10-K,2024-02-16,3,0.0,2021,JPMorgan Chase
+JPM,ni_common,35892.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000019617-25-000270,10-K,2025-02-14,3,0.0,2022,JPMorgan Chase
+JPM,ni_common,47760.0,NetIncomeLossAvailableToCommonStockholdersBasic,0001628280-26-008131,10-K,2026-02-13,3,0.0,2023,JPMorgan Chase
+JPM,ni_common,56868.0,NetIncomeLossAvailableToCommonStockholdersBasic,0001628280-26-008131,10-K,2026-02-13,2,0.0,2024,JPMorgan Chase
+JPM,ni_common,55681.0,NetIncomeLossAvailableToCommonStockholdersBasic,0001628280-26-008131,10-K,2026-02-13,1,0.0,2025,JPMorgan Chase
+JPM,ni_common,42991.0,NetIncomeLossAvailableToCommonStockholdersBasic,0001628280-26-069523,10-Q,2026-11-03,2,0.0,9M25,JPMorgan Chase
+JPM,ni_common,51837.0,NetIncomeLossAvailableToCommonStockholdersBasic,0001628280-26-069523,10-Q,2026-11-03,1,0.0,9M26,JPMorgan Chase
+JPM,writeoffs,4564.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000019617-24-000225,10-K,2024-02-16,2,0.0,2021,JPMorgan Chase
+JPM,writeoffs,4326.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000019617-25-000270,10-K,2025-02-14,3,0.0,2022,JPMorgan Chase
+JPM,writeoffs,7653.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0001628280-26-008131,10-K,2026-02-13,3,0.0,2023,JPMorgan Chase
+JPM,writeoffs,10519.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0001628280-26-008131,10-K,2026-02-13,2,0.0,2024,JPMorgan Chase
+JPM,writeoffs,12040.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0001628280-26-008131,10-K,2026-02-13,1,0.0,2025,JPMorgan Chase
+JPM,writeoffs,8941.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0001628280-26-069523,10-Q,2026-11-03,2,0.0,9M25,JPMorgan Chase
+JPM,writeoffs,8749.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0001628280-26-069523,10-Q,2026-11-03,1,0.0,9M26,JPMorgan Chase
+JPM,recoveries,1699.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000019617-24-000225,10-K,2024-02-16,2,0.0,2021,JPMorgan Chase
+JPM,recoveries,1473.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000019617-25-000270,10-K,2025-02-14,3,0.0,2022,JPMorgan Chase
+JPM,recoveries,1444.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0001628280-26-008131,10-K,2026-02-13,3,0.0,2023,JPMorgan Chase
+JPM,recoveries,1881.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0001628280-26-008131,10-K,2026-02-13,2,0.0,2024,JPMorgan Chase
+JPM,recoveries,2191.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0001628280-26-008131,10-K,2026-02-13,1,0.0,2025,JPMorgan Chase
+JPM,recoveries,1606.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0001628280-26-069523,10-Q,2026-11-03,2,0.0,9M25,JPMorgan Chase
+JPM,recoveries,1863.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0001628280-26-069523,10-Q,2026-11-03,1,0.0,9M26,JPMorgan Chase
+JPM,assets,3384757.0,Assets,0000019617-23-000231,10-K,2023-02-21,2,0.0,2020,JPMorgan Chase
+JPM,assets,3743567.0,Assets,0000019617-24-000225,10-K,2024-02-16,3,0.0,2021,JPMorgan Chase
+JPM,assets,3665743.0,Assets,0000019617-25-000270,10-K,2025-02-14,3,0.0,2022,JPMorgan Chase
+JPM,assets,3875393.0,Assets,0001628280-26-008131,10-K,2026-02-13,3,0.0,2023,JPMorgan Chase
+JPM,assets,4002814.0,Assets,0001628280-26-008131,10-K,2026-02-13,3,0.0,2024,JPMorgan Chase
+JPM,assets,4424900.0,Assets,0001628280-26-069523,10-Q,2026-11-03,2,0.0,2025,JPMorgan Chase
+JPM,assets,4560205.0,Assets,0001628280-26-069523,10-Q,2026-11-03,2,0.0,Sep25,JPMorgan Chase
+JPM,assets,5091545.0,Assets,0001628280-26-069523,10-Q,2026-11-03,1,0.0,Sep26,JPMorgan Chase
+JPM,deposits,2144257.0,Deposits,0000019617-22-000272,10-K,2022-02-22,1,0.0,2020,JPMorgan Chase
+JPM,deposits,2462303.0,Deposits,0000019617-23-000231,10-K,2023-02-21,2,0.0,2021,JPMorgan Chase
+JPM,deposits,2340179.0,Deposits,0000019617-24-000225,10-K,2024-02-16,2,0.0,2022,JPMorgan Chase
+JPM,deposits,2400688.0,Deposits,0000019617-25-000270,10-K,2025-02-14,2,0.0,2023,JPMorgan Chase
+JPM,deposits,2406032.0,Deposits,0001628280-26-008131,10-K,2026-02-13,3,0.0,2024,JPMorgan Chase
+JPM,deposits,2559320.0,Deposits,0001628280-26-069523,10-Q,2026-11-03,2,0.0,2025,JPMorgan Chase
+JPM,deposits,2548476.0,Deposits,0001628280-25-048859,10-Q,2025-11-04,1,0.0,Sep25,JPMorgan Chase
+JPM,deposits,2780793.0,Deposits,0001628280-26-069523,10-Q,2026-11-03,1,0.0,Sep26,JPMorgan Chase
+JPM,loans,1012853.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLossesNetOfDeferredIncome,0000019617-22-000272,10-K,2022-02-22,1,0.0,2020,JPMorgan Chase
+JPM,loans,1077714.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLossesNetOfDeferredIncome,0000019617-23-000231,10-K,2023-02-21,2,0.0,2021,JPMorgan Chase
+JPM,loans,1135647.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLossesNetOfDeferredIncome,0000019617-24-000225,10-K,2024-02-16,2,0.0,2022,JPMorgan Chase
+JPM,loans,1323706.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLossesNetOfDeferredIncome,0000019617-25-000270,10-K,2025-02-14,2,0.0,2023,JPMorgan Chase
+JPM,loans,1347988.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLossesNetOfDeferredIncome,0001628280-26-008131,10-K,2026-02-13,3,0.0,2024,JPMorgan Chase
+JPM,loans,1493429.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLossesNetOfDeferredIncome,0001628280-26-069523,10-Q,2026-11-03,2,0.0,2025,JPMorgan Chase
+JPM,loans,1435246.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLossesNetOfDeferredIncome,0001628280-25-048859,10-Q,2025-11-04,1,0.0,Sep25,JPMorgan Chase
+JPM,loans,1584641.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLossesNetOfDeferredIncome,0001628280-26-069523,10-Q,2026-11-03,1,0.0,Sep26,JPMorgan Chase
+JPM,allowance,28328.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000019617-24-000225,10-K,2024-02-16,3,0.0,2020,JPMorgan Chase
+JPM,allowance,16386.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000019617-25-000270,10-K,2025-02-14,4,0.0,2021,JPMorgan Chase
+JPM,allowance,19726.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0001628280-26-008131,10-K,2026-02-13,4,0.0,2022,JPMorgan Chase
+JPM,allowance,22420.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0001628280-26-008131,10-K,2026-02-13,4,0.0,2023,JPMorgan Chase
+JPM,allowance,24345.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0001628280-26-069523,10-Q,2026-11-03,4,0.0,2024,JPMorgan Chase
+JPM,allowance,25765.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0001628280-26-069523,10-Q,2026-11-03,2,0.0,2025,JPMorgan Chase
+JPM,allowance,25735.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0001628280-26-069523,10-Q,2026-11-03,2,0.0,Sep25,JPMorgan Chase
+JPM,allowance,26272.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0001628280-26-069523,10-Q,2026-11-03,1,0.0,Sep26,JPMorgan Chase
+JPM,equity,279354.0,StockholdersEquity,0000019617-23-000231,10-K,2023-02-21,2,0.0,2020,JPMorgan Chase
+JPM,equity,294127.0,StockholdersEquity,0000019617-24-000225,10-K,2024-02-16,3,0.0,2021,JPMorgan Chase
+JPM,equity,292332.0,StockholdersEquity,0000019617-25-000270,10-K,2025-02-14,3,0.0,2022,JPMorgan Chase
+JPM,equity,327878.0,StockholdersEquity,0001628280-26-008131,10-K,2026-02-13,3,0.0,2023,JPMorgan Chase
+JPM,equity,344758.0,StockholdersEquity,0001628280-26-008131,10-K,2026-02-13,3,0.0,2024,JPMorgan Chase
+JPM,equity,362438.0,StockholdersEquity,0001628280-26-069523,10-Q,2026-11-03,2,0.0,2025,JPMorgan Chase
+JPM,equity,360212.0,StockholdersEquity,0001628280-26-069523,10-Q,2026-11-03,2,0.0,Sep25,JPMorgan Chase
+JPM,equity,372368.0,StockholdersEquity,0001628280-26-069523,10-Q,2026-11-03,1,0.0,Sep26,JPMorgan Chase
+JPM,preferred,30063.0,PreferredStockIncludingAdditionalPaidInCapitalNetOfDiscount,0000019617-22-000272,10-K,2022-02-22,1,0.0,2020,JPMorgan Chase
+JPM,preferred,34838.0,PreferredStockIncludingAdditionalPaidInCapitalNetOfDiscount,0000019617-23-000231,10-K,2023-02-21,2,0.0,2021,JPMorgan Chase
+JPM,preferred,27404.0,PreferredStockIncludingAdditionalPaidInCapitalNetOfDiscount,0000019617-24-000225,10-K,2024-02-16,2,0.0,2022,JPMorgan Chase
+JPM,preferred,27404.0,PreferredStockIncludingAdditionalPaidInCapitalNetOfDiscount,0000019617-25-000270,10-K,2025-02-14,2,0.0,2023,JPMorgan Chase
+JPM,preferred,20050.0,PreferredStockIncludingAdditionalPaidInCapitalNetOfDiscount,0001628280-26-008131,10-K,2026-02-13,3,0.0,2024,JPMorgan Chase
+JPM,preferred,20045.0,PreferredStockIncludingAdditionalPaidInCapitalNetOfDiscount,0001628280-26-069523,10-Q,2026-11-03,2,0.0,2025,JPMorgan Chase
+JPM,preferred,20045.0,PreferredStockIncludingAdditionalPaidInCapitalNetOfDiscount,0001628280-25-048859,10-Q,2025-11-04,1,0.0,Sep25,JPMorgan Chase
+JPM,preferred,21040.0,PreferredStockIncludingAdditionalPaidInCapitalNetOfDiscount,0001628280-26-069523,10-Q,2026-11-03,1,0.0,Sep26,JPMorgan Chase
+JPM,goodwill,49248.0,Goodwill,0000019617-24-000225,10-K,2024-02-16,3,0.0,2020,JPMorgan Chase
+JPM,goodwill,50315.0,Goodwill,0000019617-25-000270,10-K,2025-02-14,4,0.0,2021,JPMorgan Chase
+JPM,goodwill,51662.0,Goodwill,0001628280-26-008131,10-K,2026-02-13,4,0.0,2022,JPMorgan Chase
+JPM,goodwill,52634.0,Goodwill,0001628280-26-008131,10-K,2026-02-13,4,0.0,2023,JPMorgan Chase
+JPM,goodwill,52565.0,Goodwill,0001628280-26-069523,10-Q,2026-11-03,4,0.0,2024,JPMorgan Chase
+JPM,goodwill,52731.0,Goodwill,0001628280-26-069523,10-Q,2026-11-03,2,0.0,2025,JPMorgan Chase
+JPM,goodwill,52717.0,Goodwill,0001628280-26-069523,10-Q,2026-11-03,2,0.0,Sep25,JPMorgan Chase
+JPM,goodwill,52717.0,Goodwill,0001628280-26-069523,10-Q,2026-11-03,1,0.0,Sep26,JPMorgan Chase
+JPM,shares_out,3049400000.0,CommonStockSharesOutstanding,0000019617-23-000231,10-K,2023-02-21,2,0.0,2020,JPMorgan Chase
+JPM,shares_out,2944100000.0,CommonStockSharesOutstanding,0000019617-24-000225,10-K,2024-02-16,3,0.0,2021,JPMorgan Chase
+JPM,shares_out,2934200000.0,CommonStockSharesOutstanding,0000019617-25-000270,10-K,2025-02-14,3,0.0,2022,JPMorgan Chase
+JPM,shares_out,2876600000.0,CommonStockSharesOutstanding,0001628280-26-008131,10-K,2026-02-13,3,0.0,2023,JPMorgan Chase
+JPM,shares_out,2797600000.0,CommonStockSharesOutstanding,0001628280-26-008131,10-K,2026-02-13,2,0.0,2024,JPMorgan Chase
+JPM,shares_out,2696200000.0,CommonStockSharesOutstanding,0001628280-26-008131,10-K,2026-02-13,1,0.0,2025,JPMorgan Chase
+JPM,shares_issued,4104933895.0,CommonStockSharesIssued,0000019617-22-000272,10-K,2022-02-22,1,0.0,2020,JPMorgan Chase
+JPM,shares_issued,4104933895.0,CommonStockSharesIssued,0000019617-23-000231,10-K,2023-02-21,2,0.0,2021,JPMorgan Chase
+JPM,shares_issued,4104933895.0,CommonStockSharesIssued,0000019617-24-000225,10-K,2024-02-16,2,0.0,2022,JPMorgan Chase
+JPM,shares_issued,4104933895.0,CommonStockSharesIssued,0000019617-25-000270,10-K,2025-02-14,2,0.0,2023,JPMorgan Chase
+JPM,shares_issued,4104933895.0,CommonStockSharesIssued,0001628280-26-008131,10-K,2026-02-13,3,0.0,2024,JPMorgan Chase
+JPM,shares_issued,4104933895.0,CommonStockSharesIssued,0001628280-26-069523,10-Q,2026-11-03,2,0.0,2025,JPMorgan Chase
+JPM,shares_issued,4104933895.0,CommonStockSharesIssued,0001628280-25-048859,10-Q,2025-11-04,1,0.0,Sep25,JPMorgan Chase
+JPM,shares_issued,4104933895.0,CommonStockSharesIssued,0001628280-26-069523,10-Q,2026-11-03,1,0.0,Sep26,JPMorgan Chase
+JPM,treasury_shares,1055499435.0,TreasuryStockShares,0000019617-22-000272,10-K,2022-02-22,1,0.0,2020,JPMorgan Chase
+JPM,treasury_shares,1160784750.0,TreasuryStockCommonShares,0000019617-23-000231,10-K,2023-02-21,1,0.0,2021,JPMorgan Chase
+JPM,treasury_shares,1170676094.0,TreasuryStockCommonShares,0000019617-24-000225,10-K,2024-02-16,2,0.0,2022,JPMorgan Chase
+JPM,treasury_shares,1228275301.0,TreasuryStockCommonShares,0000019617-25-000270,10-K,2025-02-14,2,0.0,2023,JPMorgan Chase
+JPM,treasury_shares,1307313494.0,TreasuryStockCommonShares,0001628280-26-008131,10-K,2026-02-13,3,0.0,2024,JPMorgan Chase
+JPM,treasury_shares,1408661319.0,TreasuryStockCommonShares,0001628280-26-069523,10-Q,2026-11-03,2,0.0,2025,JPMorgan Chase
+JPM,treasury_shares,1382671600.0,TreasuryStockCommonShares,0001628280-25-048859,10-Q,2025-11-04,1,0.0,Sep25,JPMorgan Chase
+JPM,treasury_shares,1449324386.0,TreasuryStockCommonShares,0001628280-26-069523,10-Q,2026-11-03,1,0.0,Sep26,JPMorgan Chase
+JPM,gw_msr_intangibles,53428.0,GoodwillServicingAssetsatFairValueandOtherIntangibleAssets,0000019617-22-000272,10-K,2022-02-22,1,0.0,2020,JPMorgan Chase
+JPM,gw_msr_intangibles,56691.0,GoodwillServicingAssetsatFairValueandOtherIntangibleAssets,0000019617-23-000231,10-K,2023-02-21,2,0.0,2021,JPMorgan Chase
+JPM,gw_msr_intangibles,60859.0,GoodwillServicingAssetsatFairValueandOtherIntangibleAssets,0000019617-24-000225,10-K,2024-02-16,2,0.0,2022,JPMorgan Chase
+JPM,gw_msr_intangibles,64381.0,GoodwillServicingAssetsatFairValueandOtherIntangibleAssets,0000019617-25-000270,10-K,2025-02-14,2,0.0,2023,JPMorgan Chase
+JPM,gw_msr_intangibles,64560.0,GoodwillServicingAssetsAtFairValueAndOtherIntangibleAssets,0001628280-26-008131,10-K,2026-02-13,2,0.0,2024,JPMorgan Chase
+JPM,gw_msr_intangibles,64458.0,GoodwillServicingAssetsAtFairValueAndOtherIntangibleAssets,0001628280-26-069523,10-Q,2026-11-03,2,0.0,2025,JPMorgan Chase
+JPM,gw_msr_intangibles,64442.0,GoodwillServicingAssetsAtFairValueAndOtherIntangibleAssets,0001628280-25-048859,10-Q,2025-11-04,1,0.0,Sep25,JPMorgan Chase
+JPM,gw_msr_intangibles,64870.0,GoodwillServicingAssetsAtFairValueAndOtherIntangibleAssets,0001628280-26-069523,10-Q,2026-11-03,1,0.0,Sep26,JPMorgan Chase
+JPM,msr,3276.0,ServicingAssetAtFairValueAmount,0000019617-24-000225,10-K,2024-02-16,3,0.0,2020,JPMorgan Chase
+JPM,msr,5494.0,ServicingAssetAtFairValueAmount,0000019617-25-000270,10-K,2025-02-14,4,0.0,2021,JPMorgan Chase
+JPM,msr,7973.0,ServicingAssetAtFairValueAmount,0001628280-26-008131,10-K,2026-02-13,4,0.0,2022,JPMorgan Chase
+JPM,msr,8522.0,ServicingAssetAtFairValueAmount,0001628280-26-008131,10-K,2026-02-13,4,0.0,2023,JPMorgan Chase
+JPM,msr,9121.0,ServicingAssetAtFairValueAmount,0001628280-26-069523,10-Q,2026-11-03,4,0.0,2024,JPMorgan Chase
+JPM,msr,9167.0,ServicingAssetAtFairValueAmount,0001628280-26-069523,10-Q,2026-11-03,2,0.0,2025,JPMorgan Chase
+JPM,msr,9110.0,ServicingAssetAtFairValueAmount,0001628280-26-069523,10-Q,2026-11-03,2,0.0,Sep25,JPMorgan Chase
+JPM,msr,9775.0,ServicingAssetAtFairValueAmount,0001628280-26-069523,10-Q,2026-11-03,1,0.0,Sep26,JPMorgan Chase
+JPM,cet1_ratio,0.131,CommonEquityTier1CapitaltoRiskWeightedAssets [Standardized],0000019617-22-000272,10-K,2022-02-22,1,0.0,2020,JPMorgan Chase
+JPM,cet1_ratio,0.131,CommonEquityTier1CapitaltoRiskWeightedAssets [Standardized],0000019617-23-000231,10-K,2023-02-21,2,0.0,2021,JPMorgan Chase
+JPM,cet1_ratio,0.132,CommonEquityTier1CapitaltoRiskWeightedAssets [Standardized],0000019617-24-000225,10-K,2024-02-16,2,0.0,2022,JPMorgan Chase
+JPM,cet1_ratio,0.15,CommonEquityTier1CapitaltoRiskWeightedAssets [Standardized],0000019617-25-000270,10-K,2025-02-14,2,0.0,2023,JPMorgan Chase
+JPM,cet1_ratio,0.157,CommonEquityTier1CapitaltoRiskWeightedAssets [Standardized],0001628280-26-008131,10-K,2026-02-13,3,0.0,2024,JPMorgan Chase
+JPM,cet1_ratio,0.146,CommonEquityTier1CapitaltoRiskWeightedAssets [Standardized],0001628280-26-069523,10-Q,2026-11-03,2,0.0,2025,JPMorgan Chase
+JPM,cet1_ratio,0.148,CommonEquityTier1CapitaltoRiskWeightedAssets [Standardized],0001628280-25-048859,10-Q,2025-11-04,1,0.0,Sep25,JPMorgan Chase
+JPM,cet1_ratio,0.14,CommonEquityTier1CapitaltoRiskWeightedAssets [Standardized],0001628280-26-069523,10-Q,2026-11-03,1,0.0,Sep26,JPMorgan Chase
+BAC,nii,42934.0,InterestIncomeExpenseNet,0000070858-24-000122,10-K,2024-02-20,3,0.0,2021,Bank of America
+BAC,nii,52462.0,InterestIncomeExpenseNet,0000070858-25-000139,10-K,2025-02-25,3,0.0,2022,Bank of America
+BAC,nii,56931.0,InterestIncomeExpenseNet,0000070858-26-000157,10-K,2026-02-25,3,0.0,2023,Bank of America
+BAC,nii,56060.0,InterestIncomeExpenseNet,0000070858-26-000157,10-K,2026-02-25,2,0.0,2024,Bank of America
+BAC,nii,60096.0,InterestIncomeExpenseNet,0000070858-26-000157,10-K,2026-02-25,1,0.0,2025,Bank of America
+BAC,nii,44346.0,InterestIncomeExpenseNet,0000070858-26-000548,10-Q,2026-10-30,2,0.0,9M25,Bank of America
+BAC,nii,48191.0,InterestIncomeExpenseNet,0000070858-26-000548,10-Q,2026-10-30,1,0.0,9M26,Bank of America
+BAC,nonint_income,46179.0,NoninterestIncome,0000070858-24-000122,10-K,2024-02-20,3,0.0,2021,Bank of America
+BAC,nonint_income,42488.0,NoninterestIncome,0000070858-25-000139,10-K,2025-02-25,3,0.0,2022,Bank of America
+BAC,nonint_income,45838.0,NoninterestIncome,0000070858-26-000157,10-K,2026-02-25,3,4188.0,2023,Bank of America
+BAC,nonint_income,49796.0,NoninterestIncome,0000070858-26-000157,10-K,2026-02-25,2,3969.0,2024,Bank of America
+BAC,nonint_income,53001.0,NoninterestIncome,0000070858-26-000157,10-K,2026-02-25,1,0.0,2025,Bank of America
+BAC,nonint_income,40384.0,NoninterestIncome,0000070858-26-000548,10-Q,2026-10-30,2,2813.0,9M25,Bank of America
+BAC,nonint_income,43597.0,NoninterestIncome,0000070858-26-000548,10-Q,2026-10-30,1,0.0,9M26,Bank of America
+BAC,revenue_reported,89113.0,Revenues,0000070858-24-000122,10-K,2024-02-20,3,0.0,2021,Bank of America
+BAC,revenue_reported,94950.0,Revenues,0000070858-25-000139,10-K,2025-02-25,3,0.0,2022,Bank of America
+BAC,revenue_reported,102769.0,Revenues,0000070858-26-000157,10-K,2026-02-25,3,4188.0,2023,Bank of America
+BAC,revenue_reported,105856.0,Revenues,0000070858-26-000157,10-K,2026-02-25,2,3969.0,2024,Bank of America
+BAC,revenue_reported,113097.0,Revenues,0000070858-26-000157,10-K,2026-02-25,1,0.0,2025,Bank of America
+BAC,revenue_reported,84730.0,Revenues,0000070858-26-000548,10-Q,2026-10-30,2,2813.0,9M25,Bank of America
+BAC,revenue_reported,91788.0,Revenues,0000070858-26-000548,10-Q,2026-10-30,1,0.0,9M26,Bank of America
+BAC,nonint_expense,59731.0,NoninterestExpense,0000070858-24-000122,10-K,2024-02-20,3,0.0,2021,Bank of America
+BAC,nonint_expense,61438.0,NoninterestExpense,0000070858-25-000139,10-K,2025-02-25,3,0.0,2022,Bank of America
+BAC,nonint_expense,65845.0,NoninterestExpense,0000070858-26-000157,10-K,2026-02-25,3,0.0,2023,Bank of America
+BAC,nonint_expense,66812.0,NoninterestExpense,0000070858-26-000157,10-K,2026-02-25,2,0.0,2024,Bank of America
+BAC,nonint_expense,69727.0,NoninterestExpense,0000070858-26-000157,10-K,2026-02-25,1,0.0,2025,Bank of America
+BAC,nonint_expense,52290.0,NoninterestExpense,0000070858-26-000548,10-Q,2026-10-30,2,0.0,9M25,Bank of America
+BAC,nonint_expense,56880.0,NoninterestExpense,0000070858-26-000548,10-Q,2026-10-30,1,0.0,9M26,Bank of America
+BAC,pretax_income,33976.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000070858-24-000122,10-K,2024-02-20,3,0.0,2021,Bank of America
+BAC,pretax_income,30969.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000070858-25-000139,10-K,2025-02-25,3,0.0,2022,Bank of America
+BAC,pretax_income,32530.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000070858-26-000157,10-K,2026-02-25,3,4188.0,2023,Bank of America
+BAC,pretax_income,33223.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000070858-26-000157,10-K,2026-02-25,2,3969.0,2024,Bank of America
+BAC,pretax_income,37695.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000070858-26-000157,10-K,2026-02-25,1,0.0,2025,Bank of America
+BAC,pretax_income,28073.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000070858-26-000548,10-Q,2026-10-30,2,2813.0,9M25,Bank of America
+BAC,pretax_income,30936.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000070858-26-000548,10-Q,2026-10-30,1,0.0,9M26,Bank of America
+BAC,income_tax,1998.0,IncomeTaxExpenseBenefit,0000070858-24-000122,10-K,2024-02-20,3,0.0,2021,Bank of America
+BAC,income_tax,3441.0,IncomeTaxExpenseBenefit,0000070858-25-000139,10-K,2025-02-25,3,0.0,2022,Bank of America
+BAC,income_tax,6225.0,IncomeTaxExpenseBenefit,0000070858-26-000157,10-K,2026-02-25,3,4398.0,2023,Bank of America
+BAC,income_tax,6250.0,IncomeTaxExpenseBenefit,0000070858-26-000157,10-K,2026-02-25,2,4128.0,2024,Bank of America
+BAC,income_tax,7186.0,IncomeTaxExpenseBenefit,0000070858-26-000157,10-K,2026-02-25,1,0.0,2025,Bank of America
+BAC,income_tax,5211.0,IncomeTaxExpenseBenefit,0000070858-26-000548,10-Q,2026-10-30,2,2932.0,9M25,Bank of America
+BAC,income_tax,6345.0,IncomeTaxExpenseBenefit,0000070858-26-000548,10-Q,2026-10-30,1,0.0,9M26,Bank of America
+BAC,net_income,31978.0,NetIncomeLoss,0000070858-24-000122,10-K,2024-02-20,3,0.0,2021,Bank of America
+BAC,net_income,27528.0,NetIncomeLoss,0000070858-25-000139,10-K,2025-02-25,3,0.0,2022,Bank of America
+BAC,net_income,26305.0,NetIncomeLoss,0000070858-26-000157,10-K,2026-02-25,3,210.0,2023,Bank of America
+BAC,net_income,26973.0,NetIncomeLoss,0000070858-26-000157,10-K,2026-02-25,2,159.0,2024,Bank of America
+BAC,net_income,30509.0,NetIncomeLoss,0000070858-26-000157,10-K,2026-02-25,1,0.0,2025,Bank of America
+BAC,net_income,22862.0,NetIncomeLoss,0000070858-26-000548,10-Q,2026-10-30,2,119.0,9M25,Bank of America
+BAC,net_income,24591.0,NetIncomeLoss,0000070858-26-000548,10-Q,2026-10-30,1,0.0,9M26,Bank of America
+BAC,ni_common,30557.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000070858-24-000122,10-K,2024-02-20,3,0.0,2021,Bank of America
+BAC,ni_common,26015.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000070858-25-000139,10-K,2025-02-25,3,0.0,2022,Bank of America
+BAC,ni_common,24656.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000070858-26-000157,10-K,2026-02-25,3,210.0,2023,Bank of America
+BAC,ni_common,25344.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000070858-26-000157,10-K,2026-02-25,2,159.0,2024,Bank of America
+BAC,ni_common,29055.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000070858-26-000157,10-K,2026-02-25,1,0.0,2025,Bank of America
+BAC,ni_common,21736.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000070858-26-000548,10-Q,2026-10-30,2,119.0,9M25,Bank of America
+BAC,ni_common,23444.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000070858-26-000548,10-Q,2026-10-30,1,0.0,9M26,Bank of America
+BAC,writeoffs,3797.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000070858-24-000122,10-K,2024-02-20,2,0.0,2021,Bank of America
+BAC,writeoffs,3439.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000070858-25-000139,10-K,2025-02-25,3,0.0,2022,Bank of America
+BAC,writeoffs,4817.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000070858-26-000157,10-K,2026-02-25,3,0.0,2023,Bank of America
+BAC,writeoffs,7054.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000070858-26-000157,10-K,2026-02-25,2,0.0,2024,Bank of America
+BAC,writeoffs,6851.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000070858-26-000157,10-K,2026-02-25,1,0.0,2025,Bank of America
+BAC,writeoffs,5258.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000070858-26-000548,10-Q,2026-10-30,2,0.0,9M25,Bank of America
+BAC,writeoffs,5144.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000070858-26-000548,10-Q,2026-10-30,1,0.0,9M26,Bank of America
+BAC,recoveries,1554.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000070858-24-000122,10-K,2024-02-20,2,0.0,2021,Bank of America
+BAC,recoveries,1267.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000070858-25-000139,10-K,2025-02-25,3,0.0,2022,Bank of America
+BAC,recoveries,1018.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000070858-26-000157,10-K,2026-02-25,3,0.0,2023,Bank of America
+BAC,recoveries,1023.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000070858-26-000157,10-K,2026-02-25,2,0.0,2024,Bank of America
+BAC,recoveries,1220.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000070858-26-000157,10-K,2026-02-25,1,0.0,2025,Bank of America
+BAC,recoveries,914.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000070858-26-000548,10-Q,2026-10-30,2,0.0,9M25,Bank of America
+BAC,recoveries,974.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000070858-26-000548,10-Q,2026-10-30,1,0.0,9M26,Bank of America
+BAC,assets,2819627.0,Assets,0000070858-22-000062,10-K,2022-02-22,1,0.0,2020,Bank of America
+BAC,assets,3169495.0,Assets,0000070858-23-000092,10-K,2023-02-22,2,0.0,2021,Bank of America
+BAC,assets,3051375.0,Assets,0000070858-24-000122,10-K,2024-02-20,2,0.0,2022,Bank of America
+BAC,assets,3180151.0,Assets,0000070858-25-000139,10-K,2025-02-25,2,0.0,2023,Bank of America
+BAC,assets,3261299.0,Assets,0000070858-26-000157,10-K,2026-02-25,3,220.0,2024,Bank of America
+BAC,assets,3411738.0,Assets,0000070858-26-000548,10-Q,2026-10-30,2,0.0,2025,Bank of America
+BAC,assets,3403149.0,Assets,0000070858-26-000548,10-Q,2026-10-30,2,567.0,Sep25,Bank of America
+BAC,assets,3427704.0,Assets,0000070858-26-000548,10-Q,2026-10-30,1,0.0,Sep26,Bank of America
+BAC,deposits,1795480.0,Deposits,0000070858-22-000062,10-K,2022-02-22,1,0.0,2020,Bank of America
+BAC,deposits,2064446.0,Deposits,0000070858-23-000092,10-K,2023-02-22,2,0.0,2021,Bank of America
+BAC,deposits,1930341.0,Deposits,0000070858-24-000122,10-K,2024-02-20,2,0.0,2022,Bank of America
+BAC,deposits,1923827.0,Deposits,0000070858-25-000139,10-K,2025-02-25,2,0.0,2023,Bank of America
+BAC,deposits,1965467.0,Deposits,0000070858-26-000157,10-K,2026-02-25,3,0.0,2024,Bank of America
+BAC,deposits,2018729.0,Deposits,0000070858-26-000548,10-Q,2026-10-30,2,0.0,2025,Bank of America
+BAC,deposits,2002208.0,Deposits,0000070858-25-000405,10-Q,2025-10-31,1,0.0,Sep25,Bank of America
+BAC,deposits,2038758.0,Deposits,0000070858-26-000548,10-Q,2026-10-30,1,0.0,Sep26,Bank of America
+BAC,loans,927861.0,NotesReceivableGross,0000070858-22-000062,10-K,2022-02-22,1,0.0,2020,Bank of America
+BAC,loans,979124.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000070858-23-000092,10-K,2023-02-22,1,0.0,2021,Bank of America
+BAC,loans,1045747.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000070858-24-000122,10-K,2024-02-20,2,0.0,2022,Bank of America
+BAC,loans,1053732.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000070858-25-000139,10-K,2025-02-25,2,0.0,2023,Bank of America
+BAC,loans,1095835.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000070858-26-000157,10-K,2026-02-25,3,0.0,2024,Bank of America
+BAC,loans,1185700.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000070858-26-000548,10-Q,2026-10-30,2,0.0,2025,Bank of America
+BAC,loans,1165900.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000070858-25-000405,10-Q,2025-10-31,1,0.0,Sep25,Bank of America
+BAC,loans,1251260.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000070858-26-000548,10-Q,2026-10-30,1,0.0,Sep26,Bank of America
+BAC,allowance,18802.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000070858-24-000122,10-K,2024-02-20,2,0.0,2020,Bank of America
+BAC,allowance,12387.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000070858-25-000139,10-K,2025-02-25,3,0.0,2021,Bank of America
+BAC,allowance,12682.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000070858-26-000157,10-K,2026-02-25,4,0.0,2022,Bank of America
+BAC,allowance,13342.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000070858-26-000157,10-K,2026-02-25,4,0.0,2023,Bank of America
+BAC,allowance,13240.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000070858-26-000548,10-Q,2026-10-30,4,0.0,2024,Bank of America
+BAC,allowance,13203.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000070858-26-000548,10-Q,2026-10-30,2,0.0,2025,Bank of America
+BAC,allowance,13252.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000070858-26-000548,10-Q,2026-10-30,2,0.0,Sep25,Bank of America
+BAC,allowance,13005.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000070858-26-000548,10-Q,2026-10-30,1,0.0,Sep26,Bank of America
+BAC,equity,272924.0,StockholdersEquity,0000070858-24-000122,10-K,2024-02-20,3,0.0,2020,Bank of America
+BAC,equity,270066.0,StockholdersEquity,0000070858-25-000139,10-K,2025-02-25,4,0.0,2021,Bank of America
+BAC,equity,273197.0,StockholdersEquity,0000070858-26-000157,10-K,2026-02-25,4,0.0,2022,Bank of America
+BAC,equity,290209.0,StockholdersEquity,0000070858-26-000157,10-K,2026-02-25,4,1437.0,2023,Bank of America
+BAC,equity,293963.0,StockholdersEquity,0000070858-26-000548,10-Q,2026-10-30,4,1596.0,2024,Bank of America
+BAC,equity,303243.0,StockholdersEquity,0000070858-26-000548,10-Q,2026-10-30,2,0.0,2025,Bank of America
+BAC,equity,302437.0,StockholdersEquity,0000070858-26-000548,10-Q,2026-10-30,2,1715.0,Sep25,Bank of America
+BAC,equity,296749.0,StockholdersEquity,0000070858-26-000548,10-Q,2026-10-30,1,0.0,Sep26,Bank of America
+BAC,preferred,24708.0,PreferredStockIncludingAdditionalPaidInCapital,0000070858-22-000062,10-K,2022-02-22,1,0.0,2021,Bank of America
+BAC,preferred,28397.0,PreferredStockIncludingAdditionalPaidInCapital,0000070858-23-000092,10-K,2023-02-22,1,0.0,2022,Bank of America
+BAC,preferred,28397.0,PreferredStockRedeemableAndNonRedeemableValue,0000070858-25-000139,10-K,2025-02-25,1,0.0,2023,Bank of America
+BAC,preferred,23159.0,PreferredStockRedeemableAndNonRedeemableValue,0000070858-26-000157,10-K,2026-02-25,3,0.0,2024,Bank of America
+BAC,preferred,25992.0,PreferredStockRedeemableAndNonRedeemableValue,0000070858-26-000548,10-Q,2026-10-30,2,0.0,2025,Bank of America
+BAC,preferred,25992.0,PreferredStockRedeemableAndNonRedeemableValue,0000070858-25-000405,10-Q,2025-10-31,1,0.0,Sep25,Bank of America
+BAC,preferred,24996.0,PreferredStockRedeemableAndNonRedeemableValue,0000070858-26-000548,10-Q,2026-10-30,1,0.0,Sep26,Bank of America
+BAC,goodwill,68951.0,Goodwill,0000070858-22-000062,10-K,2022-02-22,1,0.0,2020,Bank of America
+BAC,goodwill,69022.0,Goodwill,0000070858-23-000092,10-K,2023-02-22,2,0.0,2021,Bank of America
+BAC,goodwill,69022.0,Goodwill,0000070858-24-000122,10-K,2024-02-20,2,0.0,2022,Bank of America
+BAC,goodwill,69021.0,Goodwill,0000070858-25-000139,10-K,2025-02-25,2,0.0,2023,Bank of America
+BAC,goodwill,69021.0,Goodwill,0000070858-26-000157,10-K,2026-02-25,3,0.0,2024,Bank of America
+BAC,goodwill,69021.0,Goodwill,0000070858-26-000548,10-Q,2026-10-30,2,0.0,2025,Bank of America
+BAC,goodwill,69021.0,Goodwill,0000070858-25-000405,10-Q,2025-10-31,1,0.0,Sep25,Bank of America
+BAC,goodwill,69021.0,Goodwill,0000070858-26-000548,10-Q,2026-10-30,1,0.0,Sep26,Bank of America
+BAC,intangibles,2200.0,IntangibleAssetsNetExcludingGoodwill,0000070858-22-000062,10-K,2022-02-22,1,0.0,2020,Bank of America
+BAC,intangibles,2200.0,IntangibleAssetsNetExcludingGoodwill,0000070858-23-000092,10-K,2023-02-22,2,0.0,2021,Bank of America
+BAC,intangibles,2100.0,IntangibleAssetsNetExcludingGoodwill,0000070858-24-000122,10-K,2024-02-20,2,0.0,2022,Bank of America
+BAC,intangibles,2000.0,IntangibleAssetsNetExcludingGoodwill,0000070858-25-000139,10-K,2025-02-25,2,0.0,2023,Bank of America
+BAC,intangibles,2000.0,IntangibleAssetsNetExcludingGoodwill,0000070858-26-000157,10-K,2026-02-25,3,0.0,2024,Bank of America
+BAC,intangibles,1800.0,IntangibleAssetsNetExcludingGoodwill,0000070858-26-000548,10-Q,2026-10-30,2,0.0,2025,Bank of America
+BAC,intangibles,1900.0,IntangibleAssetsNetExcludingGoodwill,0000070858-25-000405,10-Q,2025-10-31,1,0.0,Sep25,Bank of America
+BAC,intangibles,1800.0,IntangibleAssetsNetExcludingGoodwill,0000070858-26-000548,10-Q,2026-10-30,1,0.0,Sep26,Bank of America
+BAC,shares_out,8650814105.0,CommonStockSharesOutstanding,0000070858-22-000062,10-K,2022-02-22,1,0.0,2020,Bank of America
+BAC,shares_out,8077831463.0,CommonStockSharesOutstanding,0000070858-23-000092,10-K,2023-02-22,2,0.0,2021,Bank of America
+BAC,shares_out,7996777943.0,CommonStockSharesOutstanding,0000070858-24-000122,10-K,2024-02-20,2,0.0,2022,Bank of America
+BAC,shares_out,7895457665.0,CommonStockSharesOutstanding,0000070858-25-000139,10-K,2025-02-25,2,0.0,2023,Bank of America
+BAC,shares_out,7610862311.0,CommonStockSharesOutstanding,0000070858-26-000157,10-K,2026-02-25,3,0.0,2024,Bank of America
+BAC,shares_out,7212464345.0,CommonStockSharesOutstanding,0000070858-26-000548,10-Q,2026-10-30,2,0.0,2025,Bank of America
+BAC,shares_out,7329421929.0,CommonStockSharesOutstanding,0000070858-25-000405,10-Q,2025-10-31,1,0.0,Sep25,Bank of America
+BAC,shares_out,6922695323.0,CommonStockSharesOutstanding,0000070858-26-000548,10-Q,2026-10-30,1,0.0,Sep26,Bank of America
+BAC,shares_issued,8650814105.0,CommonStockSharesIssued,0000070858-22-000062,10-K,2022-02-22,1,0.0,2020,Bank of America
+BAC,shares_issued,8077831463.0,CommonStockSharesIssued,0000070858-23-000092,10-K,2023-02-22,2,0.0,2021,Bank of America
+BAC,shares_issued,7996777943.0,CommonStockSharesIssued,0000070858-24-000122,10-K,2024-02-20,2,0.0,2022,Bank of America
+BAC,shares_issued,7895457665.0,CommonStockSharesIssued,0000070858-25-000139,10-K,2025-02-25,2,0.0,2023,Bank of America
+BAC,shares_issued,7610862311.0,CommonStockSharesIssued,0000070858-26-000157,10-K,2026-02-25,3,0.0,2024,Bank of America
+BAC,shares_issued,7212464345.0,CommonStockSharesIssued,0000070858-26-000548,10-Q,2026-10-30,2,0.0,2025,Bank of America
+BAC,shares_issued,7329421929.0,CommonStockSharesIssued,0000070858-25-000405,10-Q,2025-10-31,1,0.0,Sep25,Bank of America
+BAC,shares_issued,6922695323.0,CommonStockSharesIssued,0000070858-26-000548,10-Q,2026-10-30,1,0.0,Sep26,Bank of America
+BAC,cet1_ratio,0.119,CommonEquityTierOneCapitalRatio [Standardized],0000070858-22-000062,10-K,2022-02-22,1,0.0,2020,Bank of America
+BAC,cet1_ratio,0.106,CommonEquityTierOneCapitalRatio [Standardized],0000070858-23-000092,10-K,2023-02-22,2,0.0,2021,Bank of America
+BAC,cet1_ratio,0.112,CommonEquityTierOneCapitalRatio [Standardized],0000070858-24-000122,10-K,2024-02-20,2,0.0,2022,Bank of America
+BAC,cet1_ratio,0.118,CommonEquityTierOneCapitalRatio [Standardized],0000070858-25-000139,10-K,2025-02-25,2,0.0,2023,Bank of America
+BAC,cet1_ratio,0.119,CommonEquityTierOneCapitalRatio [Standardized],0000070858-26-000157,10-K,2026-02-25,2,0.0,2024,Bank of America
+BAC,cet1_ratio,0.114,CommonEquityTierOneCapitalRatio [Standardized],0000070858-26-000157,10-K,2026-02-25,1,0.0,2025,Bank of America
+C,nii,42494.0,InterestIncomeExpenseNet,0000831001-24-000033,10-K,2024-02-23,3,0.0,2021,Citigroup
+C,nii,48668.0,InterestIncomeExpenseNet,0000831001-25-000067,10-K,2025-02-21,3,0.0,2022,Citigroup
+C,nii,54900.0,InterestIncomeExpenseNet,0000831001-26-000011,10-K,2026-02-20,3,0.0,2023,Citigroup
+C,nii,54095.0,InterestIncomeExpenseNet,0000831001-26-000011,10-K,2026-02-20,2,0.0,2024,Citigroup
+C,nii,59792.0,InterestIncomeExpenseNet,0000831001-26-000011,10-K,2026-02-20,1,0.0,2025,Citigroup
+C,nii,44127.0,InterestIncomeExpenseNet,0000831001-26-000056,10-Q,2026-11-05,2,0.0,9M25,Citigroup
+C,nii,49848.0,InterestIncomeExpenseNet,0000831001-26-000056,10-Q,2026-11-05,1,0.0,9M26,Citigroup
+C,nonint_income,29390.0,NoninterestIncome,0000831001-24-000033,10-K,2024-02-23,3,0.0,2021,Citigroup
+C,nonint_income,26670.0,NoninterestIncome,0000831001-25-000067,10-K,2025-02-21,3,0.0,2022,Citigroup
+C,nonint_income,23166.0,NoninterestIncome,0000831001-26-000011,10-K,2026-02-20,3,396.0,2023,Citigroup
+C,nonint_income,26627.0,NoninterestIncome,0000831001-26-000011,10-K,2026-02-20,2,417.0,2024,Citigroup
+C,nonint_income,25433.0,NoninterestIncome,0000831001-26-000011,10-K,2026-02-20,1,0.0,2025,Citigroup
+C,nonint_income,21227.0,NoninterestIncome,0000831001-26-000056,10-Q,2026-11-05,2,0.0,9M25,Citigroup
+C,nonint_income,23396.0,NoninterestIncome,0000831001-26-000056,10-Q,2026-11-05,1,0.0,9M26,Citigroup
+C,revenue_reported,71884.0,Revenues,0000831001-24-000033,10-K,2024-02-23,3,0.0,2021,Citigroup
+C,revenue_reported,75338.0,Revenues,0000831001-25-000067,10-K,2025-02-21,3,0.0,2022,Citigroup
+C,revenue_reported,78066.0,Revenues,0000831001-26-000011,10-K,2026-02-20,3,396.0,2023,Citigroup
+C,revenue_reported,80722.0,Revenues,0000831001-26-000011,10-K,2026-02-20,2,417.0,2024,Citigroup
+C,revenue_reported,85225.0,Revenues,0000831001-26-000011,10-K,2026-02-20,1,0.0,2025,Citigroup
+C,revenue_reported,65354.0,Revenues,0000831001-26-000056,10-Q,2026-11-05,2,0.0,9M25,Citigroup
+C,revenue_reported,73244.0,Revenues,0000831001-26-000056,10-Q,2026-11-05,1,0.0,9M26,Citigroup
+C,nonint_expense,48193.0,NoninterestExpense,0000831001-24-000033,10-K,2024-02-23,3,0.0,2021,Citigroup
+C,nonint_expense,51292.0,NoninterestExpense,0000831001-25-000067,10-K,2025-02-21,3,0.0,2022,Citigroup
+C,nonint_expense,55970.0,NoninterestExpense,0000831001-26-000011,10-K,2026-02-20,3,396.0,2023,Citigroup
+C,nonint_expense,53567.0,NoninterestExpense,0000831001-26-000011,10-K,2026-02-20,2,417.0,2024,Citigroup
+C,nonint_expense,55132.0,NoninterestExpense,0000831001-26-000011,10-K,2026-02-20,1,0.0,2025,Citigroup
+C,nonint_expense,41292.0,NoninterestExpense,0000831001-26-000056,10-Q,2026-11-05,2,0.0,9M25,Citigroup
+C,nonint_expense,42478.0,NoninterestExpense,0000831001-26-000056,10-Q,2026-11-05,1,0.0,9M26,Citigroup
+C,pretax_income,27469.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000831001-24-000033,10-K,2024-02-23,3,0.0,2021,Citigroup
+C,pretax_income,18807.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000831001-25-000067,10-K,2025-02-21,3,0.0,2022,Citigroup
+C,pretax_income,12910.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000831001-26-000011,10-K,2026-02-20,3,0.0,2023,Citigroup
+C,pretax_income,17046.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000831001-26-000011,10-K,2026-02-20,2,0.0,2024,Citigroup
+C,pretax_income,19828.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000831001-26-000011,10-K,2026-02-20,1,0.0,2025,Citigroup
+C,pretax_income,16017.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000831001-26-000056,10-Q,2026-11-05,2,0.0,9M25,Citigroup
+C,pretax_income,22853.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000831001-26-000056,10-Q,2026-11-05,1,0.0,9M26,Citigroup
+C,income_tax,5451.0,IncomeTaxExpenseBenefit,0000831001-24-000033,10-K,2024-02-23,3,0.0,2021,Citigroup
+C,income_tax,3642.0,IncomeTaxExpenseBenefit,0000831001-25-000067,10-K,2025-02-21,3,0.0,2022,Citigroup
+C,income_tax,3528.0,IncomeTaxExpenseBenefit,0000831001-26-000011,10-K,2026-02-20,1,0.0,2023,Citigroup
+C,income_tax,4211.0,IncomeTaxExpenseBenefit,0000831001-26-000011,10-K,2026-02-20,1,0.0,2024,Citigroup
+C,income_tax,5373.0,IncomeTaxExpenseBenefit,0000831001-26-000011,10-K,2026-02-20,1,0.0,2025,Citigroup
+C,income_tax,4085.0,IncomeTaxExpenseBenefit,0000831001-26-000056,10-Q,2026-11-05,2,0.0,9M25,Citigroup
+C,income_tax,5470.0,IncomeTaxExpenseBenefit,0000831001-26-000056,10-Q,2026-11-05,1,0.0,9M26,Citigroup
+C,net_income,21952.0,NetIncomeLoss,0000831001-24-000033,10-K,2024-02-23,3,0.0,2021,Citigroup
+C,net_income,14845.0,NetIncomeLoss,0000831001-25-000067,10-K,2025-02-21,3,0.0,2022,Citigroup
+C,net_income,9228.0,NetIncomeLoss,0000831001-26-000011,10-K,2026-02-20,3,0.0,2023,Citigroup
+C,net_income,12682.0,NetIncomeLoss,0000831001-26-000011,10-K,2026-02-20,2,0.0,2024,Citigroup
+C,net_income,14306.0,NetIncomeLoss,0000831001-26-000011,10-K,2026-02-20,1,0.0,2025,Citigroup
+C,net_income,11835.0,NetIncomeLoss,0000831001-26-000056,10-Q,2026-11-05,2,0.0,9M25,Citigroup
+C,net_income,16861.0,NetIncomeLoss,0000831001-26-000056,10-Q,2026-11-05,1,0.0,9M26,Citigroup
+C,ni_common,20758.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000831001-24-000033,10-K,2024-02-23,3,0.0,2021,Citigroup
+C,ni_common,13700.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000831001-25-000067,10-K,2025-02-21,3,0.0,2022,Citigroup
+C,ni_common,7850.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000831001-26-000011,10-K,2026-02-20,3,0.0,2023,Citigroup
+C,ni_common,11458.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000831001-26-000011,10-K,2026-02-20,2,0.0,2024,Citigroup
+C,ni_common,13021.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000831001-26-000011,10-K,2026-02-20,1,0.0,2025,Citigroup
+C,ni_common,10872.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000831001-26-000056,10-Q,2026-11-05,2,0.0,9M25,Citigroup
+C,ni_common,15710.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000831001-26-000056,10-Q,2026-11-05,1,0.0,9M26,Citigroup
+C,minority_interest,73.0,NetIncomeLossAttributableToNoncontrollingInterest,0000831001-24-000033,10-K,2024-02-23,3,0.0,2021,Citigroup
+C,minority_interest,89.0,NetIncomeLossAttributableToNoncontrollingInterest,0000831001-25-000067,10-K,2025-02-21,3,0.0,2022,Citigroup
+C,minority_interest,153.0,NetIncomeLossAttributableToNoncontrollingInterest,0000831001-26-000011,10-K,2026-02-20,3,0.0,2023,Citigroup
+C,minority_interest,151.0,NetIncomeLossAttributableToNoncontrollingInterest,0000831001-26-000011,10-K,2026-02-20,2,0.0,2024,Citigroup
+C,minority_interest,146.0,NetIncomeLossAttributableToNoncontrollingInterest,0000831001-26-000011,10-K,2026-02-20,1,0.0,2025,Citigroup
+C,minority_interest,95.0,NetIncomeLossAttributableToNoncontrollingInterest,0000831001-26-000056,10-Q,2026-11-05,2,0.0,9M25,Citigroup
+C,minority_interest,521.0,NetIncomeLossAttributableToNoncontrollingInterest,0000831001-26-000056,10-Q,2026-11-05,1,0.0,9M26,Citigroup
+C,discontinued_ops,7.0,IncomeLossFromDiscontinuedOperationsNetOfTax,0000831001-24-000033,10-K,2024-02-23,3,0.0,2021,Citigroup
+C,discontinued_ops,-231.0,IncomeLossFromDiscontinuedOperationsNetOfTax,0000831001-25-000067,10-K,2025-02-21,3,0.0,2022,Citigroup
+C,discontinued_ops,-1.0,IncomeLossFromDiscontinuedOperationsNetOfTax,0000831001-26-000011,10-K,2026-02-20,3,0.0,2023,Citigroup
+C,discontinued_ops,-2.0,IncomeLossFromDiscontinuedOperationsNetOfTax,0000831001-26-000011,10-K,2026-02-20,2,0.0,2024,Citigroup
+C,discontinued_ops,-3.0,IncomeLossFromDiscontinuedOperationsNetOfTax,0000831001-26-000011,10-K,2026-02-20,1,0.0,2025,Citigroup
+C,discontinued_ops,-2.0,IncomeLossFromDiscontinuedOperationsNetOfTax,0000831001-26-000056,10-Q,2026-11-05,2,0.0,9M25,Citigroup
+C,discontinued_ops,-1.0,IncomeLossFromDiscontinuedOperationsNetOfTax,0000831001-26-000056,10-Q,2026-11-05,1,0.0,9M26,Citigroup
+C,writeoffs,6720.0,FinancingReceivableAllowanceForCreditLossesWriteOffs,0000831001-24-000033,10-K,2024-02-23,3,0.0,2021,Citigroup
+C,writeoffs,5156.0,FinancingReceivableAllowanceForCreditLossesWriteOffs,0000831001-25-000067,10-K,2025-02-21,3,0.0,2022,Citigroup
+C,writeoffs,7881.0,FinancingReceivableAllowanceForCreditLossesWriteOffs,0000831001-26-000011,10-K,2026-02-20,3,0.0,2023,Citigroup
+C,writeoffs,10694.0,FinancingReceivableAllowanceForCreditLossesWriteOffs,0000831001-26-000011,10-K,2026-02-20,2,0.0,2024,Citigroup
+C,writeoffs,11099.0,FinancingReceivableAllowanceForCreditLossesWriteOffs,0000831001-26-000011,10-K,2026-02-20,1,0.0,2025,Citigroup
+C,writeoffs,8375.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000831001-26-000056,10-Q,2026-11-05,2,0.0,9M25,Citigroup
+C,writeoffs,8575.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000831001-26-000056,10-Q,2026-11-05,1,0.0,9M26,Citigroup
+C,recoveries,1825.0,FinancingReceivableAllowanceForCreditLossesRecovery,0000831001-24-000033,10-K,2024-02-23,3,0.0,2021,Citigroup
+C,recoveries,1367.0,FinancingReceivableAllowanceForCreditLossesRecovery,0000831001-25-000067,10-K,2025-02-21,3,0.0,2022,Citigroup
+C,recoveries,1444.0,FinancingReceivableAllowanceForCreditLossesRecovery,0000831001-26-000011,10-K,2026-02-20,3,0.0,2023,Citigroup
+C,recoveries,1694.0,FinancingReceivableAllowanceForCreditLossesRecovery,0000831001-26-000011,10-K,2026-02-20,2,0.0,2024,Citigroup
+C,recoveries,2002.0,FinancingReceivableAllowanceForCreditLossesRecovery,0000831001-26-000011,10-K,2026-02-20,1,0.0,2025,Citigroup
+C,recoveries,1468.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000831001-26-000056,10-Q,2026-11-05,2,0.0,9M25,Citigroup
+C,recoveries,1746.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000831001-26-000056,10-Q,2026-11-05,1,0.0,9M26,Citigroup
+C,assets,2260090.0,Assets,0000831001-22-000036,10-K,2022-02-28,1,0.0,2020,Citigroup
+C,assets,2291413.0,Assets,0000831001-23-000037,10-K,2023-02-27,2,0.0,2021,Citigroup
+C,assets,2416676.0,Assets,0000831001-24-000033,10-K,2024-02-23,2,0.0,2022,Citigroup
+C,assets,2411834.0,Assets,0000831001-25-000067,10-K,2025-02-21,2,0.0,2023,Citigroup
+C,assets,2352945.0,Assets,0000831001-26-000011,10-K,2026-02-20,3,0.0,2024,Citigroup
+C,assets,2657202.0,Assets,0000831001-26-000056,10-Q,2026-11-05,2,0.0,2025,Citigroup
+C,assets,2642475.0,Assets,0000831001-25-000154,10-Q,2025-11-06,1,0.0,Sep25,Citigroup
+C,assets,2941271.0,Assets,0000831001-26-000056,10-Q,2026-11-05,1,0.0,Sep26,Citigroup
+C,deposits,1280671.0,Deposits,0000831001-22-000036,10-K,2022-02-28,1,0.0,2020,Citigroup
+C,deposits,1317230.0,Deposits,0000831001-23-000037,10-K,2023-02-27,2,0.0,2021,Citigroup
+C,deposits,1365954.0,Deposits,0000831001-24-000033,10-K,2024-02-23,2,0.0,2022,Citigroup
+C,deposits,1308681.0,Deposits,0000831001-25-000067,10-K,2025-02-21,2,0.0,2023,Citigroup
+C,deposits,1284458.0,Deposits,0000831001-26-000011,10-K,2026-02-20,3,0.0,2024,Citigroup
+C,deposits,1403573.0,Deposits,0000831001-26-000056,10-Q,2026-11-05,2,0.0,2025,Citigroup
+C,deposits,1383929.0,Deposits,0000831001-25-000154,10-Q,2025-11-06,1,0.0,Sep25,Citigroup
+C,deposits,1505322.0,Deposits,0000831001-26-000056,10-Q,2026-11-05,1,0.0,Sep26,Citigroup
+C,loans,675883.0,NotesReceivableGross,0000831001-22-000036,10-K,2022-02-28,1,0.0,2020,Citigroup
+C,loans,667767.0,NotesReceivableGross,0000831001-23-000037,10-K,2023-02-27,2,0.0,2021,Citigroup
+C,loans,657221.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000831001-24-000033,10-K,2024-02-23,1,0.0,2022,Citigroup
+C,loans,689362.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000831001-25-000067,10-K,2025-02-21,2,0.0,2023,Citigroup
+C,loans,694488.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000831001-26-000011,10-K,2026-02-20,3,0.0,2024,Citigroup
+C,loans,752230.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000831001-26-000056,10-Q,2026-11-05,2,0.0,2025,Citigroup
+C,loans,733905.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000831001-25-000154,10-Q,2025-11-06,1,0.0,Sep25,Citigroup
+C,loans,819705.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000831001-26-000056,10-Q,2026-11-05,1,0.0,Sep26,Citigroup
+C,allowance,24956.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000831001-24-000033,10-K,2024-02-23,1,0.0,2020,Citigroup
+C,allowance,16455.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000831001-25-000067,10-K,2025-02-21,2,0.0,2021,Citigroup
+C,allowance,16974.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000831001-26-000011,10-K,2026-02-20,3,0.0,2022,Citigroup
+C,allowance,18145.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000831001-26-000011,10-K,2026-02-20,4,0.0,2023,Citigroup
+C,allowance,18574.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000831001-26-000056,10-Q,2026-11-05,4,0.0,2024,Citigroup
+C,allowance,19247.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000831001-26-000056,10-Q,2026-11-05,2,0.0,2025,Citigroup
+C,allowance,19206.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000831001-26-000056,10-Q,2026-11-05,2,0.0,Sep25,Citigroup
+C,allowance,20091.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000831001-26-000056,10-Q,2026-11-05,1,0.0,Sep26,Citigroup
+C,equity,199442.0,StockholdersEquity,0000831001-22-000036,10-K,2022-02-28,1,0.0,2020,Citigroup
+C,equity,201972.0,StockholdersEquity,0000831001-23-000037,10-K,2023-02-27,2,0.0,2021,Citigroup
+C,equity,201189.0,StockholdersEquity,0000831001-24-000033,10-K,2024-02-23,2,0.0,2022,Citigroup
+C,equity,205453.0,StockholdersEquity,0000831001-25-000067,10-K,2025-02-21,2,0.0,2023,Citigroup
+C,equity,208598.0,StockholdersEquity,0000831001-26-000011,10-K,2026-02-20,3,0.0,2024,Citigroup
+C,equity,212291.0,StockholdersEquity,0000831001-26-000056,10-Q,2026-11-05,2,0.0,2025,Citigroup
+C,equity,213023.0,StockholdersEquity,0000831001-25-000154,10-Q,2025-11-06,1,0.0,Sep25,Citigroup
+C,equity,209409.0,StockholdersEquity,0000831001-26-000056,10-Q,2026-11-05,1,0.0,Sep26,Citigroup
+C,preferred,19480.0,PreferredStockValue,0000831001-22-000036,10-K,2022-02-28,1,0.0,2020,Citigroup
+C,preferred,18995.0,PreferredStockValue,0000831001-23-000037,10-K,2023-02-27,2,0.0,2021,Citigroup
+C,preferred,18995.0,PreferredStockValue,0000831001-24-000033,10-K,2024-02-23,2,0.0,2022,Citigroup
+C,preferred,17600.0,PreferredStockValue,0000831001-25-000067,10-K,2025-02-21,2,0.0,2023,Citigroup
+C,preferred,17850.0,PreferredStockValue,0000831001-26-000011,10-K,2026-02-20,3,0.0,2024,Citigroup
+C,preferred,20050.0,PreferredStockValue,0000831001-26-000056,10-Q,2026-11-05,2,0.0,2025,Citigroup
+C,preferred,19050.0,PreferredStockValue,0000831001-25-000154,10-Q,2025-11-06,1,0.0,Sep25,Citigroup
+C,preferred,18050.0,PreferredStockValue,0000831001-26-000056,10-Q,2026-11-05,1,0.0,Sep26,Citigroup
+C,goodwill,22162.0,Goodwill,0000831001-24-000033,10-K,2024-02-23,3,0.0,2020,Citigroup
+C,goodwill,21299.0,Goodwill,0000831001-25-000067,10-K,2025-02-21,4,0.0,2021,Citigroup
+C,goodwill,19691.0,Goodwill,0000831001-26-000011,10-K,2026-02-20,4,0.0,2022,Citigroup
+C,goodwill,20098.0,Goodwill,0000831001-26-000011,10-K,2026-02-20,3,0.0,2023,Citigroup
+C,goodwill,19300.0,Goodwill,0000831001-26-000011,10-K,2026-02-20,3,0.0,2024,Citigroup
+C,goodwill,19098.0,Goodwill,0000831001-26-000056,10-Q,2026-11-05,2,0.0,2025,Citigroup
+C,goodwill,19126.0,Goodwill,0000831001-25-000154,10-Q,2025-11-06,1,0.0,Sep25,Citigroup
+C,goodwill,19072.0,Goodwill,0000831001-26-000056,10-Q,2026-11-05,1,0.0,Sep26,Citigroup
+C,intangibles,4747.0,IntangibleAssetsNetExcludingGoodwill,0000831001-22-000036,10-K,2022-02-28,1,0.0,2020,Citigroup
+C,intangibles,4495.0,IntangibleAssetsNetExcludingGoodwill,0000831001-23-000037,10-K,2023-02-27,2,0.0,2021,Citigroup
+C,intangibles,4428.0,IntangibleAssetsNetExcludingGoodwill,0000831001-24-000033,10-K,2024-02-23,2,0.0,2022,Citigroup
+C,intangibles,4421.0,IntangibleAssetsNetExcludingGoodwill,0000831001-25-000067,10-K,2025-02-21,2,0.0,2023,Citigroup
+C,intangibles,4494.0,IntangibleAssetsNetExcludingGoodwill,0000831001-26-000011,10-K,2026-02-20,3,0.0,2024,Citigroup
+C,intangibles,4284.0,IntangibleAssetsNetExcludingGoodwill,0000831001-26-000056,10-Q,2026-11-05,2,0.0,2025,Citigroup
+C,intangibles,4330.0,IntangibleAssetsNetExcludingGoodwill,0000831001-25-000154,10-Q,2025-11-06,1,0.0,Sep25,Citigroup
+C,intangibles,5033.0,IntangibleAssetsNetExcludingGoodwill,0000831001-26-000056,10-Q,2026-11-05,1,0.0,Sep26,Citigroup
+C,shares_issued,3099633160.0,CommonStockSharesIssued,0000831001-22-000036,10-K,2022-02-28,1,0.0,2020,Citigroup
+C,shares_issued,3099651835.0,CommonStockSharesIssued,0000831001-23-000037,10-K,2023-02-27,2,0.0,2021,Citigroup
+C,shares_issued,3099669424.0,CommonStockSharesIssued,0000831001-24-000033,10-K,2024-02-23,2,0.0,2022,Citigroup
+C,shares_issued,3099691704.0,CommonStockSharesIssued,0000831001-25-000067,10-K,2025-02-21,2,0.0,2023,Citigroup
+C,shares_issued,3099719006.0,CommonStockSharesIssued,0000831001-26-000011,10-K,2026-02-20,3,0.0,2024,Citigroup
+C,shares_issued,3099752593.0,CommonStockSharesIssued,0000831001-26-000056,10-Q,2026-11-05,2,0.0,2025,Citigroup
+C,shares_issued,3099751185.0,CommonStockSharesIssued,0000831001-25-000154,10-Q,2025-11-06,1,0.0,Sep25,Citigroup
+C,shares_issued,3099787635.0,CommonStockSharesIssued,0000831001-26-000056,10-Q,2026-11-05,1,0.0,Sep26,Citigroup
+C,treasury_shares,1017543951.0,TreasuryStockShares,0000831001-22-000036,10-K,2022-02-28,1,0.0,2020,Citigroup
+C,treasury_shares,1115296641.0,TreasuryStockCommonShares,0000831001-23-000037,10-K,2023-02-27,1,0.0,2021,Citigroup
+C,treasury_shares,1162682999.0,TreasuryStockCommonShares,0000831001-24-000033,10-K,2024-02-23,2,0.0,2022,Citigroup
+C,treasury_shares,1196577865.0,TreasuryStockCommonShares,0000831001-25-000067,10-K,2025-02-21,2,0.0,2023,Citigroup
+C,treasury_shares,1222647540.0,TreasuryStockCommonShares,0000831001-26-000011,10-K,2026-02-20,3,0.0,2024,Citigroup
+C,treasury_shares,1352205592.0,TreasuryStockCommonShares,0000831001-26-000056,10-Q,2026-11-05,2,0.0,2025,Citigroup
+C,treasury_shares,1310485026.0,TreasuryStockCommonShares,0000831001-25-000154,10-Q,2025-11-06,1,0.0,Sep25,Citigroup
+C,treasury_shares,1444583116.0,TreasuryStockCommonShares,0000831001-26-000056,10-Q,2026-11-05,1,0.0,Sep26,Citigroup
+C,msr,759.0,ServicingAssetAtFairValueAmount,0000831001-26-000056,10-Q,2026-11-05,1,0.0,2025,Citigroup
+C,msr,895.0,ServicingAssetAtFairValueAmount,0000831001-26-000056,10-Q,2026-11-05,1,0.0,Sep26,Citigroup
+C,cet1_ratio,0.1151,TierOneCommonCapitalRatio,0000831001-22-000036,10-K,2022-02-28,1,0.0,2020,Citigroup
+C,cet1_ratio,0.1225,TierOneCommonCapitalRatio,0000831001-23-000037,10-K,2023-02-27,2,0.0,2021,Citigroup
+C,cet1_ratio,0.1303,TierOneCommonCapitalRatio,0000831001-24-000033,10-K,2024-02-23,2,0.0,2022,Citigroup
+C,cet1_ratio,0.1337,TierOneCommonCapitalRatio,0000831001-25-000067,10-K,2025-02-21,2,0.0,2023,Citigroup
+C,cet1_ratio,0.1363,TierOneCommonCapitalRatio,0000831001-26-000011,10-K,2026-02-20,2,0.0,2024,Citigroup
+C,cet1_ratio,0.1318,TierOneCommonCapitalRatio,0000831001-26-000011,10-K,2026-02-20,1,0.0,2025,Citigroup
+WFC,nii,35779.0,InterestIncomeExpenseNet,0000072971-24-000064,10-K,2024-02-20,3,0.0,2021,Wells Fargo
+WFC,nii,44950.0,InterestIncomeExpenseNet,0000072971-25-000066,10-K,2025-02-25,3,0.0,2022,Wells Fargo
+WFC,nii,52375.0,InterestIncomeExpenseNet,0000072971-26-000133,10-K,2026-02-24,3,0.0,2023,Wells Fargo
+WFC,nii,47676.0,InterestIncomeExpenseNet,0000072971-26-000133,10-K,2026-02-24,2,0.0,2024,Wells Fargo
+WFC,nii,47484.0,InterestIncomeExpenseNet,0000072971-26-000133,10-K,2026-02-24,1,0.0,2025,Wells Fargo
+WFC,nii,35153.0,InterestIncomeExpenseNet,0000072971-26-000327,10-Q,2026-10-28,2,0.0,9M25,Wells Fargo
+WFC,nii,36930.0,InterestIncomeExpenseNet,0000072971-26-000327,10-Q,2026-10-28,1,0.0,9M26,Wells Fargo
+WFC,nonint_income,43387.0,NoninterestIncome,0000072971-24-000064,10-K,2024-02-20,3,674.0,2021,Wells Fargo
+WFC,nonint_income,29418.0,NoninterestIncome,0000072971-25-000066,10-K,2025-02-25,3,583.0,2022,Wells Fargo
+WFC,nonint_income,30222.0,NoninterestIncome,0000072971-26-000133,10-K,2026-02-24,3,0.0,2023,Wells Fargo
+WFC,nonint_income,34620.0,NoninterestIncome,0000072971-26-000133,10-K,2026-02-24,2,0.0,2024,Wells Fargo
+WFC,nonint_income,36215.0,NoninterestIncome,0000072971-26-000133,10-K,2026-02-24,1,0.0,2025,Wells Fargo
+WFC,nonint_income,27254.0,NoninterestIncome,0000072971-26-000327,10-Q,2026-10-28,2,0.0,9M25,Wells Fargo
+WFC,nonint_income,29008.0,NoninterestIncome,0000072971-26-000327,10-Q,2026-10-28,1,0.0,9M26,Wells Fargo
+WFC,nonint_expense,53758.0,NoninterestExpense,0000072971-24-000064,10-K,2024-02-20,3,73.0,2021,Wells Fargo
+WFC,nonint_expense,57205.0,NoninterestExpense,0000072971-25-000066,10-K,2025-02-25,3,77.0,2022,Wells Fargo
+WFC,nonint_expense,55562.0,NoninterestExpense,0000072971-26-000133,10-K,2026-02-24,3,0.0,2023,Wells Fargo
+WFC,nonint_expense,54598.0,NoninterestExpense,0000072971-26-000133,10-K,2026-02-24,2,0.0,2024,Wells Fargo
+WFC,nonint_expense,54842.0,NoninterestExpense,0000072971-26-000133,10-K,2026-02-24,1,0.0,2025,Wells Fargo
+WFC,nonint_expense,41116.0,NoninterestExpense,0000072971-26-000327,10-Q,2026-10-28,2,0.0,9M25,Wells Fargo
+WFC,nonint_expense,41734.0,NoninterestExpense,0000072971-26-000327,10-Q,2026-10-28,1,0.0,9M26,Wells Fargo
+WFC,pretax_income,29563.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000072971-24-000064,10-K,2024-02-20,3,747.0,2021,Wells Fargo
+WFC,pretax_income,15629.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000072971-25-000066,10-K,2025-02-25,3,660.0,2022,Wells Fargo
+WFC,pretax_income,21636.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000072971-26-000133,10-K,2026-02-24,3,0.0,2023,Wells Fargo
+WFC,pretax_income,23364.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000072971-26-000133,10-K,2026-02-24,2,0.0,2024,Wells Fargo
+WFC,pretax_income,25199.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000072971-26-000133,10-K,2026-02-24,1,0.0,2025,Wells Fargo
+WFC,pretax_income,18673.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000072971-26-000327,10-Q,2026-10-28,2,0.0,9M25,Wells Fargo
+WFC,pretax_income,21126.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000072971-26-000327,10-Q,2026-10-28,1,0.0,9M26,Wells Fargo
+WFC,income_tax,5764.0,IncomeTaxExpenseBenefit,0000072971-24-000064,10-K,2024-02-20,3,186.0,2021,Wells Fargo
+WFC,income_tax,2251.0,IncomeTaxExpenseBenefit,0000072971-25-000066,10-K,2025-02-25,3,164.0,2022,Wells Fargo
+WFC,income_tax,2607.0,IncomeTaxExpenseBenefit,0000072971-26-000133,10-K,2026-02-24,3,0.0,2023,Wells Fargo
+WFC,income_tax,3399.0,IncomeTaxExpenseBenefit,0000072971-26-000133,10-K,2026-02-24,2,0.0,2024,Wells Fargo
+WFC,income_tax,3841.0,IncomeTaxExpenseBenefit,0000072971-26-000133,10-K,2026-02-24,1,0.0,2025,Wells Fargo
+WFC,income_tax,2738.0,IncomeTaxExpenseBenefit,0000072971-26-000327,10-Q,2026-10-28,2,0.0,9M25,Wells Fargo
+WFC,income_tax,3254.0,IncomeTaxExpenseBenefit,0000072971-26-000327,10-Q,2026-10-28,1,0.0,9M26,Wells Fargo
+WFC,net_income,22109.0,NetIncomeLoss,0000072971-24-000064,10-K,2024-02-20,3,561.0,2021,Wells Fargo
+WFC,net_income,13677.0,NetIncomeLoss,0000072971-25-000066,10-K,2025-02-25,3,495.0,2022,Wells Fargo
+WFC,net_income,19142.0,NetIncomeLoss,0000072971-26-000133,10-K,2026-02-24,3,0.0,2023,Wells Fargo
+WFC,net_income,19722.0,NetIncomeLoss,0000072971-26-000133,10-K,2026-02-24,2,0.0,2024,Wells Fargo
+WFC,net_income,21338.0,NetIncomeLoss,0000072971-26-000133,10-K,2026-02-24,1,0.0,2025,Wells Fargo
+WFC,net_income,15977.0,NetIncomeLoss,0000072971-26-000327,10-Q,2026-10-28,2,0.0,9M25,Wells Fargo
+WFC,net_income,17611.0,NetIncomeLoss,0000072971-26-000327,10-Q,2026-10-28,1,0.0,9M26,Wells Fargo
+WFC,ni_common,20818.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000072971-24-000064,10-K,2024-02-20,3,562.0,2021,Wells Fargo
+WFC,ni_common,12562.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000072971-25-000066,10-K,2025-02-25,3,495.0,2022,Wells Fargo
+WFC,ni_common,17982.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000072971-26-000133,10-K,2026-02-24,3,0.0,2023,Wells Fargo
+WFC,ni_common,18606.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000072971-26-000133,10-K,2026-02-24,2,0.0,2024,Wells Fargo
+WFC,ni_common,20285.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000072971-26-000133,10-K,2026-02-24,1,0.0,2025,Wells Fargo
+WFC,ni_common,15171.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000072971-26-000327,10-Q,2026-10-28,2,0.0,9M25,Wells Fargo
+WFC,ni_common,16863.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000072971-26-000327,10-Q,2026-10-28,1,0.0,9M26,Wells Fargo
+WFC,minority_interest,1690.0,NetIncomeLossAttributableToNoncontrollingInterest,0000072971-24-000064,10-K,2024-02-20,3,0.0,2021,Wells Fargo
+WFC,minority_interest,-299.0,NetIncomeLossAttributableToNoncontrollingInterest,0000072971-25-000066,10-K,2025-02-25,3,1.0,2022,Wells Fargo
+WFC,minority_interest,-113.0,NetIncomeLossAttributableToNoncontrollingInterest,0000072971-26-000133,10-K,2026-02-24,3,0.0,2023,Wells Fargo
+WFC,minority_interest,243.0,NetIncomeLossAttributableToNoncontrollingInterest,0000072971-26-000133,10-K,2026-02-24,2,0.0,2024,Wells Fargo
+WFC,minority_interest,20.0,NetIncomeLossAttributableToNoncontrollingInterest,0000072971-26-000133,10-K,2026-02-24,1,0.0,2025,Wells Fargo
+WFC,minority_interest,-42.0,NetIncomeLossAttributableToNoncontrollingInterest,0000072971-26-000327,10-Q,2026-10-28,2,0.0,9M25,Wells Fargo
+WFC,minority_interest,261.0,NetIncomeLossAttributableToNoncontrollingInterest,0000072971-26-000327,10-Q,2026-10-28,1,0.0,9M26,Wells Fargo
+WFC,writeoffs,3031.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000072971-23-000071,10-K,2023-02-21,1,0.0,2021,Wells Fargo
+WFC,writeoffs,2866.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000072971-24-000064,10-K,2024-02-20,2,0.0,2022,Wells Fargo
+WFC,writeoffs,4596.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000072971-25-000066,10-K,2025-02-25,2,0.0,2023,Wells Fargo
+WFC,writeoffs,5844.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000072971-26-000133,10-K,2026-02-24,2,0.0,2024,Wells Fargo
+WFC,writeoffs,5195.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000072971-26-000133,10-K,2026-02-24,1,0.0,2025,Wells Fargo
+WFC,writeoffs,3850.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000072971-26-000327,10-Q,2026-10-28,2,0.0,9M25,Wells Fargo
+WFC,writeoffs,3993.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000072971-26-000327,10-Q,2026-10-28,1,0.0,9M26,Wells Fargo
+WFC,recoveries,1457.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAllowanceForCreditLossRecovery,0000072971-23-000071,10-K,2023-02-21,1,0.0,2021,Wells Fargo
+WFC,recoveries,1258.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAllowanceForCreditLossRecovery,0000072971-24-000064,10-K,2024-02-20,2,0.0,2022,Wells Fargo
+WFC,recoveries,1126.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAllowanceForCreditLossRecovery,0000072971-25-000066,10-K,2025-02-25,2,0.0,2023,Wells Fargo
+WFC,recoveries,1072.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAllowanceForCreditLossRecovery,0000072971-26-000133,10-K,2026-02-24,2,0.0,2024,Wells Fargo
+WFC,recoveries,1201.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAllowanceForCreditLossRecovery,0000072971-26-000133,10-K,2026-02-24,1,0.0,2025,Wells Fargo
+WFC,recoveries,902.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAllowanceForCreditLossRecovery,0000072971-26-000327,10-Q,2026-10-28,2,0.0,9M25,Wells Fargo
+WFC,recoveries,1034.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAllowanceForCreditLossRecovery,0000072971-26-000327,10-Q,2026-10-28,1,0.0,9M26,Wells Fargo
+WFC,assets,1952911.0,Assets,0000072971-22-000096,10-K,2022-02-22,1,0.0,2020,Wells Fargo
+WFC,assets,1948068.0,Assets,0000072971-23-000071,10-K,2023-02-21,2,0.0,2021,Wells Fargo
+WFC,assets,1881020.0,Assets,0000072971-24-000064,10-K,2024-02-20,2,4.0,2022,Wells Fargo
+WFC,assets,1932468.0,Assets,0000072971-25-000066,10-K,2025-02-25,2,0.0,2023,Wells Fargo
+WFC,assets,1929845.0,Assets,0000072971-26-000133,10-K,2026-02-24,3,0.0,2024,Wells Fargo
+WFC,assets,2148631.0,Assets,0000072971-26-000327,10-Q,2026-10-28,2,0.0,2025,Wells Fargo
+WFC,assets,2062926.0,Assets,0000072971-26-000327,10-Q,2026-10-28,2,0.0,Sep25,Wells Fargo
+WFC,assets,2253291.0,Assets,0000072971-26-000327,10-Q,2026-10-28,1,0.0,Sep26,Wells Fargo
+WFC,deposits,1404381.0,Deposits,0000072971-22-000096,10-K,2022-02-22,1,0.0,2020,Wells Fargo
+WFC,deposits,1482479.0,Deposits,0000072971-23-000071,10-K,2023-02-21,2,0.0,2021,Wells Fargo
+WFC,deposits,1383985.0,Deposits,0000072971-24-000064,10-K,2024-02-20,2,0.0,2022,Wells Fargo
+WFC,deposits,1358173.0,Deposits,0000072971-25-000066,10-K,2025-02-25,2,0.0,2023,Wells Fargo
+WFC,deposits,1371804.0,Deposits,0000072971-26-000133,10-K,2026-02-24,3,0.0,2024,Wells Fargo
+WFC,deposits,1426207.0,Deposits,0000072971-26-000327,10-Q,2026-10-28,2,0.0,2025,Wells Fargo
+WFC,deposits,1367361.0,Deposits,0000072971-26-000327,10-Q,2026-10-28,2,0.0,Sep25,Wells Fargo
+WFC,deposits,1502652.0,Deposits,0000072971-26-000327,10-Q,2026-10-28,1,0.0,Sep26,Wells Fargo
+WFC,loans,887637.0,NotesReceivableGross,0000072971-22-000096,10-K,2022-02-22,1,0.0,2020,Wells Fargo
+WFC,loans,895394.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000072971-23-000071,10-K,2023-02-21,1,0.0,2021,Wells Fargo
+WFC,loans,955871.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000072971-24-000064,10-K,2024-02-20,2,0.0,2022,Wells Fargo
+WFC,loans,936682.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000072971-25-000066,10-K,2025-02-25,2,0.0,2023,Wells Fargo
+WFC,loans,912745.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000072971-26-000133,10-K,2026-02-24,3,0.0,2024,Wells Fargo
+WFC,loans,986167.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000072971-26-000327,10-Q,2026-10-28,2,0.0,2025,Wells Fargo
+WFC,loans,943102.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000072971-26-000327,10-Q,2026-10-28,2,0.0,Sep25,Wells Fargo
+WFC,loans,1048113.0,FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestBeforeAllowanceForCreditLoss,0000072971-26-000327,10-Q,2026-10-28,1,0.0,Sep26,Wells Fargo
+WFC,allowance,19713.0,FinancingReceivableAndNetInvestmentInLeaseAllowanceForCreditLossExcludingAccruedInterest,0000072971-23-000071,10-K,2023-02-21,1,0.0,2020,Wells Fargo
+WFC,allowance,13788.0,FinancingReceivableAndNetInvestmentInLeaseAllowanceForCreditLossExcludingAccruedInterest,0000072971-24-000064,10-K,2024-02-20,2,0.0,2021,Wells Fargo
+WFC,allowance,13609.0,FinancingReceivableAndNetInvestmentInLeaseAllowanceForCreditLossExcludingAccruedInterest,0000072971-25-000066,10-K,2025-02-25,3,0.0,2022,Wells Fargo
+WFC,allowance,15088.0,FinancingReceivableAndNetInvestmentInLeaseAllowanceForCreditLossExcludingAccruedInterest,0000072971-26-000133,10-K,2026-02-24,4,0.0,2023,Wells Fargo
+WFC,allowance,14636.0,FinancingReceivableAndNetInvestmentInLeaseAllowanceForCreditLossExcludingAccruedInterest,0000072971-26-000327,10-Q,2026-10-28,4,0.0,2024,Wells Fargo
+WFC,allowance,14337.0,FinancingReceivableAndNetInvestmentInLeaseAllowanceForCreditLossExcludingAccruedInterest,0000072971-26-000327,10-Q,2026-10-28,2,0.0,2025,Wells Fargo
+WFC,allowance,14311.0,FinancingReceivableAndNetInvestmentInLeaseAllowanceForCreditLossExcludingAccruedInterest,0000072971-26-000327,10-Q,2026-10-28,2,0.0,Sep25,Wells Fargo
+WFC,allowance,14458.0,FinancingReceivableAndNetInvestmentInLeaseAllowanceForCreditLossExcludingAccruedInterest,0000072971-26-000327,10-Q,2026-10-28,1,0.0,Sep26,Wells Fargo
+WFC,equity,184680.0,StockholdersEquity,0000072971-22-000096,10-K,2022-02-22,1,0.0,2020,Wells Fargo
+WFC,equity,187606.0,StockholdersEquity,0000072971-23-000071,10-K,2023-02-21,2,0.0,2021,Wells Fargo
+WFC,equity,180227.0,StockholdersEquity,0000072971-24-000064,10-K,2024-02-20,2,338.0,2022,Wells Fargo
+WFC,equity,185735.0,StockholdersEquity,0000072971-25-000066,10-K,2025-02-25,2,0.0,2023,Wells Fargo
+WFC,equity,179120.0,StockholdersEquity,0000072971-26-000133,10-K,2026-02-24,3,0.0,2024,Wells Fargo
+WFC,equity,181117.0,StockholdersEquity,0000072971-26-000327,10-Q,2026-10-28,2,0.0,2025,Wells Fargo
+WFC,equity,181154.0,StockholdersEquity,0000072971-25-000253,10-Q,2025-10-31,1,0.0,Sep25,Wells Fargo
+WFC,equity,175760.0,StockholdersEquity,0000072971-26-000327,10-Q,2026-10-28,1,0.0,Sep26,Wells Fargo
+WFC,preferred,21136.0,PreferredStockValue,0000072971-22-000096,10-K,2022-02-22,1,0.0,2020,Wells Fargo
+WFC,preferred,20057.0,PreferredStockValue,0000072971-23-000071,10-K,2023-02-21,2,0.0,2021,Wells Fargo
+WFC,preferred,19448.0,PreferredStockValue,0000072971-24-000064,10-K,2024-02-20,2,0.0,2022,Wells Fargo
+WFC,preferred,19448.0,PreferredStockValue,0000072971-25-000066,10-K,2025-02-25,2,0.0,2023,Wells Fargo
+WFC,preferred,18608.0,PreferredStockValue,0000072971-26-000133,10-K,2026-02-24,3,0.0,2024,Wells Fargo
+WFC,preferred,16608.0,PreferredStockValue,0000072971-26-000327,10-Q,2026-10-28,2,0.0,2025,Wells Fargo
+WFC,preferred,16608.0,PreferredStockValue,0000072971-25-000253,10-Q,2025-10-31,1,0.0,Sep25,Wells Fargo
+WFC,preferred,17098.0,PreferredStockValue,0000072971-26-000327,10-Q,2026-10-28,1,0.0,Sep26,Wells Fargo
+WFC,goodwill,26392.0,Goodwill,0000072971-23-000071,10-K,2023-02-21,2,0.0,2020,Wells Fargo
+WFC,goodwill,25180.0,Goodwill,0000072971-24-000064,10-K,2024-02-20,3,0.0,2021,Wells Fargo
+WFC,goodwill,25173.0,Goodwill,0000072971-25-000066,10-K,2025-02-25,3,0.0,2022,Wells Fargo
+WFC,goodwill,25175.0,Goodwill,0000072971-26-000133,10-K,2026-02-24,3,0.0,2023,Wells Fargo
+WFC,goodwill,25167.0,Goodwill,0000072971-26-000133,10-K,2026-02-24,3,0.0,2024,Wells Fargo
+WFC,goodwill,24967.0,Goodwill,0000072971-26-000327,10-Q,2026-10-28,2,0.0,2025,Wells Fargo
+WFC,goodwill,25069.0,Goodwill,0000072971-25-000253,10-Q,2025-10-31,1,0.0,Sep25,Wells Fargo
+WFC,goodwill,24963.0,Goodwill,0000072971-26-000327,10-Q,2026-10-28,1,0.0,Sep26,Wells Fargo
+WFC,shares_out,3833800000.0,CommonStockSharesOutstanding,0000072971-26-000133,10-K,2026-02-24,1,0.0,2022,Wells Fargo
+WFC,shares_out,3598900000.0,CommonStockSharesOutstanding,0000072971-26-000133,10-K,2026-02-24,2,0.0,2023,Wells Fargo
+WFC,shares_out,3288900000.0,CommonStockSharesOutstanding,0000072971-26-000327,10-Q,2026-10-28,3,0.0,2024,Wells Fargo
+WFC,shares_out,3092600000.0,CommonStockSharesOutstanding,0000072971-26-000327,10-Q,2026-10-28,2,0.0,2025,Wells Fargo
+WFC,shares_out,3148900000.0,CommonStockSharesOutstanding,0000072971-26-000327,10-Q,2026-10-28,2,0.0,Sep25,Wells Fargo
+WFC,shares_out,3001600000.0,CommonStockSharesOutstanding,0000072971-26-000327,10-Q,2026-10-28,1,0.0,Sep26,Wells Fargo
+WFC,shares_issued,5481811474.0,CommonStockSharesIssued,0000072971-22-000096,10-K,2022-02-22,1,0.0,2020,Wells Fargo
+WFC,shares_issued,5481811474.0,CommonStockSharesIssued,0000072971-22-000096,10-K,2022-02-22,1,0.0,2021,Wells Fargo
+WFC,shares_issued,5481811474.0,CommonStockSharesIssued,0000072971-23-000071,10-K,2023-02-21,1,0.0,2022,Wells Fargo
+WFC,shares_issued,5481811474.0,CommonStockSharesIssued,0000072971-24-000064,10-K,2024-02-20,1,0.0,2023,Wells Fargo
+WFC,shares_issued,5481811474.0,CommonStockSharesIssued,0000072971-25-000066,10-K,2025-02-25,1,0.0,2024,Wells Fargo
+WFC,shares_issued,5481811474.0,CommonStockSharesIssued,0000072971-26-000133,10-K,2026-02-24,1,0.0,2025,Wells Fargo
+WFC,shares_issued,5481811474.0,CommonStockSharesIssued,0000072971-25-000253,10-Q,2025-10-31,1,0.0,Sep25,Wells Fargo
+WFC,shares_issued,5481811474.0,CommonStockSharesIssued,0000072971-26-000327,10-Q,2026-10-28,1,0.0,Sep26,Wells Fargo
+WFC,treasury_shares,1337799931.0,TreasuryStockShares,0000072971-22-000096,10-K,2022-02-22,1,0.0,2020,Wells Fargo
+WFC,treasury_shares,1596009977.0,TreasuryStockShares,0000072971-23-000071,10-K,2023-02-21,2,0.0,2021,Wells Fargo
+WFC,treasury_shares,1648007022.0,TreasuryStockShares,0000072971-23-000071,10-K,2023-02-21,1,0.0,2022,Wells Fargo
+WFC,msr,6125.0,ServicingAssetAtFairValueAmount,0000072971-22-000096,10-K,2022-02-22,1,0.0,2020,Wells Fargo
+WFC,msr,6920.0,ServicingAssetAtFairValueAmount,0000072971-22-000096,10-K,2022-02-22,1,0.0,2021,Wells Fargo
+WFC,cet1_ratio,0.1159,CommonEquityTierOneCapitalRatio [Standardized],0000072971-22-000096,10-K,2022-02-22,1,0.0,2020,Wells Fargo
+WFC,cet1_ratio,0.1135,CommonEquityTierOneCapitalRatio [Standardized],0000072971-23-000071,10-K,2023-02-21,2,0.0,2021,Wells Fargo
+WFC,cet1_ratio,0.106,CommonEquityTierOneCapitalRatio [Standardized],0000072971-24-000064,10-K,2024-02-20,2,0.0,2022,Wells Fargo
+WFC,cet1_ratio,0.1143,CommonEquityTierOneCapitalRatio [Standardized],0000072971-25-000066,10-K,2025-02-25,2,0.0,2023,Wells Fargo
+WFC,cet1_ratio,0.1107,CommonEquityTierOneCapitalRatio [Standardized],0000072971-26-000133,10-K,2026-02-24,3,0.0,2024,Wells Fargo
+WFC,cet1_ratio,0.1061,CommonEquityTierOneCapitalRatio [Standardized],0000072971-26-000327,10-Q,2026-10-28,2,0.0,2025,Wells Fargo
+WFC,cet1_ratio,0.1099,CommonEquityTierOneCapitalRatio [Standardized],0000072971-25-000253,10-Q,2025-10-31,1,0.0,Sep25,Wells Fargo
+WFC,cet1_ratio,0.1003,CommonEquityTierOneCapitalRatio [Standardized],0000072971-26-000327,10-Q,2026-10-28,1,0.0,Sep26,Wells Fargo
+GS,nii,6470.0,InterestIncomeExpenseNet,0000886982-24-000006,10-K,2024-02-23,3,0.0,2021,Goldman Sachs
+GS,nii,7678.0,InterestIncomeExpenseNet,0000886982-25-000005,10-K,2025-02-27,3,0.0,2022,Goldman Sachs
+GS,nii,6351.0,InterestIncomeExpenseNet,0000886982-26-000091,10-K,2026-02-25,3,0.0,2023,Goldman Sachs
+GS,nii,8056.0,InterestIncomeExpenseNet,0000886982-26-000091,10-K,2026-02-25,2,0.0,2024,Goldman Sachs
+GS,nii,13559.0,InterestIncomeExpenseNet,0000886982-26-000091,10-K,2026-02-25,1,0.0,2025,Goldman Sachs
+GS,nii,9851.0,InterestIncomeExpenseNet,0000886982-26-000532,10-Q,2026-11-02,2,0.0,9M25,Goldman Sachs
+GS,nii,11279.0,InterestIncomeExpenseNet,0000886982-26-000532,10-Q,2026-11-02,1,0.0,9M26,Goldman Sachs
+GS,nonint_income,52869.0,NoninterestIncome,0000886982-24-000006,10-K,2024-02-23,3,0.0,2021,Goldman Sachs
+GS,nonint_income,39687.0,NoninterestIncome,0000886982-25-000005,10-K,2025-02-27,3,0.0,2022,Goldman Sachs
+GS,nonint_income,39903.0,NoninterestIncome,0000886982-26-000091,10-K,2026-02-25,3,0.0,2023,Goldman Sachs
+GS,nonint_income,45456.0,NoninterestIncome,0000886982-26-000091,10-K,2026-02-25,2,0.0,2024,Goldman Sachs
+GS,nonint_income,44724.0,NoninterestIncome,0000886982-26-000091,10-K,2026-02-25,1,0.0,2025,Goldman Sachs
+GS,nonint_income,34978.0,NoninterestIncome,0000886982-26-000532,10-Q,2026-11-02,2,0.0,9M25,Goldman Sachs
+GS,nonint_income,44965.0,NoninterestIncome,0000886982-26-000532,10-Q,2026-11-02,1,0.0,9M26,Goldman Sachs
+GS,nonint_expense,31938.0,NoninterestExpense,0000886982-24-000006,10-K,2024-02-23,3,0.0,2021,Goldman Sachs
+GS,nonint_expense,31164.0,NoninterestExpense,0000886982-25-000005,10-K,2025-02-27,3,0.0,2022,Goldman Sachs
+GS,nonint_expense,34487.0,NoninterestExpense,0000886982-26-000091,10-K,2026-02-25,3,0.0,2023,Goldman Sachs
+GS,nonint_expense,33767.0,NoninterestExpense,0000886982-26-000091,10-K,2026-02-25,2,0.0,2024,Goldman Sachs
+GS,nonint_expense,37544.0,NoninterestExpense,0000886982-26-000091,10-K,2026-02-25,1,0.0,2025,Goldman Sachs
+GS,nonint_expense,27822.0,NoninterestExpense,0000886982-26-000532,10-Q,2026-11-02,2,0.0,9M25,Goldman Sachs
+GS,nonint_expense,33407.0,NoninterestExpense,0000886982-26-000532,10-Q,2026-11-02,1,0.0,9M26,Goldman Sachs
+GS,pretax_income,27044.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000886982-24-000006,10-K,2024-02-23,3,0.0,2021,Goldman Sachs
+GS,pretax_income,13486.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000886982-25-000005,10-K,2025-02-27,3,0.0,2022,Goldman Sachs
+GS,pretax_income,10739.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000886982-26-000091,10-K,2026-02-25,3,0.0,2023,Goldman Sachs
+GS,pretax_income,18397.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000886982-26-000091,10-K,2026-02-25,2,0.0,2024,Goldman Sachs
+GS,pretax_income,21852.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000886982-26-000091,10-K,2026-02-25,1,0.0,2025,Goldman Sachs
+GS,pretax_income,15997.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000886982-26-000532,10-Q,2026-11-02,2,0.0,9M25,Goldman Sachs
+GS,pretax_income,22052.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000886982-26-000532,10-Q,2026-11-02,1,0.0,9M26,Goldman Sachs
+GS,income_tax,5409.0,IncomeTaxExpenseBenefit,0000886982-24-000006,10-K,2024-02-23,3,0.0,2021,Goldman Sachs
+GS,income_tax,2225.0,IncomeTaxExpenseBenefit,0000886982-25-000005,10-K,2025-02-27,3,0.0,2022,Goldman Sachs
+GS,income_tax,2223.0,IncomeTaxExpenseBenefit,0000886982-26-000091,10-K,2026-02-25,3,0.0,2023,Goldman Sachs
+GS,income_tax,4121.0,IncomeTaxExpenseBenefit,0000886982-26-000091,10-K,2026-02-25,2,0.0,2024,Goldman Sachs
+GS,income_tax,4676.0,IncomeTaxExpenseBenefit,0000886982-26-000091,10-K,2026-02-25,1,0.0,2025,Goldman Sachs
+GS,income_tax,3438.0,IncomeTaxExpenseBenefit,0000886982-26-000532,10-Q,2026-11-02,2,0.0,9M25,Goldman Sachs
+GS,income_tax,4500.0,IncomeTaxExpenseBenefit,0000886982-26-000532,10-Q,2026-11-02,1,0.0,9M26,Goldman Sachs
+GS,net_income,21635.0,NetIncomeLoss,0000886982-24-000006,10-K,2024-02-23,3,0.0,2021,Goldman Sachs
+GS,net_income,11261.0,NetIncomeLoss,0000886982-25-000005,10-K,2025-02-27,3,0.0,2022,Goldman Sachs
+GS,net_income,8516.0,NetIncomeLoss,0000886982-26-000091,10-K,2026-02-25,3,0.0,2023,Goldman Sachs
+GS,net_income,14276.0,NetIncomeLoss,0000886982-26-000091,10-K,2026-02-25,2,0.0,2024,Goldman Sachs
+GS,net_income,17176.0,NetIncomeLoss,0000886982-26-000091,10-K,2026-02-25,1,0.0,2025,Goldman Sachs
+GS,net_income,12559.0,NetIncomeLoss,0000886982-26-000532,10-Q,2026-11-02,2,0.0,9M25,Goldman Sachs
+GS,net_income,17552.0,NetIncomeLoss,0000886982-26-000532,10-Q,2026-11-02,1,0.0,9M26,Goldman Sachs
+GS,ni_common,21151.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000886982-24-000006,10-K,2024-02-23,3,0.0,2021,Goldman Sachs
+GS,ni_common,10764.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000886982-25-000005,10-K,2025-02-27,3,0.0,2022,Goldman Sachs
+GS,ni_common,7907.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000886982-26-000091,10-K,2026-02-25,3,0.0,2023,Goldman Sachs
+GS,ni_common,13525.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000886982-26-000091,10-K,2026-02-25,2,0.0,2024,Goldman Sachs
+GS,ni_common,16300.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000886982-26-000091,10-K,2026-02-25,1,0.0,2025,Goldman Sachs
+GS,ni_common,11916.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000886982-26-000532,10-Q,2026-11-02,2,0.0,9M25,Goldman Sachs
+GS,ni_common,16924.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000886982-26-000532,10-Q,2026-11-02,1,0.0,9M26,Goldman Sachs
+GS,writeoffs,333.0,AllowanceForLoanAndLeaseLossesWriteOffs,0001193125-22-052682,10-K,2022-02-25,1,0.0,2021,Goldman Sachs
+GS,writeoffs,873.0,FinancingReceivableAllowanceForCreditLossesWriteOffs,0000886982-24-000006,10-K,2024-02-23,1,0.0,2022,Goldman Sachs
+GS,writeoffs,1701.0,FinancingReceivableAllowanceForCreditLossesWriteOffs,0000886982-25-000005,10-K,2025-02-27,2,0.0,2023,Goldman Sachs
+GS,writeoffs,1640.0,FinancingReceivableAllowanceForCreditLossesWriteOffs,0000886982-26-000091,10-K,2026-02-25,2,0.0,2024,Goldman Sachs
+GS,writeoffs,1457.0,FinancingReceivableAllowanceForCreditLossesWriteOffs,0000886982-26-000091,10-K,2026-02-25,1,0.0,2025,Goldman Sachs
+GS,writeoffs,1122.0,FinancingReceivableAllowanceForCreditLossesWriteOffs,0000886982-26-000532,10-Q,2026-11-02,2,0.0,9M25,Goldman Sachs
+GS,writeoffs,362.0,FinancingReceivableAllowanceForCreditLossesWriteOffs,0000886982-26-000532,10-Q,2026-11-02,1,0.0,9M26,Goldman Sachs
+GS,recoveries,147.0,FinancingReceivableAllowanceForCreditLossesRecovery,0000886982-24-000006,10-K,2024-02-23,1,0.0,2022,Goldman Sachs
+GS,recoveries,153.0,FinancingReceivableAllowanceForCreditLossesRecovery,0000886982-25-000005,10-K,2025-02-27,2,0.0,2023,Goldman Sachs
+GS,recoveries,225.0,FinancingReceivableAllowanceForCreditLossesRecovery,0000886982-26-000091,10-K,2026-02-25,2,0.0,2024,Goldman Sachs
+GS,recoveries,207.0,FinancingReceivableAllowanceForCreditLossesRecovery,0000886982-26-000091,10-K,2026-02-25,1,0.0,2025,Goldman Sachs
+GS,recoveries,152.0,FinancingReceivableAllowanceForCreditLossesRecovery,0000886982-26-000532,10-Q,2026-11-02,2,0.0,9M25,Goldman Sachs
+GS,recoveries,14.0,FinancingReceivableAllowanceForCreditLossesRecovery,0000886982-26-000532,10-Q,2026-11-02,1,0.0,9M26,Goldman Sachs
+GS,assets,1163028.0,Assets,0001193125-22-052682,10-K,2022-02-25,1,0.0,2020,Goldman Sachs
+GS,assets,1463988.0,Assets,0000886982-23-000003,10-K,2023-02-24,2,0.0,2021,Goldman Sachs
+GS,assets,1441799.0,Assets,0000886982-24-000006,10-K,2024-02-23,2,0.0,2022,Goldman Sachs
+GS,assets,1641594.0,Assets,0000886982-25-000005,10-K,2025-02-27,2,0.0,2023,Goldman Sachs
+GS,assets,1675972.0,Assets,0000886982-26-000091,10-K,2026-02-25,3,0.0,2024,Goldman Sachs
+GS,assets,1809320.0,Assets,0000886982-26-000532,10-Q,2026-11-02,2,0.0,2025,Goldman Sachs
+GS,assets,1807982.0,Assets,0000886982-25-001411,10-Q,2025-10-31,1,0.0,Sep25,Goldman Sachs
+GS,assets,2180426.0,Assets,0000886982-26-000532,10-Q,2026-11-02,1,0.0,Sep26,Goldman Sachs
+GS,deposits,259962.0,Deposits,0001193125-22-052682,10-K,2022-02-25,1,0.0,2020,Goldman Sachs
+GS,deposits,364227.0,Deposits,0000886982-23-000003,10-K,2023-02-24,2,0.0,2021,Goldman Sachs
+GS,deposits,386665.0,Deposits,0000886982-24-000006,10-K,2024-02-23,2,0.0,2022,Goldman Sachs
+GS,deposits,428417.0,Deposits,0000886982-25-000005,10-K,2025-02-27,2,0.0,2023,Goldman Sachs
+GS,deposits,433013.0,Deposits,0000886982-26-000091,10-K,2026-02-25,3,0.0,2024,Goldman Sachs
+GS,deposits,501422.0,Deposits,0000886982-26-000532,10-Q,2026-11-02,2,0.0,2025,Goldman Sachs
+GS,deposits,490249.0,Deposits,0000886982-25-001411,10-Q,2025-10-31,1,0.0,Sep25,Goldman Sachs
+GS,deposits,567875.0,Deposits,0000886982-26-000532,10-Q,2026-11-02,1,0.0,Sep26,Goldman Sachs
+GS,loans,119989.0,LoansAndLeasesReceivableGrossCarryingAmount,0001193125-22-052682,10-K,2022-02-25,1,0.0,2020,Goldman Sachs
+GS,loans,162135.0,LoansAndLeasesReceivableGrossCarryingAmount,0001193125-22-052682,10-K,2022-02-25,1,0.0,2021,Goldman Sachs
+GS,loans,184829.0,NotesReceivableGross,0000886982-24-000006,10-K,2024-02-23,2,0.0,2022,Goldman Sachs
+GS,loans,188408.0,NotesReceivableGross,0000886982-25-000005,10-K,2025-02-27,2,0.0,2023,Goldman Sachs
+GS,loans,200866.0,NotesReceivableGross,0000886982-26-000091,10-K,2026-02-25,3,0.0,2024,Goldman Sachs
+GS,loans,239882.0,NotesReceivableGross,0000886982-26-000532,10-Q,2026-11-02,2,0.0,2025,Goldman Sachs
+GS,loans,226887.0,NotesReceivableGross,0000886982-25-001411,10-Q,2025-10-31,1,0.0,Sep25,Goldman Sachs
+GS,loans,277955.0,NotesReceivableGross,0000886982-26-000532,10-Q,2026-11-02,1,0.0,Sep26,Goldman Sachs
+GS,allowance,3874.0,FinancingReceivableAllowanceForCreditLosses,0000886982-23-000003,10-K,2023-02-24,1,0.0,2020,Goldman Sachs
+GS,allowance,3573.0,FinancingReceivableAllowanceForCreditLosses,0000886982-24-000006,10-K,2024-02-23,2,0.0,2021,Goldman Sachs
+GS,allowance,5543.0,FinancingReceivableAllowanceForCreditLosses,0000886982-25-000005,10-K,2025-02-27,3,0.0,2022,Goldman Sachs
+GS,allowance,5050.0,FinancingReceivableAllowanceForCreditLosses,0000886982-26-000091,10-K,2026-02-25,4,0.0,2023,Goldman Sachs
+GS,allowance,4666.0,FinancingReceivableAllowanceForCreditLosses,0000886982-26-000532,10-Q,2026-11-02,4,0.0,2024,Goldman Sachs
+GS,allowance,2148.0,FinancingReceivableAllowanceForCreditLosses,0000886982-26-000532,10-Q,2026-11-02,2,0.0,2025,Goldman Sachs
+GS,allowance,4508.0,FinancingReceivableAllowanceForCreditLosses,0000886982-26-000532,10-Q,2026-11-02,2,0.0,Sep25,Goldman Sachs
+GS,allowance,2310.0,FinancingReceivableAllowanceForCreditLosses,0000886982-26-000532,10-Q,2026-11-02,1,0.0,Sep26,Goldman Sachs
+GS,equity,95932.0,StockholdersEquity,0000886982-23-000003,10-K,2023-02-24,2,0.0,2020,Goldman Sachs
+GS,equity,109926.0,StockholdersEquity,0000886982-24-000006,10-K,2024-02-23,3,0.0,2021,Goldman Sachs
+GS,equity,117189.0,StockholdersEquity,0000886982-25-000005,10-K,2025-02-27,3,0.0,2022,Goldman Sachs
+GS,equity,116905.0,StockholdersEquity,0000886982-26-000091,10-K,2026-02-25,3,0.0,2023,Goldman Sachs
+GS,equity,121996.0,StockholdersEquity,0000886982-26-000091,10-K,2026-02-25,3,0.0,2024,Goldman Sachs
+GS,equity,124972.0,StockholdersEquity,0000886982-26-000532,10-Q,2026-11-02,2,0.0,2025,Goldman Sachs
+GS,equity,124402.0,StockholdersEquity,0000886982-26-000532,10-Q,2026-11-02,2,0.0,Sep25,Goldman Sachs
+GS,equity,124929.0,StockholdersEquity,0000886982-26-000532,10-Q,2026-11-02,1,0.0,Sep26,Goldman Sachs
+GS,preferred,11203.0,PreferredStockValue,0001193125-22-052682,10-K,2022-02-25,1,0.0,2020,Goldman Sachs
+GS,preferred,10703.0,PreferredStockValue,0000886982-23-000003,10-K,2023-02-24,2,0.0,2021,Goldman Sachs
+GS,preferred,10703.0,PreferredStockValue,0000886982-24-000006,10-K,2024-02-23,2,0.0,2022,Goldman Sachs
+GS,preferred,11203.0,PreferredStockValue,0000886982-25-000005,10-K,2025-02-27,2,0.0,2023,Goldman Sachs
+GS,preferred,13253.0,PreferredStockValue,0000886982-26-000091,10-K,2026-02-25,3,0.0,2024,Goldman Sachs
+GS,preferred,15153.0,PreferredStockValue,0000886982-26-000532,10-Q,2026-11-02,2,0.0,2025,Goldman Sachs
+GS,preferred,15153.0,PreferredStockValue,0000886982-25-001411,10-Q,2025-10-31,1,0.0,Sep25,Goldman Sachs
+GS,preferred,14778.0,PreferredStockValue,0000886982-26-000532,10-Q,2026-11-02,1,0.0,Sep26,Goldman Sachs
+GS,goodwill,4332.0,Goodwill,0001193125-22-052682,10-K,2022-02-25,1,0.0,2020,Goldman Sachs
+GS,goodwill,4285.0,Goodwill,0000886982-23-000003,10-K,2023-02-24,2,0.0,2021,Goldman Sachs
+GS,goodwill,6374.0,Goodwill,0000886982-24-000006,10-K,2024-02-23,2,0.0,2022,Goldman Sachs
+GS,goodwill,5916.0,Goodwill,0000886982-25-000005,10-K,2025-02-27,2,0.0,2023,Goldman Sachs
+GS,goodwill,5853.0,Goodwill,0000886982-26-000091,10-K,2026-02-25,3,0.0,2024,Goldman Sachs
+GS,goodwill,5949.0,Goodwill,0000886982-26-000532,10-Q,2026-11-02,2,0.0,2025,Goldman Sachs
+GS,goodwill,5950.0,Goodwill,0000886982-25-001411,10-Q,2025-10-31,1,0.0,Sep25,Goldman Sachs
+GS,goodwill,7338.0,Goodwill,0000886982-26-000532,10-Q,2026-11-02,1,0.0,Sep26,Goldman Sachs
+GS,intangibles,630.0,IntangibleAssetsNetExcludingGoodwill,0001193125-22-052682,10-K,2022-02-25,1,0.0,2020,Goldman Sachs
+GS,intangibles,418.0,IntangibleAssetsNetExcludingGoodwill,0000886982-23-000003,10-K,2023-02-24,2,0.0,2021,Goldman Sachs
+GS,intangibles,2009.0,IntangibleAssetsNetExcludingGoodwill,0000886982-24-000006,10-K,2024-02-23,2,0.0,2022,Goldman Sachs
+GS,intangibles,1177.0,IntangibleAssetsNetExcludingGoodwill,0000886982-25-000005,10-K,2025-02-27,2,0.0,2023,Goldman Sachs
+GS,intangibles,847.0,IntangibleAssetsNetExcludingGoodwill,0000886982-26-000091,10-K,2026-02-25,3,0.0,2024,Goldman Sachs
+GS,intangibles,842.0,IntangibleAssetsNetExcludingGoodwill,0000886982-26-000532,10-Q,2026-11-02,2,0.0,2025,Goldman Sachs
+GS,intangibles,864.0,IntangibleAssetsNetExcludingGoodwill,0000886982-25-001411,10-Q,2025-10-31,1,0.0,Sep25,Goldman Sachs
+GS,intangibles,1886.0,IntangibleAssetsNetExcludingGoodwill,0000886982-26-000532,10-Q,2026-11-02,1,0.0,Sep26,Goldman Sachs
+GS,shares_out,344088725.0,CommonStockSharesOutstanding,0001193125-22-052682,10-K,2022-02-25,1,0.0,2020,Goldman Sachs
+GS,shares_out,333573254.0,CommonStockSharesOutstanding,0001193125-22-052682,10-K,2022-02-25,1,0.0,2021,Goldman Sachs
+GS,shares_out,334918639.0,CommonStockSharesOutstanding,0000886982-24-000006,10-K,2024-02-23,2,0.0,2022,Goldman Sachs
+GS,shares_out,323376354.0,CommonStockSharesOutstanding,0000886982-25-000005,10-K,2025-02-27,2,0.0,2023,Goldman Sachs
+GS,shares_out,310653708.0,CommonStockSharesOutstanding,0000886982-26-000091,10-K,2026-02-25,3,0.0,2024,Goldman Sachs
+GS,shares_out,296476742.0,CommonStockSharesOutstanding,0000886982-26-000532,10-Q,2026-11-02,2,0.0,2025,Goldman Sachs
+GS,shares_out,300124881.0,CommonStockSharesOutstanding,0000886982-25-001411,10-Q,2025-10-31,1,0.0,Sep25,Goldman Sachs
+GS,shares_out,288604588.0,CommonStockSharesOutstanding,0000886982-26-000532,10-Q,2026-11-02,1,0.0,Sep26,Goldman Sachs
+GS,shares_issued,901692039.0,CommonStockSharesIssued,0001193125-22-052682,10-K,2022-02-25,1,0.0,2020,Goldman Sachs
+GS,shares_issued,906430314.0,CommonStockSharesIssued,0001193125-22-052682,10-K,2022-02-25,1,0.0,2021,Goldman Sachs
+GS,shares_issued,917815030.0,CommonStockSharesIssued,0000886982-24-000006,10-K,2024-02-23,2,0.0,2022,Goldman Sachs
+GS,shares_issued,922895030.0,CommonStockSharesIssued,0000886982-25-000005,10-K,2025-02-27,2,0.0,2023,Goldman Sachs
+GS,shares_issued,927499667.0,CommonStockSharesIssued,0000886982-26-000091,10-K,2026-02-25,3,0.0,2024,Goldman Sachs
+GS,shares_issued,931995446.0,CommonStockSharesIssued,0000886982-26-000532,10-Q,2026-11-02,2,0.0,2025,Goldman Sachs
+GS,shares_issued,931995320.0,CommonStockSharesIssued,0000886982-25-001411,10-Q,2025-10-31,1,0.0,Sep25,Goldman Sachs
+GS,shares_issued,936363922.0,CommonStockSharesIssued,0000886982-26-000532,10-Q,2026-11-02,1,0.0,Sep26,Goldman Sachs
+GS,treasury_shares,557603316.0,TreasuryStockShares,0001193125-22-052682,10-K,2022-02-25,1,0.0,2020,Goldman Sachs
+GS,treasury_shares,572857062.0,TreasuryStockShares,0001193125-22-052682,10-K,2022-02-25,1,0.0,2021,Goldman Sachs
+GS,treasury_shares,582896393.0,TreasuryStockShares,0000886982-23-000003,10-K,2023-02-24,1,0.0,2022,Goldman Sachs
+GS,cet1_ratio,0.147,CommonEquityTierOneCapitalRatio,0001193125-22-052682,10-K,2022-02-25,1,0.012999999999999984,2020,Goldman Sachs
+GS,cet1_ratio,0.149,CommonEquityTierOneCapitalRatio,0000886982-23-000003,10-K,2023-02-24,2,0.007000000000000006,2021,Goldman Sachs
+GS,cet1_ratio,0.144,CommonEquityTierOneCapitalRatio,0000886982-24-000006,10-K,2024-02-23,2,0.006000000000000005,2022,Goldman Sachs
+GS,cet1_ratio,0.149,CommonEquityTierOneCapitalRatio,0000886982-25-000005,10-K,2025-02-27,2,0.0050000000000000044,2023,Goldman Sachs
+GS,cet1_ratio,0.15,CommonEquityTierOneCapitalRatio [Standardized],0000886982-26-000091,10-K,2026-02-25,2,0.0,2024,Goldman Sachs
+GS,cet1_ratio,0.143,CommonEquityTierOneCapitalRatio [Standardized],0000886982-26-000532,10-Q,2026-11-02,2,0.0,2025,Goldman Sachs
+GS,cet1_ratio,0.143,CommonEquityTierOneCapitalRatio [Standardized],0000886982-25-001411,10-Q,2025-10-31,1,0.0,Sep25,Goldman Sachs
+GS,cet1_ratio,0.124,CommonEquityTierOneCapitalRatio [Standardized],0000886982-26-000532,10-Q,2026-11-02,1,0.0,Sep26,Goldman Sachs
+MS,nii,8045.0,InterestIncomeExpenseNet,0000895421-24-000300,10-K,2024-02-22,3,0.0,2021,Morgan Stanley
+MS,nii,9327.0,InterestIncomeExpenseNet,0000895421-25-000304,10-K,2025-02-21,3,0.0,2022,Morgan Stanley
+MS,nii,8230.0,InterestIncomeExpenseNet,0000895421-26-000086,10-K,2026-02-19,3,0.0,2023,Morgan Stanley
+MS,nii,8611.0,InterestIncomeExpenseNet,0000895421-26-000086,10-K,2026-02-19,2,0.0,2024,Morgan Stanley
+MS,nii,10046.0,InterestIncomeExpenseNet,0000895421-26-000086,10-K,2026-02-19,1,0.0,2025,Morgan Stanley
+MS,nii,7191.0,InterestIncomeExpenseNet,0000895421-26-000293,10-Q,2026-11-05,2,0.0,9M25,Morgan Stanley
+MS,nii,8733.0,InterestIncomeExpenseNet,0000895421-26-000293,10-Q,2026-11-05,1,0.0,9M26,Morgan Stanley
+MS,nonint_income,51710.0,NoninterestIncome,0000895421-24-000300,10-K,2024-02-22,3,0.0,2021,Morgan Stanley
+MS,nonint_income,44341.0,NoninterestIncome,0000895421-25-000304,10-K,2025-02-21,3,0.0,2022,Morgan Stanley
+MS,nonint_income,45913.0,NoninterestIncome,0000895421-26-000086,10-K,2026-02-19,3,0.0,2023,Morgan Stanley
+MS,nonint_income,53150.0,NoninterestIncome,0000895421-26-000086,10-K,2026-02-19,2,0.0,2024,Morgan Stanley
+MS,nonint_income,60599.0,NoninterestIncome,0000895421-26-000086,10-K,2026-02-19,1,0.0,2025,Morgan Stanley
+MS,nonint_income,45564.0,NoninterestIncome,0000895421-26-000293,10-Q,2026-11-05,2,0.0,9M25,Morgan Stanley
+MS,nonint_income,53533.0,NoninterestIncome,0000895421-26-000293,10-Q,2026-11-05,1,0.0,9M26,Morgan Stanley
+MS,nonint_expense,40083.0,NoninterestExpense,0000895421-24-000300,10-K,2024-02-22,3,0.0,2021,Morgan Stanley
+MS,nonint_expense,39299.0,NoninterestExpense,0000895421-25-000304,10-K,2025-02-21,3,0.0,2022,Morgan Stanley
+MS,nonint_expense,41798.0,NoninterestExpense,0000895421-26-000086,10-K,2026-02-19,3,0.0,2023,Morgan Stanley
+MS,nonint_expense,43901.0,NoninterestExpense,0000895421-26-000086,10-K,2026-02-19,2,0.0,2024,Morgan Stanley
+MS,nonint_expense,48342.0,NoninterestExpense,0000895421-26-000086,10-K,2026-02-19,1,0.0,2025,Morgan Stanley
+MS,nonint_expense,36230.0,NoninterestExpense,0000895421-26-000293,10-Q,2026-11-05,2,0.0,9M25,Morgan Stanley
+MS,nonint_expense,41085.0,NoninterestExpense,0000895421-26-000293,10-Q,2026-11-05,1,0.0,9M26,Morgan Stanley
+MS,pretax_income,19668.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000895421-24-000300,10-K,2024-02-22,3,0.0,2021,Morgan Stanley
+MS,pretax_income,14089.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000895421-25-000304,10-K,2025-02-21,3,0.0,2022,Morgan Stanley
+MS,pretax_income,11813.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000895421-26-000086,10-K,2026-02-19,3,0.0,2023,Morgan Stanley
+MS,pretax_income,17596.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000895421-26-000086,10-K,2026-02-19,2,0.0,2024,Morgan Stanley
+MS,pretax_income,21954.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000895421-26-000086,10-K,2026-02-19,1,0.0,2025,Morgan Stanley
+MS,pretax_income,16194.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000895421-26-000293,10-Q,2026-11-05,2,0.0,9M25,Morgan Stanley
+MS,pretax_income,20837.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,0000895421-26-000293,10-Q,2026-11-05,1,0.0,9M26,Morgan Stanley
+MS,income_tax,4548.0,IncomeTaxExpenseBenefit,0000895421-24-000300,10-K,2024-02-22,3,0.0,2021,Morgan Stanley
+MS,income_tax,2910.0,IncomeTaxExpenseBenefit,0000895421-25-000304,10-K,2025-02-21,3,0.0,2022,Morgan Stanley
+MS,income_tax,2583.0,IncomeTaxExpenseBenefit,0000895421-26-000086,10-K,2026-02-19,3,0.0,2023,Morgan Stanley
+MS,income_tax,4067.0,IncomeTaxExpenseBenefit,0000895421-26-000086,10-K,2026-02-19,2,0.0,2024,Morgan Stanley
+MS,income_tax,4929.0,IncomeTaxExpenseBenefit,0000895421-26-000086,10-K,2026-02-19,1,0.0,2025,Morgan Stanley
+MS,income_tax,3593.0,IncomeTaxExpenseBenefit,0000895421-26-000293,10-Q,2026-11-05,2,0.0,9M25,Morgan Stanley
+MS,income_tax,4577.0,IncomeTaxExpenseBenefit,0000895421-26-000293,10-Q,2026-11-05,1,0.0,9M26,Morgan Stanley
+MS,net_income,15034.0,NetIncomeLoss,0000895421-24-000300,10-K,2024-02-22,3,0.0,2021,Morgan Stanley
+MS,net_income,11029.0,NetIncomeLoss,0000895421-25-000304,10-K,2025-02-21,3,0.0,2022,Morgan Stanley
+MS,net_income,9087.0,NetIncomeLoss,0000895421-26-000086,10-K,2026-02-19,3,0.0,2023,Morgan Stanley
+MS,net_income,13390.0,NetIncomeLoss,0000895421-26-000086,10-K,2026-02-19,2,0.0,2024,Morgan Stanley
+MS,net_income,16861.0,NetIncomeLoss,0000895421-26-000086,10-K,2026-02-19,1,0.0,2025,Morgan Stanley
+MS,net_income,12464.0,NetIncomeLoss,0000895421-26-000293,10-Q,2026-11-05,2,0.0,9M25,Morgan Stanley
+MS,net_income,16057.0,NetIncomeLoss,0000895421-26-000293,10-Q,2026-11-05,1,0.0,9M26,Morgan Stanley
+MS,ni_common,14566.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000895421-24-000300,10-K,2024-02-22,3,0.0,2021,Morgan Stanley
+MS,ni_common,10540.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000895421-25-000304,10-K,2025-02-21,3,0.0,2022,Morgan Stanley
+MS,ni_common,8530.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000895421-26-000086,10-K,2026-02-19,3,0.0,2023,Morgan Stanley
+MS,ni_common,12800.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000895421-26-000086,10-K,2026-02-19,2,0.0,2024,Morgan Stanley
+MS,ni_common,16249.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000895421-26-000086,10-K,2026-02-19,1,0.0,2025,Morgan Stanley
+MS,ni_common,11999.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000895421-26-000293,10-Q,2026-11-05,2,0.0,9M25,Morgan Stanley
+MS,ni_common,15598.0,NetIncomeLossAvailableToCommonStockholdersBasic,0000895421-26-000293,10-Q,2026-11-05,1,0.0,9M26,Morgan Stanley
+MS,minority_interest,86.0,NetIncomeLossAttributableToNonredeemableNoncontrollingInterest,0000895421-24-000300,10-K,2024-02-22,3,0.0,2021,Morgan Stanley
+MS,minority_interest,150.0,NetIncomeLossAttributableToNonredeemableNoncontrollingInterest,0000895421-25-000304,10-K,2025-02-21,3,0.0,2022,Morgan Stanley
+MS,minority_interest,143.0,NetIncomeLossAttributableToNonredeemableNoncontrollingInterest,0000895421-26-000086,10-K,2026-02-19,3,0.0,2023,Morgan Stanley
+MS,minority_interest,139.0,NetIncomeLossAttributableToNonredeemableNoncontrollingInterest,0000895421-26-000086,10-K,2026-02-19,2,0.0,2024,Morgan Stanley
+MS,minority_interest,164.0,NetIncomeLossAttributableToNonredeemableNoncontrollingInterest,0000895421-26-000086,10-K,2026-02-19,1,0.0,2025,Morgan Stanley
+MS,minority_interest,137.0,NetIncomeLossAttributableToNonredeemableNoncontrollingInterest,0000895421-26-000293,10-Q,2026-11-05,2,0.0,9M25,Morgan Stanley
+MS,minority_interest,203.0,NetIncomeLossAttributableToNonredeemableNoncontrollingInterest,0000895421-26-000293,10-Q,2026-11-05,1,0.0,9M26,Morgan Stanley
+MS,writeoffs,126.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000895421-24-000300,10-K,2024-02-22,1,0.0,2021,Morgan Stanley
+MS,writeoffs,31.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000895421-25-000304,10-K,2025-02-21,2,0.0,2022,Morgan Stanley
+MS,writeoffs,167.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000895421-26-000086,10-K,2026-02-19,3,0.0,2023,Morgan Stanley
+MS,writeoffs,242.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000895421-26-000086,10-K,2026-02-19,2,0.0,2024,Morgan Stanley
+MS,writeoffs,214.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000895421-26-000086,10-K,2026-02-19,1,0.0,2025,Morgan Stanley
+MS,writeoffs,126.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000895421-26-000293,10-Q,2026-11-05,2,0.0,9M25,Morgan Stanley
+MS,writeoffs,178.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff,0000895421-26-000293,10-Q,2026-11-05,1,0.0,9M26,Morgan Stanley
+MS,recoveries,7.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000895421-25-000304,10-K,2025-02-21,2,0.0,2022,Morgan Stanley
+MS,recoveries,2.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000895421-26-000086,10-K,2026-02-19,3,0.0,2023,Morgan Stanley
+MS,recoveries,7.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000895421-26-000086,10-K,2026-02-19,2,0.0,2024,Morgan Stanley
+MS,recoveries,22.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000895421-26-000086,10-K,2026-02-19,1,0.0,2025,Morgan Stanley
+MS,recoveries,21.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000895421-26-000293,10-Q,2026-11-05,2,0.0,9M25,Morgan Stanley
+MS,recoveries,2.0,FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery,0000895421-26-000293,10-Q,2026-11-05,1,0.0,9M26,Morgan Stanley
+MS,assets,1115862.0,Assets,0000895421-22-000400,10-K,2022-02-24,1,0.0,2020,Morgan Stanley
+MS,assets,1188140.0,Assets,0000895421-23-000284,10-K,2023-02-24,2,0.0,2021,Morgan Stanley
+MS,assets,1180231.0,Assets,0000895421-24-000300,10-K,2024-02-22,2,0.0,2022,Morgan Stanley
+MS,assets,1193693.0,Assets,0000895421-25-000304,10-K,2025-02-21,2,0.0,2023,Morgan Stanley
+MS,assets,1215071.0,Assets,0000895421-26-000086,10-K,2026-02-19,3,0.0,2024,Morgan Stanley
+MS,assets,1420270.0,Assets,0000895421-26-000293,10-Q,2026-11-05,2,0.0,2025,Morgan Stanley
+MS,assets,1364806.0,Assets,0000895421-25-000539,10-Q,2025-11-03,1,0.0,Sep25,Morgan Stanley
+MS,assets,1692027.0,Assets,0000895421-26-000293,10-Q,2026-11-05,1,0.0,Sep26,Morgan Stanley
+MS,deposits,310782.0,Deposits,0000895421-22-000400,10-K,2022-02-24,1,0.0,2020,Morgan Stanley
+MS,deposits,347574.0,Deposits,0000895421-23-000284,10-K,2023-02-24,2,0.0,2021,Morgan Stanley
+MS,deposits,356646.0,Deposits,0000895421-24-000300,10-K,2024-02-22,2,0.0,2022,Morgan Stanley
+MS,deposits,351804.0,Deposits,0000895421-25-000304,10-K,2025-02-21,2,0.0,2023,Morgan Stanley
+MS,deposits,376007.0,Deposits,0000895421-26-000086,10-K,2026-02-19,3,0.0,2024,Morgan Stanley
+MS,deposits,415523.0,Deposits,0000895421-26-000293,10-Q,2026-11-05,2,0.0,2025,Morgan Stanley
+MS,deposits,405480.0,Deposits,0000895421-25-000539,10-Q,2025-11-03,1,0.0,Sep25,Morgan Stanley
+MS,deposits,478377.0,Deposits,0000895421-26-000293,10-Q,2026-11-05,1,0.0,Sep26,Morgan Stanley
+MS,loans,151432.0,FinancingReceivableIncludingHeldForSaleBeforeAllowanceForCreditLoss,0000895421-22-000400,10-K,2022-02-24,1,0.0,2020,Morgan Stanley
+MS,loans,188788.0,FinancingReceivableIncludingHeldForSaleBeforeAllowanceForCreditLoss,0000895421-23-000284,10-K,2023-02-24,2,0.0,2021,Morgan Stanley
+MS,loans,214624.0,FinancingReceivableIncludingHeldForSaleBeforeAllowanceForCreditLoss,0000895421-24-000300,10-K,2024-02-22,2,0.0,2022,Morgan Stanley
+MS,loans,219809.0,FinancingReceivableIncludingHeldForSaleBeforeAllowanceForCreditLoss,0000895421-25-000304,10-K,2025-02-21,2,0.0,2023,Morgan Stanley
+MS,loans,239219.0,FinancingReceivableIncludingHeldForSaleBeforeAllowanceForCreditLoss,0000895421-26-000086,10-K,2026-02-19,3,0.0,2024,Morgan Stanley
+MS,loans,279226.0,FinancingReceivableIncludingHeldForSaleBeforeAllowanceForCreditLoss,0000895421-26-000293,10-Q,2026-11-05,2,0.0,2025,Morgan Stanley
+MS,loans,268513.0,FinancingReceivableIncludingHeldForSaleBeforeAllowanceForCreditLoss,0000895421-25-000539,10-Q,2025-11-03,1,0.0,Sep25,Morgan Stanley
+MS,loans,314963.0,FinancingReceivableIncludingHeldForSaleBeforeAllowanceForCreditLoss,0000895421-26-000293,10-Q,2026-11-05,1,0.0,Sep26,Morgan Stanley
+MS,allowance,835.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000895421-24-000300,10-K,2024-02-22,2,0.0,2020,Morgan Stanley
+MS,allowance,654.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000895421-25-000304,10-K,2025-02-21,3,0.0,2021,Morgan Stanley
+MS,allowance,839.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000895421-26-000086,10-K,2026-02-19,4,0.0,2022,Morgan Stanley
+MS,allowance,1169.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000895421-26-000086,10-K,2026-02-19,4,0.0,2023,Morgan Stanley
+MS,allowance,1066.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000895421-26-000293,10-Q,2026-11-05,4,0.0,2024,Morgan Stanley
+MS,allowance,1132.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000895421-26-000293,10-Q,2026-11-05,2,0.0,2025,Morgan Stanley
+MS,allowance,1213.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000895421-26-000293,10-Q,2026-11-05,2,0.0,Sep25,Morgan Stanley
+MS,allowance,1244.0,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,0000895421-26-000293,10-Q,2026-11-05,1,0.0,Sep26,Morgan Stanley
+MS,equity,101781.0,StockholdersEquity,0000895421-22-000400,10-K,2022-02-24,1,0.0,2020,Morgan Stanley
+MS,equity,105441.0,StockholdersEquity,0000895421-23-000284,10-K,2023-02-24,2,0.0,2021,Morgan Stanley
+MS,equity,100141.0,StockholdersEquity,0000895421-24-000300,10-K,2024-02-22,2,0.0,2022,Morgan Stanley
+MS,equity,99038.0,StockholdersEquity,0000895421-25-000304,10-K,2025-02-21,2,0.0,2023,Morgan Stanley
+MS,equity,104511.0,StockholdersEquity,0000895421-26-000086,10-K,2026-02-19,3,0.0,2024,Morgan Stanley
+MS,equity,111632.0,StockholdersEquity,0000895421-26-000293,10-Q,2026-11-05,2,0.0,2025,Morgan Stanley
+MS,equity,109962.0,StockholdersEquity,0000895421-25-000539,10-Q,2025-11-03,1,0.0,Sep25,Morgan Stanley
+MS,equity,117109.0,StockholdersEquity,0000895421-26-000293,10-Q,2026-11-05,1,0.0,Sep26,Morgan Stanley
+MS,preferred,9250.0,PreferredStockCarryingValue,0000895421-22-000400,10-K,2022-02-24,1,0.0,2020,Morgan Stanley
+MS,preferred,7750.0,PreferredStockCarryingValue,0000895421-23-000284,10-K,2023-02-24,2,0.0,2021,Morgan Stanley
+MS,preferred,8750.0,PreferredStockCarryingValue,0000895421-24-000300,10-K,2024-02-22,2,0.0,2022,Morgan Stanley
+MS,preferred,8750.0,PreferredStockCarryingValue,0000895421-25-000304,10-K,2025-02-21,2,0.0,2023,Morgan Stanley
+MS,preferred,9750.0,PreferredStockCarryingValue,0000895421-26-000086,10-K,2026-02-19,3,0.0,2024,Morgan Stanley
+MS,preferred,9750.0,PreferredStockCarryingValue,0000895421-26-000293,10-Q,2026-11-05,2,0.0,2025,Morgan Stanley
+MS,preferred,9750.0,PreferredStockCarryingValue,0000895421-25-000539,10-Q,2025-11-03,1,0.0,Sep25,Morgan Stanley
+MS,preferred,9750.0,PreferredStockCarryingValue,0000895421-26-000293,10-Q,2026-11-05,1,0.0,Sep26,Morgan Stanley
+MS,goodwill,11635.0,Goodwill,0000895421-23-000284,10-K,2023-02-24,2,0.0,2020,Morgan Stanley
+MS,goodwill,16833.0,Goodwill,0000895421-24-000300,10-K,2024-02-22,3,0.0,2021,Morgan Stanley
+MS,goodwill,16652.0,Goodwill,0000895421-25-000304,10-K,2025-02-21,3,0.0,2022,Morgan Stanley
+MS,goodwill,16707.0,Goodwill,0000895421-26-000086,10-K,2026-02-19,3,0.0,2023,Morgan Stanley
+MS,goodwill,16706.0,Goodwill,0000895421-26-000086,10-K,2026-02-19,3,0.0,2024,Morgan Stanley
+MS,goodwill,16726.0,Goodwill,0000895421-26-000293,10-Q,2026-11-05,2,0.0,2025,Morgan Stanley
+MS,goodwill,16725.0,Goodwill,0000895421-25-000539,10-Q,2025-11-03,1,0.0,Sep25,Morgan Stanley
+MS,goodwill,17108.0,Goodwill,0000895421-26-000293,10-Q,2026-11-05,1,0.0,Sep26,Morgan Stanley
+MS,intangibles,4980.0,IntangibleAssetsNetExcludingGoodwill,0000895421-22-000400,10-K,2022-02-24,1,0.0,2020,Morgan Stanley
+MS,intangibles,8360.0,IntangibleAssetsNetExcludingGoodwill,0000895421-23-000284,10-K,2023-02-24,2,0.0,2021,Morgan Stanley
+MS,intangibles,7618.0,IntangibleAssetsNetExcludingGoodwill,0000895421-24-000300,10-K,2024-02-22,2,0.0,2022,Morgan Stanley
+MS,intangibles,7055.0,IntangibleAssetsNetExcludingGoodwill,0000895421-25-000304,10-K,2025-02-21,2,0.0,2023,Morgan Stanley
+MS,intangibles,6453.0,IntangibleAssetsNetExcludingGoodwill,0000895421-26-000086,10-K,2026-02-19,3,0.0,2024,Morgan Stanley
+MS,intangibles,6010.0,IntangibleAssetsNetExcludingGoodwill,0000895421-26-000293,10-Q,2026-11-05,2,0.0,2025,Morgan Stanley
+MS,intangibles,6097.0,IntangibleAssetsNetExcludingGoodwill,0000895421-25-000539,10-Q,2025-11-03,1,0.0,Sep25,Morgan Stanley
+MS,intangibles,5787.0,IntangibleAssetsNetExcludingGoodwill,0000895421-26-000293,10-Q,2026-11-05,1,0.0,Sep26,Morgan Stanley
+MS,shares_out,1809624144.0,CommonStockSharesOutstanding,0000895421-22-000400,10-K,2022-02-24,1,0.0,2020,Morgan Stanley
+MS,shares_out,1772226530.0,CommonStockSharesOutstanding,0000895421-23-000284,10-K,2023-02-24,2,0.0,2021,Morgan Stanley
+MS,shares_out,1675487409.0,CommonStockSharesOutstanding,0000895421-24-000300,10-K,2024-02-22,2,0.0,2022,Morgan Stanley
+MS,shares_out,1626828437.0,CommonStockSharesOutstanding,0000895421-25-000304,10-K,2025-02-21,2,0.0,2023,Morgan Stanley
+MS,shares_out,1606653706.0,CommonStockSharesOutstanding,0000895421-26-000086,10-K,2026-02-19,3,0.0,2024,Morgan Stanley
+MS,shares_out,1582834137.0,CommonStockSharesOutstanding,0000895421-26-000293,10-Q,2026-11-05,2,0.0,2025,Morgan Stanley
+MS,shares_out,1591091689.0,CommonStockSharesOutstanding,0000895421-25-000539,10-Q,2025-11-03,1,0.0,Sep25,Morgan Stanley
+MS,shares_out,1565198849.0,CommonStockSharesOutstanding,0000895421-26-000293,10-Q,2026-11-05,1,0.0,Sep26,Morgan Stanley
+MS,shares_issued,2038893979.0,CommonStockSharesIssued,0000895421-22-000400,10-K,2022-02-24,1,0.0,2020,Morgan Stanley
+MS,shares_issued,2038893979.0,CommonStockSharesIssued,0000895421-23-000284,10-K,2023-02-24,2,0.0,2021,Morgan Stanley
+MS,shares_issued,2038893979.0,CommonStockSharesIssued,0000895421-24-000300,10-K,2024-02-22,2,0.0,2022,Morgan Stanley
+MS,shares_issued,2038893979.0,CommonStockSharesIssued,0000895421-25-000304,10-K,2025-02-21,2,0.0,2023,Morgan Stanley
+MS,shares_issued,2038893979.0,CommonStockSharesIssued,0000895421-26-000086,10-K,2026-02-19,3,0.0,2024,Morgan Stanley
+MS,shares_issued,2038893979.0,CommonStockSharesIssued,0000895421-26-000293,10-Q,2026-11-05,2,0.0,2025,Morgan Stanley
+MS,shares_issued,2038893979.0,CommonStockSharesIssued,0000895421-25-000539,10-Q,2025-11-03,1,0.0,Sep25,Morgan Stanley
+MS,shares_issued,2038893979.0,CommonStockSharesIssued,0000895421-26-000293,10-Q,2026-11-05,1,0.0,Sep26,Morgan Stanley
+MS,treasury_shares,229269835.0,TreasuryStockShares,0000895421-22-000400,10-K,2022-02-24,1,0.0,2020,Morgan Stanley
+MS,treasury_shares,266667449.0,TreasuryStockShares,0000895421-23-000284,10-K,2023-02-24,2,0.0,2021,Morgan Stanley
+MS,treasury_shares,363406570.0,TreasuryStockCommonShares,0000895421-24-000300,10-K,2024-02-22,1,0.0,2022,Morgan Stanley
+MS,treasury_shares,412065542.0,TreasuryStockCommonShares,0000895421-25-000304,10-K,2025-02-21,2,0.0,2023,Morgan Stanley
+MS,treasury_shares,432240273.0,TreasuryStockCommonShares,0000895421-26-000086,10-K,2026-02-19,3,0.0,2024,Morgan Stanley
+MS,treasury_shares,456059842.0,TreasuryStockCommonShares,0000895421-26-000293,10-Q,2026-11-05,2,0.0,2025,Morgan Stanley
+MS,treasury_shares,447802290.0,TreasuryStockCommonShares,0000895421-25-000539,10-Q,2025-11-03,1,0.0,Sep25,Morgan Stanley
+MS,treasury_shares,473695130.0,TreasuryStockCommonShares,0000895421-26-000293,10-Q,2026-11-05,1,0.0,Sep26,Morgan Stanley
+MS,cet1_ratio,0.174,CommonEquityTierOneCapitalRatio,0000895421-22-000400,10-K,2022-02-24,1,0.0,2020,Morgan Stanley
+MS,cet1_ratio,0.16,CommonEquityTierOneCapitalRatio,0000895421-23-000284,10-K,2023-02-24,2,0.0,2021,Morgan Stanley
+MS,cet1_ratio,0.153,CommonEquityTierOneCapitalRatio,0000895421-24-000300,10-K,2024-02-22,2,0.0,2022,Morgan Stanley
+MS,cet1_ratio,0.152,CommonEquityTierOneCapitalRatio,0000895421-25-000304,10-K,2025-02-21,2,0.0,2023,Morgan Stanley
+MS,cet1_ratio,0.159,CommonEquityTierOneCapitalRatio,0000895421-26-000086,10-K,2026-02-19,3,0.0,2024,Morgan Stanley
+MS,cet1_ratio,0.15,CommonEquityTierOneCapitalRatio,0000895421-26-000293,10-Q,2026-11-05,2,0.0,2025,Morgan Stanley
+MS,cet1_ratio,0.151,CommonEquityTierOneCapitalRatio,0000895421-25-000539,10-Q,2025-11-03,1,0.0,Sep25,Morgan Stanley
+MS,cet1_ratio,0.149,CommonEquityTierOneCapitalRatio,0000895421-26-000293,10-Q,2026-11-05,1,0.0,Sep26,Morgan Stanley
+BAC,cet1_ratio,0.109,10-Q text (not XBRL-tagged),0000070858-26-000548,10-Q,,1,0.0,Sep26,Bank of America
+C,cet1_ratio,0.1277,10-Q text (not XBRL-tagged),0000831001-26-000056,10-Q,,1,0.0,Sep26,Citigroup
